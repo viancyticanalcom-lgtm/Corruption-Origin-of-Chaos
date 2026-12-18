@@ -94,12 +94,6 @@ static func _make_ribbon(start: Vector3, finish: Vector3, width: float) -> Array
 		center_start, right_start, center_end,
 		right_start, right_end, center_end
 	])
-	var indices := PackedInt32Array([
-		0, 1, 2,
-		3, 4, 5,
-		6, 7, 8,
-		9, 10, 11
-	])
 	var uvs := PackedVector2Array([
 		Vector2(0, 0), Vector2(0.5, 0), Vector2(0, 1),
 		Vector2(0.5, 0), Vector2(0.5, 1), Vector2(0, 1),
@@ -107,20 +101,10 @@ static func _make_ribbon(start: Vector3, finish: Vector3, width: float) -> Array
 		Vector2(1, 0), Vector2(1, 1), Vector2(0.5, 1)
 	])
 
-	var arrays: Array = []
-	arrays.resize(Mesh.ARRAY_MAX)
-	arrays[Mesh.ARRAY_VERTEX] = vertices
-	arrays[Mesh.ARRAY_INDEX] = indices
-	arrays[Mesh.ARRAY_TEX_UV] = uvs
-
-	var mesh := ArrayMesh.new()
-	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arrays)
-	mesh.surface_set_material(0, _default_road_material())
-	return mesh
-
-
-static func _default_road_material() -> StandardMaterial3D:
-	var material := StandardMaterial3D.new()
-	material.albedo_color = Color(0.34, 0.32, 0.29, 1.0)
-	material.roughness = 0.92
-	return material
+	var surface_tool := SurfaceTool.new()
+	surface_tool.begin(Mesh.PRIMITIVE_TRIANGLES)
+	for index in range(vertices.size()):
+		surface_tool.set_uv(uvs[index])
+		surface_tool.add_vertex(vertices[index])
+	surface_tool.generate_normals()
+	return surface_tool.commit()
