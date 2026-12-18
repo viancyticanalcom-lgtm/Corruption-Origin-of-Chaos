@@ -16,7 +16,8 @@ class_name BrackenfordSceneAssembler
 @export var quay_wall_material: Material
 @export var shoreline_gravel_material: Material
 @export var shoreline_mud_material: Material
-@export var building_materials: Dictionary = {}\n@export var dressing_materials: Dictionary = {}
+@export var building_materials: Dictionary = {}
+@export var dressing_materials: Dictionary = {}
 
 func _ready() -> void:
 	assemble()
