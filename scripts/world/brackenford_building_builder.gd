@@ -80,7 +80,6 @@ static func _build_one(plot: Dictionary, profile: Dictionary, base_height: float
 		_add_box(root, "Floor_%d_RightWall" % floor_index, Vector3(wall_thickness, upper_h, depth), Vector3(width * 0.5, y + upper_h * 0.5, 0), wall_mat, true)
 		_add_front_wall_with_windows(root, width, depth, upper_h, wall_thickness, y, wall_mat, dark_mat, glass_mat, floor_index)
 
-	_add_front_wall_with_windows(root, width, 0.0, wall_thickness, 0.0, wall_mat, dark_mat, glass_mat, 0)
 	_add_roof(root, width, depth, roof_span, roof_y, roof_angle, roof_mat, timber_mat)
 	_add_timber_frame(root, width, depth, wall_height, timber_mat, is_stone)
 	_add_profile_details(root, id, width, depth, wall_height, roof_y, timber_mat, dark_mat, metal_mat)
@@ -97,15 +96,6 @@ static func _build_one(plot: Dictionary, profile: Dictionary, base_height: float
 	if id == "net_loft":
 		_add_net_rack(root, width, depth, wall_height, timber_mat)
 
-	var collision := StaticBody3D.new()
-	collision.name = "BuildingCollisionEnvelope"
-	var collision_shape := CollisionShape3D.new()
-	var envelope := BoxShape3D.new()
-	envelope.size = Vector3(width, wall_height + 1.5, depth)
-	collision_shape.shape = envelope
-	collision_shape.position = Vector3(0, (wall_height + 1.5) * 0.5, 0)
-	collision.add_child(collision_shape)
-	root.add_child(collision)
 	root.set_meta("landmark", is_landmark)
 	return root
 

@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3]
+[gd_scene load_steps=17 format=3]
 
 [ext_resource type="Script" path="res://scripts/world/brackenford_scene_assembler.gd" id="1_assembler"]
 
@@ -48,6 +48,29 @@ roughness = 0.9
 albedo_color = Color(0.38, 0.37, 0.33, 1)
 roughness = 0.95
 
+
+[sub_resource type="StandardMaterial3D" id="PlasterMaterial"]
+albedo_color = Color(0.63, 0.56, 0.43, 1)
+roughness = 0.96
+
+[sub_resource type="StandardMaterial3D" id="RoofMaterial"]
+albedo_color = Color(0.19, 0.17, 0.15, 1)
+roughness = 0.94
+
+[sub_resource type="StandardMaterial3D" id="DarkMaterial"]
+albedo_color = Color(0.12, 0.085, 0.055, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="GlassMaterial"]
+albedo_color = Color(0.12, 0.22, 0.27, 1)
+roughness = 0.22
+metallic = 0.12
+
+[sub_resource type="StandardMaterial3D" id="MetalMaterial"]
+albedo_color = Color(0.24, 0.25, 0.22, 1)
+metallic = 0.72
+roughness = 0.58
+
 [node name="Brackenford" type="Node3D"]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
@@ -86,3 +109,12 @@ pier_timber_material = SubResource("TimberMaterial")
 quay_wall_material = SubResource("StoneWallMaterial")
 shoreline_gravel_material = SubResource("GravelMaterial")
 shoreline_mud_material = SubResource("RiverbedMaterial")
+building_materials = {
+"stone": SubResource("StoneWallMaterial"),
+"plaster": SubResource("PlasterMaterial"),
+"timber": SubResource("TimberMaterial"),
+"roof": SubResource("RoofMaterial"),
+"dark": SubResource("DarkMaterial"),
+"glass": SubResource("GlassMaterial"),
+"metal": SubResource("MetalMaterial")
+}
