@@ -14,7 +14,7 @@ The JSON manifest records district anchors, connections, building functions, ser
 The first content pass defines twelve buildings, ten of them as an explicit accessible-interior target. These are not yet modeled scenes. Each interior needs a practical floor plan, furniture, prop clusters, lighting and an identifiable route back outside.
 
 ## Adult NPC cast
-Twelve named interactive NPCs are defined. Every one is explicitly 18 or older. Each has a role, personality traits, home, workplace, five daily location anchors, services and quest hooks. Schedules are flexible anchors rather than rigid scripted loops.
+Twelve named interactive NPCs are defined. Every one is explicitly 18 or older. Each has a role, personality traits, home, workplace, five daily location anchors, services, quest hooks, a personal background, goal, speaking style, likes, dislikes and private tension. Seven social links connect the cast without forcing a single friendship or romance path. Six town-life events give the settlement visible activity through the day. Schedules are flexible anchors rather than rigid scripted loops.
 
 ## Local adventures
 Eight independent quest hooks cover trade, crafting, tailoring, social choices, harbor exploration, fishing, local history and night patrol. None explains the central corruption mystery or reveals the cosmology.
