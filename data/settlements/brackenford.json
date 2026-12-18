@@ -1,0 +1,753 @@
+{
+  "settlement_id": "brackenford",
+  "display_name": "Brackenford",
+  "region_id": "greenveil_march",
+  "status": "provisional_settlement_design",
+  "design_note": "All town content is a working proposal, not fixed canon. Every named interactive NPC in this file is an adult aged 18 or older. No child NPCs are included.",
+  "identity": {
+    "type": "river_harbor_market_town",
+    "population_target": 420,
+    "visual_mood": "lived-in coastal heartland town; warm timber, pale weathered stone, salt-stained plaster, slate roofs, green copper details, river mist and lantern light",
+    "economy": [
+      "river grain and produce",
+      "coastal fish and salt",
+      "boat repair and ropework",
+      "blacksmithing and leatherwork",
+      "tailoring and trade"
+    ]
+  },
+  "layout": {
+    "orientation": "The river enters from the east, bends south of the market and reaches the western harbor. The raised old road runs north-east toward the farms; the forest road leaves through the eastern gate.",
+    "districts": [
+      {
+        "id": "market_ward",
+        "name": "Market Ward",
+        "position": [
+          0,
+          0
+        ],
+        "elevation_m": 3,
+        "features": [
+          "irregular stone-paved square",
+          "covered timber market hall",
+          "public well",
+          "notice board",
+          "arcaded shop fronts"
+        ],
+        "connections": [
+          "craft_lane",
+          "shrine_court",
+          "river_quay"
+        ]
+      },
+      {
+        "id": "river_quay",
+        "name": "River Quay",
+        "position": [
+          -120,
+          -45
+        ],
+        "elevation_m": 0,
+        "features": [
+          "stone retaining walls",
+          "working wooden piers",
+          "cranes and cargo winches",
+          "fish stalls",
+          "warehouse row",
+          "mooring posts"
+        ],
+        "connections": [
+          "market_ward",
+          "lantern_row",
+          "saltwind_path"
+        ]
+      },
+      {
+        "id": "craft_lane",
+        "name": "Craft Lane",
+        "position": [
+          55,
+          65
+        ],
+        "elevation_m": 5,
+        "features": [
+          "blacksmith yard",
+          "leatherworker workshop",
+          "tailor frontage",
+          "repair courtyard",
+          "smoke vents and rain gutters"
+        ],
+        "connections": [
+          "market_ward",
+          "shrine_court",
+          "east_gate"
+        ]
+      },
+      {
+        "id": "shrine_court",
+        "name": "Shrine Court",
+        "position": [
+          95,
+          -5
+        ],
+        "elevation_m": 7,
+        "features": [
+          "small old stone shrine",
+          "weathered standing stones",
+          "herb beds",
+          "quiet benches"
+        ],
+        "connections": [
+          "market_ward",
+          "craft_lane",
+          "lantern_row"
+        ]
+      },
+      {
+        "id": "lantern_row",
+        "name": "Lantern Row",
+        "position": [
+          -35,
+          -115
+        ],
+        "elevation_m": 2,
+        "features": [
+          "public house",
+          "inn rooms",
+          "residential buildings",
+          "narrow lanes",
+          "overhead lanterns"
+        ],
+        "connections": [
+          "river_quay",
+          "shrine_court",
+          "market_ward"
+        ]
+      },
+      {
+        "id": "east_gate",
+        "name": "East Gate",
+        "position": [
+          155,
+          85
+        ],
+        "elevation_m": 9,
+        "features": [
+          "timber gatehouse",
+          "roadside stable",
+          "forest road",
+          "watch platform"
+        ],
+        "connections": [
+          "craft_lane",
+          "greenveil_forest"
+        ]
+      }
+    ]
+  },
+  "buildings": [
+    {
+      "id": "market_hall",
+      "name": "Market Hall",
+      "district": "market_ward",
+      "type": "market",
+      "interior": true,
+      "services": [
+        "general_goods",
+        "food_trade"
+      ],
+      "visual_anchor": "two-storey timber-and-stone hall with deep covered arcade and a tall clockless bell gable"
+    },
+    {
+      "id": "tide_and_tallow",
+      "name": "Tide & Tallow",
+      "district": "market_ward",
+      "type": "general_store",
+      "interior": true,
+      "services": [
+        "supplies",
+        "tools",
+        "travel_goods"
+      ],
+      "visual_anchor": "narrow merchant house with green-painted shutters and crowded shelves"
+    },
+    {
+      "id": "red_anvil",
+      "name": "The Red Anvil",
+      "district": "craft_lane",
+      "type": "blacksmith",
+      "interior": true,
+      "services": [
+        "weapons",
+        "armor",
+        "repair",
+        "crafting"
+      ],
+      "visual_anchor": "stone forge bay, soot-dark rafters, open quench trough and heavy timber doors"
+    },
+    {
+      "id": "hide_and_hackle",
+      "name": "Hide & Hackle",
+      "district": "craft_lane",
+      "type": "leatherworker",
+      "interior": true,
+      "services": [
+        "leather_armor",
+        "bags",
+        "repairs"
+      ],
+      "visual_anchor": "long workshop with suspended hides, cutting benches and stitched samples"
+    },
+    {
+      "id": "silver_thimble",
+      "name": "The Silver Thimble",
+      "district": "craft_lane",
+      "type": "tailor",
+      "interior": true,
+      "services": [
+        "clothing",
+        "outfit_customization",
+        "textile_trade"
+      ],
+      "visual_anchor": "bright front room with fabric bolts, mannequins and a rear fitting space"
+    },
+    {
+      "id": "lantern_house",
+      "name": "The Lantern House",
+      "district": "lantern_row",
+      "type": "inn_tavern",
+      "interior": true,
+      "services": [
+        "lodging",
+        "food",
+        "rumors",
+        "jobs",
+        "social"
+      ],
+      "visual_anchor": "two-storey river-stone public house, amber windows, central hearth and upper balcony"
+    },
+    {
+      "id": "harbor_office",
+      "name": "Harbor Office",
+      "district": "river_quay",
+      "type": "harbor_authority",
+      "interior": true,
+      "services": [
+        "boat_passage",
+        "cargo_contracts",
+        "local_notices"
+      ],
+      "visual_anchor": "weathered office built over the quay wall with tide charts and a covered logbook desk"
+    },
+    {
+      "id": "net_loft",
+      "name": "Netmaker's Loft",
+      "district": "river_quay",
+      "type": "workshop",
+      "interior": true,
+      "services": [
+        "fishing_gear",
+        "rope",
+        "nets"
+      ],
+      "visual_anchor": "open-sided loft with hanging nets, rope coils and river-facing loading doors"
+    },
+    {
+      "id": "shrine_of_the_turning_tide",
+      "name": "Shrine of the Turning Tide",
+      "district": "shrine_court",
+      "type": "shrine",
+      "interior": true,
+      "services": [
+        "local_blessing",
+        "lore",
+        "quiet_reflection"
+      ],
+      "visual_anchor": "small stone sanctuary, carved river motifs and natural daylight; no grand cosmic revelation"
+    },
+    {
+      "id": "east_gate_stables",
+      "name": "East Gate Stables",
+      "district": "east_gate",
+      "type": "stable",
+      "interior": true,
+      "services": [
+        "mount_care",
+        "travel_supplies",
+        "animal_boarding"
+      ],
+      "visual_anchor": "timber stable with stone lower walls, tack room and sheltered paddock"
+    },
+    {
+      "id": "ferryman_cottage",
+      "name": "Ferryman's Cottage",
+      "district": "river_quay",
+      "type": "residence",
+      "interior": true,
+      "services": [
+        "character_story"
+      ],
+      "visual_anchor": "compact home above the water with a small landing and a cluttered map wall"
+    },
+    {
+      "id": "watch_house",
+      "name": "Quay Watch House",
+      "district": "river_quay",
+      "type": "guard_post",
+      "interior": true,
+      "services": [
+        "bounty_board",
+        "town_safety"
+      ],
+      "visual_anchor": "sturdy stone ground floor, timber upper room and a view over the docks"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mara_veld",
+      "name": "Mara Veld",
+      "age": 34,
+      "role": "market_factor",
+      "home": "market_hall",
+      "workplace": "market_hall",
+      "personality": [
+        "practical",
+        "sharp-eyed",
+        "fair when treated fairly"
+      ],
+      "schedule": {
+        "dawn": "market_hall",
+        "morning": "market_hall",
+        "midday": "market_ward",
+        "evening": "lantern_house",
+        "night": "home"
+      },
+      "services": [
+        "general_goods"
+      ],
+      "quest_hooks": [
+        "missing_dye_crates"
+      ]
+    },
+    {
+      "id": "oren_hale",
+      "name": "Oren Hale",
+      "age": 42,
+      "role": "blacksmith",
+      "home": "red_anvil",
+      "workplace": "red_anvil",
+      "personality": [
+        "patient",
+        "proud of craft",
+        "dry humor"
+      ],
+      "schedule": {
+        "dawn": "red_anvil",
+        "morning": "red_anvil",
+        "midday": "market_ward",
+        "evening": "red_anvil",
+        "night": "home"
+      },
+      "services": [
+        "weapons",
+        "armor",
+        "repair",
+        "crafting"
+      ],
+      "quest_hooks": [
+        "the_cold_forge"
+      ]
+    },
+    {
+      "id": "selka_rinn",
+      "name": "Selka Rinn",
+      "age": 27,
+      "role": "tailor",
+      "home": "silver_thimble",
+      "workplace": "silver_thimble",
+      "personality": [
+        "inventive",
+        "observant",
+        "independent"
+      ],
+      "schedule": {
+        "dawn": "home",
+        "morning": "silver_thimble",
+        "midday": "silver_thimble",
+        "evening": "market_ward",
+        "night": "home"
+      },
+      "services": [
+        "clothing",
+        "outfit_customization"
+      ],
+      "quest_hooks": [
+        "a_bolt_of_stormcloth"
+      ]
+    },
+    {
+      "id": "brannic_dowe",
+      "name": "Brannic Dowe",
+      "age": 51,
+      "role": "innkeeper",
+      "home": "lantern_house",
+      "workplace": "lantern_house",
+      "personality": [
+        "welcoming",
+        "discreet",
+        "remembers faces"
+      ],
+      "schedule": {
+        "dawn": "lantern_house",
+        "morning": "lantern_house",
+        "midday": "market_ward",
+        "evening": "lantern_house",
+        "night": "lantern_house"
+      },
+      "services": [
+        "lodging",
+        "food",
+        "rumors",
+        "jobs"
+      ],
+      "quest_hooks": [
+        "the_empty_room"
+      ]
+    },
+    {
+      "id": "iva_morren",
+      "name": "Iva Morren",
+      "age": 31,
+      "role": "harbor_master",
+      "home": "harbor_office",
+      "workplace": "harbor_office",
+      "personality": [
+        "decisive",
+        "methodical",
+        "protective of crews"
+      ],
+      "schedule": {
+        "dawn": "harbor_office",
+        "morning": "river_quay",
+        "midday": "harbor_office",
+        "evening": "lantern_house",
+        "night": "home"
+      },
+      "services": [
+        "boat_passage",
+        "cargo_contracts"
+      ],
+      "quest_hooks": [
+        "three_bells_at_low_tide"
+      ]
+    },
+    {
+      "id": "tovin_reed",
+      "name": "Tovin Reed",
+      "age": 23,
+      "role": "netmaker",
+      "home": "net_loft",
+      "workplace": "net_loft",
+      "personality": [
+        "talkative",
+        "resourceful",
+        "easily distracted"
+      ],
+      "schedule": {
+        "dawn": "river_quay",
+        "morning": "net_loft",
+        "midday": "market_ward",
+        "evening": "river_quay",
+        "night": "home"
+      },
+      "services": [
+        "fishing_gear",
+        "rope",
+        "nets"
+      ],
+      "quest_hooks": [
+        "knots_in_the_current"
+      ]
+    },
+    {
+      "id": "sister_alenne",
+      "name": "Alenne Voss",
+      "age": 46,
+      "role": "shrine_keeper",
+      "home": "shrine_of_the_turning_tide",
+      "workplace": "shrine_of_the_turning_tide",
+      "personality": [
+        "calm",
+        "curious",
+        "does not claim certainty"
+      ],
+      "schedule": {
+        "dawn": "shrine_of_the_turning_tide",
+        "morning": "shrine_of_the_turning_tide",
+        "midday": "market_ward",
+        "evening": "shrine_of_the_turning_tide",
+        "night": "home"
+      },
+      "services": [
+        "local_blessing",
+        "lore"
+      ],
+      "quest_hooks": [
+        "the_stone_that_sings"
+      ]
+    },
+    {
+      "id": "garran_pike",
+      "name": "Garran Pike",
+      "age": 38,
+      "role": "watch_captain",
+      "home": "watch_house",
+      "workplace": "watch_house",
+      "personality": [
+        "disciplined",
+        "blunt",
+        "quietly compassionate"
+      ],
+      "schedule": {
+        "dawn": "river_quay",
+        "morning": "watch_house",
+        "midday": "market_ward",
+        "evening": "east_gate",
+        "night": "watch_house"
+      },
+      "services": [
+        "bounty_board",
+        "town_safety"
+      ],
+      "quest_hooks": [
+        "lanterns_out_on_the_quay"
+      ]
+    },
+    {
+      "id": "nella_ferrow",
+      "name": "Nella Ferrow",
+      "age": 29,
+      "role": "stable_keeper",
+      "home": "east_gate_stables",
+      "workplace": "east_gate_stables",
+      "personality": [
+        "confident",
+        "warm with animals",
+        "adventurous"
+      ],
+      "schedule": {
+        "dawn": "east_gate_stables",
+        "morning": "east_gate_stables",
+        "midday": "east_gate",
+        "evening": "lantern_house",
+        "night": "home"
+      },
+      "services": [
+        "mount_care",
+        "animal_boarding"
+      ],
+      "quest_hooks": [
+        "the_runaway_mare"
+      ]
+    },
+    {
+      "id": "corvin_ash",
+      "name": "Corvin Ash",
+      "age": 36,
+      "role": "ferryman",
+      "home": "ferryman_cottage",
+      "workplace": "river_quay",
+      "personality": [
+        "reserved",
+        "superstitious",
+        "knows every bend in the river"
+      ],
+      "schedule": {
+        "dawn": "river_quay",
+        "morning": "river_quay",
+        "midday": "ferryman_cottage",
+        "evening": "river_quay",
+        "night": "home"
+      },
+      "services": [
+        "river_crossing"
+      ],
+      "quest_hooks": [
+        "the_old_ferry_token"
+      ]
+    },
+    {
+      "id": "lysette_vane",
+      "name": "Lysette Vane",
+      "age": 25,
+      "role": "travelling_alchemist",
+      "home": "lantern_house",
+      "workplace": "market_ward",
+      "personality": [
+        "curious",
+        "bold",
+        "careful with dangerous mixtures"
+      ],
+      "schedule": {
+        "dawn": "lantern_house",
+        "morning": "market_ward",
+        "midday": "market_ward",
+        "evening": "lantern_house",
+        "night": "lantern_house"
+      },
+      "services": [
+        "alchemy_trade"
+      ],
+      "quest_hooks": [
+        "salt_on_the_window"
+      ]
+    },
+    {
+      "id": "darian_wick",
+      "name": "Darian Wick",
+      "age": 44,
+      "role": "retired_cartographer",
+      "home": "lantern_house",
+      "workplace": "lantern_house",
+      "personality": [
+        "wry",
+        "patient",
+        "obsessed with accurate maps"
+      ],
+      "schedule": {
+        "dawn": "lantern_house",
+        "morning": "market_ward",
+        "midday": "lantern_house",
+        "evening": "lantern_house",
+        "night": "lantern_house"
+      },
+      "services": [
+        "map_trade",
+        "exploration_tips"
+      ],
+      "quest_hooks": [
+        "the_map_with_no_road"
+      ]
+    }
+  ],
+  "quest_hooks": [
+    {
+      "id": "missing_dye_crates",
+      "title": "The Missing Dye Crates",
+      "giver": "mara_veld",
+      "type": "trade_investigation",
+      "hook": "A shipment of rare blue dye never reached the market. Trace its route through the quay and discover whether the loss was theft, bad bookkeeping or a broken promise.",
+      "scope": "town_and_river_quay",
+      "central_lore_reveal": false
+    },
+    {
+      "id": "the_cold_forge",
+      "title": "A Forge Gone Cold",
+      "giver": "oren_hale",
+      "type": "crafting_and_gathering",
+      "hook": "The forge fuel burns poorly after a supplier changes. Find a better source without damaging the nearby woodland.",
+      "scope": "town_and_river_farms",
+      "central_lore_reveal": false
+    },
+    {
+      "id": "a_bolt_of_stormcloth",
+      "title": "A Bolt of Stormcloth",
+      "giver": "selka_rinn",
+      "type": "tailoring_and_delivery",
+      "hook": "Selka needs a weather-resistant fabric sample from a coastal weaver before she can finish a commission.",
+      "scope": "town_and_saltwind_coast",
+      "central_lore_reveal": false
+    },
+    {
+      "id": "the_empty_room",
+      "title": "The Empty Room",
+      "giver": "brannic_dowe",
+      "type": "social_character_story",
+      "hook": "A regular guest left belongings behind but no explanation. Ask around, respect privacy and decide whether to return the items or hold them.",
+      "scope": "town",
+      "central_lore_reveal": false
+    },
+    {
+      "id": "three_bells_at_low_tide",
+      "title": "Three Bells at Low Tide",
+      "giver": "iva_morren",
+      "type": "harbor_exploration",
+      "hook": "A small vessel missed its expected return. Search the coast and nearby channels; the tide changes which paths are safe.",
+      "scope": "town_and_saltwind_coast",
+      "central_lore_reveal": false
+    },
+    {
+      "id": "knots_in_the_current",
+      "title": "Knots in the Current",
+      "giver": "tovin_reed",
+      "type": "crafting_and_fishing",
+      "hook": "A run of damaged nets has the fishers blaming one another. Repair gear, inspect the river and identify the actual cause.",
+      "scope": "town_and_river_farms",
+      "central_lore_reveal": false
+    },
+    {
+      "id": "the_stone_that_sings",
+      "title": "The Stone That Sings",
+      "giver": "sister_alenne",
+      "type": "local_mystery",
+      "hook": "A stone near the old shrine hums only when the river is high. Learn its local history without assuming it explains the world's corruption.",
+      "scope": "town_and_old_watch_ridge",
+      "central_lore_reveal": false
+    },
+    {
+      "id": "lanterns_out_on_the_quay",
+      "title": "Lanterns Out on the Quay",
+      "giver": "garran_pike",
+      "type": "night_patrol",
+      "hook": "Several harbor lanterns are being extinguished in sequence. Patrol the docks after dark and find out who benefits from the confusion.",
+      "scope": "town",
+      "central_lore_reveal": false
+    }
+  ],
+  "daily_clock": {
+    "periods": [
+      "dawn",
+      "morning",
+      "midday",
+      "evening",
+      "night"
+    ],
+    "schedule_note": "Schedules are lightweight location anchors, not rigid cutscenes. NPCs may pause work, react to weather, danger, festivals and player activity."
+  },
+  "environment_art_brief": {
+    "target_style": "high-quality anime / semi-realistic 3D fantasy environment",
+    "silhouette": "recognizable roofline with harbor cranes, the Lantern House balcony, shrine roof and east gate watch platform",
+    "materials": [
+      "weathered pale limestone",
+      "hand-cut timber beams",
+      "salt-stained plaster",
+      "slate and wooden shingles",
+      "aged copper accents",
+      "rope, canvas and iron fittings"
+    ],
+    "detail_pass": [
+      "unique shop signage and readable silhouettes",
+      "window recesses and interior light spill",
+      "roof variation and believable drainage",
+      "dock wear, waterline staining and mooring hardware",
+      "street clutter placed with intent, not random noise",
+      "layered river water, reflections and shoreline transitions",
+      "detailed interior props and warm practical lights"
+    ],
+    "lighting": "soft coastal daylight with atmospheric river haze; warm window and lantern pools at dusk; avoid flat unlit materials",
+    "quality_restrictions": [
+      "No low-poly final buildings or characters",
+      "No primitive cube-house placeholder art in final scenes",
+      "No empty interior shells",
+      "Use modular construction only when modules retain material richness and architectural variation",
+      "Provide LODs and texture budgets without destroying silhouettes or material quality"
+    ]
+  },
+  "runtime_targets": {
+    "accessible_interiors": 10,
+    "named_adult_npcs": 12,
+    "independent_quest_hooks": 8,
+    "all_interactive_npcs_adult": true,
+    "all_locations_provisional": true
+  }
+}
