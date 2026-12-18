@@ -1,7 +1,7 @@
 extends Node3D
 class_name BrackenfordSceneAssembler
 
-## Composes the current terrain, street and river foundations from authored manifests.
+## Composes terrain, streets, river and harbor foundations from authored manifests.
 ## Attach to a Node3D in a future Brackenford scene and assign final materials in the Inspector.
 
 @export_file("*.json") var exterior_manifest_path := "res://data/settlements/brackenford_exterior.json"
@@ -11,6 +11,8 @@ class_name BrackenfordSceneAssembler
 @export var street_materials: Dictionary = {}
 @export var river_water_material: Material
 @export var riverbed_material: Material
+@export var pier_deck_material: Material
+@export var pier_timber_material: Material
 
 
 func _ready() -> void:
@@ -25,7 +27,7 @@ func assemble() -> bool:
 		push_error("Brackenford assembly stopped because a required manifest could not be loaded.")
 		return false
 
-	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver"]:
+	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver", "GeneratedHarbor"]:
 		var previous := get_node_or_null(child_name)
 		if previous != null:
 			remove_child(previous)
@@ -54,7 +56,16 @@ func assemble() -> bool:
 	river.name = "GeneratedRiver"
 	add_child(river)
 
-	set_meta("assembly_status", "terrain_street_and_river_blockout")
+	var harbor := BrackenfordHarborBuilder.build_harbor(
+		river_alignment,
+		exterior,
+		pier_deck_material,
+		pier_timber_material
+	)
+	harbor.name = "GeneratedHarbor"
+	add_child(harbor)
+
+	set_meta("assembly_status", "terrain_street_river_and_harbor_blockout")
 	set_meta("final_art_ready", false)
 	return true
 
