@@ -119,12 +119,3 @@ building_materials = {
 "metal": SubResource("MetalMaterial")
 }
 
-dressing_materials = {
-"timber": SubResource("TimberMaterial"),
-"stone": SubResource("StoneWallMaterial"),
-"metal": SubResource("MetalMaterial"),
-"cloth_a": SubResource("DarkMaterial"),
-"cloth_b": SubResource("PlasterMaterial"),
-"wood_light": SubResource("TimberMaterial"),
-"foliage": SubResource("TerrainMaterial")
-}

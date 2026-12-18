@@ -17,7 +17,6 @@ class_name BrackenfordSceneAssembler
 @export var shoreline_gravel_material: Material
 @export var shoreline_mud_material: Material
 @export var building_materials: Dictionary = {}
-@export var dressing_materials: Dictionary = {}
 
 func _ready() -> void:
 	assemble()
@@ -30,7 +29,7 @@ func assemble() -> bool:
 	if exterior.is_empty() or site_plan.is_empty() or river_alignment.is_empty() or facades.is_empty():
 		push_error("Brackenford assembly stopped because a required manifest could not be loaded.")
 		return false
-	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver", "GeneratedHarbor", "GeneratedShoreline", "GeneratedBuildings", "GeneratedDistrictDressing"]:
+	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver", "GeneratedHarbor", "GeneratedShoreline", "GeneratedBuildings"]:
 		var previous := get_node_or_null(child_name)
 		if previous != null:
 			remove_child(previous)
@@ -53,10 +52,10 @@ func assemble() -> bool:
 	var buildings := BrackenfordBuildingBuilder.build_buildings(site_plan, exterior, facades, building_materials)
 	buildings.name = "GeneratedBuildings"
 	add_child(buildings)
-	var dressing := BrackenfordDistrictDressingBuilder.build_dressing(exterior, dressing_materials)
-	dressing.name = "GeneratedDistrictDressing"
-	add_child(dressing)
-	set_meta("assembly_status", "terrain_streets_river_harbor_shoreline_building_shells_and_district_dressing")
+	var imported_assets := BrackenfordImportedAssetPlacer.place_assets()
+	imported_assets.name = "GeneratedImportedAssets"
+	add_child(imported_assets)
+	set_meta("assembly_status", "terrain_streets_river_harbor_shoreline_building_shells_and_imported_asset_slots")
 	set_meta("building_count", buildings.get_child_count())
 	set_meta("final_art_ready", false)
 	return true

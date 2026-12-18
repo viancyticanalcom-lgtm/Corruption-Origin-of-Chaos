@@ -1,0 +1,40 @@
+{
+  "settlement_id": "brackenford",
+  "policy": "original_imported_models_only",
+  "procedural_replacements": false,
+  "assets": [
+    {
+      "id": "medieval_merchant_stall",
+      "file": "res://assets/3d/brackenford/medieval_merchant_stall.glb",
+      "source": "https://stuffin3d.com/en/model/medieval-market-stall",
+      "download": "https://stuffin3d.com/assets/medieval-market-stall.glb",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "reported_size_mb": 7.3,
+      "reported_triangles": 29975,
+      "textures": "3 embedded PBR maps up to 2K",
+      "placements": ["MarketStall_West", "MarketStall_Centre", "MarketStall_East"],
+      "status": "source_verified_binary_not_yet_imported"
+    },
+    {
+      "id": "timber_framed_house",
+      "file": "res://assets/3d/brackenford/timber_framed_house.glb",
+      "source": "https://tevy.dev/models/timber-frame-house",
+      "download": "https://tevy.dev/models/timber-frame-house/v1/lod0.glb",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "reported_size_mb": 2.0,
+      "reported_triangles": 20308,
+      "lods": [20308, 10946, 2054],
+      "features": ["walk-in furnished ground floor", "opening door", "opening shutters"],
+      "placement": "Ferryman's Cottage, pending in-engine scale and fit check",
+      "status": "source_verified_binary_not_yet_imported"
+    }
+  ],
+  "import_requirements": [
+    "Keep the original GLB mesh, materials and embedded textures.",
+    "Do not generate primitive substitutes when an asset is missing.",
+    "Verify scale, pivot, doorway clearance, collision and LODs after import.",
+    "Keep the five-metre central market crossing clear."
+  ]
+}
