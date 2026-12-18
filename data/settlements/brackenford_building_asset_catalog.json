@@ -1,0 +1,177 @@
+{
+  "settlement_id": "brackenford",
+  "status": "individual_building_asset_research",
+  "visual_gate": "The finished town must retain distinct, believable semi-realistic medieval architecture. Do not accept low-poly, blocky, miniature or repeated identical facades as final hero buildings.",
+  "license_gate": "Only assets with an individually stated free license are listed as usable candidates. Confirm the original download page and license file again when obtaining the files.",
+  "assets": [
+    {
+      "id": "tevy_medieval_tavern_v1",
+      "name": "Medieval Tavern",
+      "source": "https://tevy.dev/models/medieval-tavern",
+      "pinned_download": "https://tevy.dev/models/medieval-tavern/v1/lod0.glb",
+      "format": "GLB",
+      "license": "CC0 1.0",
+      "file_sizes_mb": {
+        "lod0": 1.6,
+        "lod1": 0.644,
+        "lod2": 0.138
+      },
+      "triangles": {
+        "lod0": 22492,
+        "lod1": 12532,
+        "lod2": 2620
+      },
+      "lod_count": 3,
+      "dimensions_m": [
+        15.22,
+        12.57,
+        12.31
+      ],
+      "features": [
+        "stone ground floor",
+        "jettied timber-framed upper floor",
+        "steep wooden shingle roof",
+        "two chimneys",
+        "porch benches and barrels",
+        "carved tankard sign",
+        "walkable taproom interior with hearth, tables and bar",
+        "moving door and sign"
+      ],
+      "candidate_for": [
+        "lantern_house"
+      ],
+      "decision": "strong_candidate_for_import_review",
+      "caveats": [
+        "Model is described as a two-storey inn; Brackenford's current facade brief describes a three-storey landmark. Decide whether to revise the building brief or use it only as a base for a distinct custom upper mass.",
+        "Inspect actual mesh, materials, interior access, collision and Godot import before approval."
+      ]
+    },
+    {
+      "id": "izanai_half_timbered_house",
+      "name": "Half-Timbered House - Procedural PBR Model",
+      "source": "https://getassetpack.com/asset/half-timbered-house-procedural-pbr-model",
+      "original_source": "https://izanai.itch.io/",
+      "format": "GLB",
+      "file_size_mb": 41,
+      "license": "CC0",
+      "textures": "Embedded 2K PBR base color, normal and ORM",
+      "features": [
+        "two storeys",
+        "real geometric displacement on stone plinth, chimney, plaster and roof",
+        "jettied upper floor and exposed timber framing",
+        "iron-banded door",
+        "stone steps",
+        "shutters and lantern",
+        "moss, lichen, cracks and peeling plaster"
+      ],
+      "candidate_for": [
+        "residential facade quality reference",
+        "possible one-off hero house after mobile optimization"
+      ],
+      "decision": "visual_quality_candidate_but_mobile_cost_high",
+      "caveats": [
+        "41 MB source GLB is too heavy to distribute widely without optimization.",
+        "No published triangle count in the reviewed listing.",
+        "Need inspect actual asset and optimize textures/mesh before any import."
+      ]
+    },
+    {
+      "id": "mint_medieval_house",
+      "name": "Medieval House",
+      "source": "https://mint.gg/free-3d-models/medieval-house",
+      "format": "GLB",
+      "file_size_mb": 3.03,
+      "triangles": 19014,
+      "meshes": 1,
+      "materials": 1,
+      "textures": 3,
+      "license": "CC0 1.0",
+      "features": [
+        "stone ground floor",
+        "timber-framed upper floor",
+        "cream plaster panels",
+        "leaded windows",
+        "steep shingle roof",
+        "stone chimney"
+      ],
+      "candidate_for": [
+        "secondary residential building silhouette",
+        "material and proportion reference"
+      ],
+      "decision": "candidate_for_import_review_not_yet_hero_approved",
+      "caveats": [
+        "Published GLB bounding box is only 1.7 x 1.92 x 1.42 m, so the asset must be scaled after inspection; this is not its real-world building footprint.",
+        "Static model, one mesh and one material; no verified accessible interior.",
+        "Check close-up detail and texture response before assigning to a street-facing hero plot."
+      ]
+    },
+    {
+      "id": "cosindra_medieval_props",
+      "name": "20 Free Medieval Props (GLB, game-ready)",
+      "source": "https://cosindra.itch.io/free-medieval-props-glb",
+      "format": "GLB",
+      "license": "Free commercial use; no attribution required; do not redistribute standalone files",
+      "reported_specs": {
+        "triangles_per_prop": 25000,
+        "file_size_mb_per_prop": 1.3,
+        "textures": "PBR"
+      },
+      "candidate_for": [
+        "barrels",
+        "jugs",
+        "buckets",
+        "tavern tables and benches",
+        "crates",
+        "anvil",
+        "cauldron",
+        "brazier",
+        "well"
+      ],
+      "decision": "secondary_prop_candidates_requires_individual_preview",
+      "caveats": [
+        "Pack is made with an AI-assisted asset workflow; each prop still needs visual review for realism, consistency and mesh quality.",
+        "Do not use all 20 indiscriminately; choose only props that match Brackenford's material language."
+      ]
+    },
+    {
+      "id": "emaceart_slavica_village",
+      "name": "Free Fantasy Medieval Houses",
+      "source": "https://getassetpack.com/asset/free-fantasy-medieval-houses-and-props-pack",
+      "format": "FBX, GLTF",
+      "license": "CC0",
+      "reported_content": "165+ modular assets, complete Godot 4 project, three LOD levels, average prop about 70 polygons and heaviest building about 35,000 polygons",
+      "decision": "reject_as_final_architecture_pending_closeup_review",
+      "caveats": [
+        "The listing is tagged Low-Poly and has a distinct Slavic stylized asset family. Do not use as final hero architecture under the current visual gate. Could be inspected only for technical import/LOD workflow."
+      ]
+    },
+    {
+      "id": "mint_medieval_blacksmith_shop",
+      "name": "Medieval Blacksmith Shop",
+      "source": "https://mint.gg/free-3d-models/medieval-blacksmith-shop",
+      "format": "GLB",
+      "file_size_mb": 0.519,
+      "triangles": 7659,
+      "materials": 8,
+      "license": "CC0 1.0",
+      "decision": "reject_as_final_art",
+      "caveats": [
+        "The individual page explicitly labels the model low-poly. It does not meet the required close-up architecture standard."
+      ]
+    }
+  ],
+  "building_assignment_policy": {
+    "lantern_house": "Tevy Medieval Tavern is the strongest first candidate, pending reconciliation of its two-storey silhouette with the three-storey landmark brief.",
+    "red_anvil": "No approved final building found yet; keep custom forge facade specification.",
+    "market_hall": "No approved final building found yet; keep custom civic hall specification.",
+    "other_buildings": "Do not duplicate one house mesh twelve times. Use candidates only for secondary structures after silhouette and material review."
+  },
+  "next_steps": [
+    "Obtain and inspect Tevy tavern GLB first; keep pinned v1 for reproducibility.",
+    "Inspect Mint Medieval House preview and GLB scale before any use.",
+    "Inspect Cosindra props individually; pick a small set for market and inn dressing only.",
+    "Do not download the 41 MB procedural house until its visual benefit justifies mobile optimization cost.",
+    "Preserve custom Brackenford facade identities and accessible interior requirements.",
+    "No project build or partial tests; one consolidated verification after integration."
+  ]
+}
