@@ -1,0 +1,163 @@
+{
+  "settlement_id": "brackenford",
+  "status": "harbor_building_and_interior_asset_research",
+  "style_target": "weathered medieval river-and-sea trade town; stone, aged oak, lime plaster, slate/shingle, iron and rope",
+  "assets": [
+    {
+      "id": "grab3d_red_harbor_warehouse",
+      "name": "Red Harbor Warehouse",
+      "source": "https://grab3d.com/models/buildings/harbor-warehouse/",
+      "license": "CC0 1.0",
+      "format": [
+        "GLB",
+        "FBX",
+        "BLEND",
+        "OBJ"
+      ],
+      "full": {
+        "size_mb": 2.6,
+        "triangles": 29312,
+        "textures": "2K"
+      },
+      "light": {
+        "size_mb": 1.2,
+        "triangles": 16726,
+        "textures": "1K"
+      },
+      "dimensions_m": [
+        6.74,
+        7.67,
+        6.41
+      ],
+      "features": [
+        "Falu-red Nordic board walls",
+        "white trim",
+        "stone base",
+        "dark gable roof",
+        "opening double doors",
+        "hoist beam",
+        "cargo props"
+      ],
+      "decision": "strong_candidate_pending_glb_inspection",
+      "candidate_for": [
+        "quay storehouse",
+        "harbor office variant"
+      ],
+      "caveats": [
+        "Strong red Nordic palette may be too visually specific.",
+        "Verify interior, pivots, scale and texture quality."
+      ]
+    },
+    {
+      "id": "grab3d_boathouse_on_stilts",
+      "name": "Boathouse on Stilts",
+      "source": "https://grab3d.com/models/buildings/harbor-boathouse/",
+      "license": "CC0 1.0",
+      "format": [
+        "GLB",
+        "FBX",
+        "BLEND",
+        "USDZ",
+        "OBJ"
+      ],
+      "full": {
+        "size_mb": 3.2,
+        "triangles": 36368,
+        "textures": "2K"
+      },
+      "light": {
+        "triangles": 20450,
+        "textures": "1K"
+      },
+      "features": [
+        "sage-green exterior",
+        "dark gable roof",
+        "round window",
+        "opening double boat gate",
+        "boat slip",
+        "rear landing"
+      ],
+      "decision": "functional_candidate_style_review_required",
+      "candidate_for": "specialist_boat_shed_near_fishing_pier",
+      "caveats": [
+        "Cozy kit styling needs comparison with custom Brackenford architecture.",
+        "Inspect interior and gate pivots."
+      ]
+    },
+    {
+      "id": "mint_medieval_tavern_interior",
+      "name": "Medieval Tavern Interior",
+      "source": "https://mint.gg/free-3d-models/medieval-tavern-interior",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "size_mb": 2,
+      "triangles": 19618,
+      "features": [
+        "half-timbered walls",
+        "timber floor",
+        "stone fireplace",
+        "long table and benches",
+        "bar counter",
+        "barrels",
+        "clay mugs"
+      ],
+      "decision": "interior_reference_candidate_pending_enclosure_inspection",
+      "candidate_for": "lantern_house_interior_dressing_reference",
+      "caveats": [
+        "Cutaway presentation may not be a complete enclosed playable room.",
+        "Check scale, camera clearance, door access and actual interior coverage."
+      ]
+    },
+    {
+      "id": "agentonair_50_medieval_props",
+      "name": "50 Medieval Props",
+      "source": "https://agentonair.itch.io/50-medieval-props-free-3d-pack",
+      "license": "CC0",
+      "format": [
+        "GLB",
+        "FBX"
+      ],
+      "textures": "embedded 1K PBR",
+      "typical_triangles": 5000,
+      "typical_size_mb": 0.6,
+      "features": [
+        "tables",
+        "benches",
+        "chairs",
+        "beds",
+        "wardrobes",
+        "bookshelves",
+        "workshop items",
+        "lanterns",
+        "torches",
+        "kitchen and trade props"
+      ],
+      "decision": "selective_prop_pool_pending_individual_review",
+      "candidate_for": "interior_furnishing_and_workshop_dressing",
+      "caveats": [
+        "Inspect style consistency, scale, pivots and each chosen asset. Do not import whole pack blindly."
+      ]
+    },
+    {
+      "id": "stuffin3d_medieval_village_tavern_pack",
+      "name": "Medieval Village & Tavern",
+      "source": "https://stuffin3dcom.itch.io/free-medieval-village-tavern-3d",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "pack_size_mb": 439,
+      "model_count": 22,
+      "ai_assisted": true,
+      "decision": "do_not_bulk_download",
+      "caveats": [
+        "Too large for current phone-first workflow as a bulk pack.",
+        "Only revisit individual models if a direct selective download is available and the model passes visual review."
+      ]
+    }
+  ],
+  "integration_rules": [
+    "Keep Brackenford material language coherent; do not import a complete kit aesthetic.",
+    "A listing render does not prove a full walkable interior.",
+    "Prefer 1K and light LOD for background; reserve 2K for close interactive assets.",
+    "No import or build/test until the consolidated integration phase."
+  ]
+}
