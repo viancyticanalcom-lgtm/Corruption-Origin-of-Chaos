@@ -327,7 +327,22 @@
       ],
       "quest_hooks": [
         "missing_dye_crates"
-      ]
+      ],
+      "profile": {
+        "background": "Nació en una granja del valle y llegó al muelle como contable de carga. Convirtió el puesto de su familia en un pequeño negocio de distribución; conoce el valor de cada saco y de cada palabra.",
+        "goal": "Mantener el mercado honesto sin dejar que los comerciantes grandes aplasten a los pequeños.",
+        "voice": "Frases precisas, preguntas directas; rara vez alza la voz.",
+        "likes": [
+          "cuentas claras",
+          "té especiado",
+          "gente puntual"
+        ],
+        "dislikes": [
+          "deudas ocultas",
+          "regateo tramposo"
+        ],
+        "private_tension": "Sospecha que uno de sus proveedores está falsificando sellos, pero aún no tiene pruebas."
+      }
     },
     {
       "id": "oren_hale",
@@ -356,7 +371,22 @@
       ],
       "quest_hooks": [
         "the_cold_forge"
-      ]
+      ],
+      "profile": {
+        "background": "Aprendió el oficio de su madre, una herrera conocida en los pueblos del río. Perdió parte de la movilidad de dos dedos en un accidente antiguo y adaptó sus técnicas sin abandonar la forja.",
+        "goal": "Dejar un taller capaz de producir equipo fiable, no armas vistosas que se rompan en combate.",
+        "voice": "Pocas palabras, humor seco y consejos técnicos muy concretos.",
+        "likes": [
+          "herramientas cuidadas",
+          "buen acero",
+          "trabajo bien terminado"
+        ],
+        "dislikes": [
+          "presumidos",
+          "desperdicio de material"
+        ],
+        "private_tension": "Guarda un diseño de armadura articulada que nunca terminó por falta de un metal adecuado."
+      }
     },
     {
       "id": "selka_rinn",
@@ -383,7 +413,22 @@
       ],
       "quest_hooks": [
         "a_bolt_of_stormcloth"
-      ]
+      ],
+      "profile": {
+        "background": "Fue aprendiz de una caravana textil y aprendió a combinar tejidos de distintas regiones. Abrió su tienda para diseñar ropa funcional que también tenga personalidad.",
+        "goal": "Crear una colección propia que viaje más allá de Brackenford.",
+        "voice": "Rápida, expresiva y visual; describe prendas con las manos.",
+        "likes": [
+          "colores atrevidos",
+          "buenas telas",
+          "ideas nuevas"
+        ],
+        "dislikes": [
+          "copias baratas",
+          "que decidan por sus clientes"
+        ],
+        "private_tension": "Teme que su taller no pueda competir con los grandes gremios de la capital."
+      }
     },
     {
       "id": "brannic_dowe",
@@ -412,7 +457,22 @@
       ],
       "quest_hooks": [
         "the_empty_room"
-      ]
+      ],
+      "profile": {
+        "background": "Marinero durante su juventud, heredó la Lantern House tras regresar de una travesía que casi le cuesta la vida. Conoce historias de media costa, aunque rara vez las cuenta completas.",
+        "goal": "Que su casa siga siendo un refugio seguro para viajeros y vecinos.",
+        "voice": "Cálida, pausada, con refranes marineros y silencios deliberados.",
+        "likes": [
+          "música tranquila",
+          "historias honestas",
+          "buen pan"
+        ],
+        "dislikes": [
+          "peleas en su salón",
+          "abusos contra huéspedes"
+        ],
+        "private_tension": "Conserva una carta sin abrir de un antiguo compañero de tripulación."
+      }
     },
     {
       "id": "iva_morren",
@@ -439,7 +499,22 @@
       ],
       "quest_hooks": [
         "three_bells_at_low_tide"
-      ]
+      ],
+      "profile": {
+        "background": "Hija de una familia de pilotos fluviales, ascendió desde escribiente hasta dirigir el puerto. Conoce las corrientes, los horarios y las reglas de seguridad mejor que nadie.",
+        "goal": "Modernizar el puerto sin poner en peligro a las tripulaciones pequeñas.",
+        "voice": "Clara, firme y profesional; escucha antes de dictar una decisión.",
+        "likes": [
+          "mapas exactos",
+          "tripulaciones responsables",
+          "planes realistas"
+        ],
+        "dislikes": [
+          "contrabando",
+          "riesgos innecesarios"
+        ],
+        "private_tension": "Un registro de mareas contiene una discrepancia que no consigue explicar."
+      }
     },
     {
       "id": "tovin_reed",
@@ -467,7 +542,22 @@
       ],
       "quest_hooks": [
         "knots_in_the_current"
-      ]
+      ],
+      "profile": {
+        "background": "Creció entre redes y embarcaderos. Es un artesano talentoso, pero su curiosidad lo lleva a probar nudos y trampas poco convencionales.",
+        "goal": "Diseñar una red capaz de recoger capturas sin dañar la fauna del río.",
+        "voice": "Entusiasta, se corrige a mitad de frase y usa metáforas de pesca.",
+        "likes": [
+          "inventos",
+          "competencias amistosas",
+          "historias de viaje"
+        ],
+        "dislikes": [
+          "rutina rígida",
+          "despreciar el trabajo manual"
+        ],
+        "private_tension": "Una de sus pruebas desapareció del cobertizo y no sabe si alguien la robó o la corriente se la llevó."
+      }
     },
     {
       "id": "sister_alenne",
@@ -494,7 +584,22 @@
       ],
       "quest_hooks": [
         "the_stone_that_sings"
-      ]
+      ],
+      "profile": {
+        "background": "Llegó al santuario después de estudiar tradiciones locales en varias aldeas. No se presenta como profetisa; recopila relatos, cuida el lugar y ayuda a quien busca calma.",
+        "goal": "Preservar la memoria local sin convertir las creencias en dogmas.",
+        "voice": "Serena, reflexiva y cuidadosa al distinguir hechos de interpretaciones.",
+        "likes": [
+          "silencio",
+          "historia oral",
+          "jardines cuidados"
+        ],
+        "dislikes": [
+          "fanatismo",
+          "certezas sin pruebas"
+        ],
+        "private_tension": "Ha encontrado versiones contradictorias de una vieja inscripción y no quiere imponer una lectura."
+      }
     },
     {
       "id": "garran_pike",
@@ -521,7 +626,22 @@
       ],
       "quest_hooks": [
         "lanterns_out_on_the_quay"
-      ]
+      ],
+      "profile": {
+        "background": "Sirvió como guardia de caminos antes de aceptar el puesto en Brackenford. Cree que la seguridad se gana con presencia y confianza, no con miedo.",
+        "goal": "Reducir los robos del puerto y mantener abiertas las rutas comerciales.",
+        "voice": "Directa y sobria; evita amenazas vacías.",
+        "likes": [
+          "disciplina",
+          "turnos cumplidos",
+          "vecinos que colaboran"
+        ],
+        "dislikes": [
+          "corrupción",
+          "violencia gratuita"
+        ],
+        "private_tension": "Está agotado por cubrir turnos de noche y se resiste a admitir que necesita ayuda."
+      }
     },
     {
       "id": "nella_ferrow",
@@ -548,7 +668,22 @@
       ],
       "quest_hooks": [
         "the_runaway_mare"
-      ]
+      ],
+      "profile": {
+        "background": "Se crio en una granja de cría y pasó varios años cuidando monturas de caravanas. Reconoce el temperamento de un animal antes que muchos jinetes.",
+        "goal": "Convertir los establos en una parada fiable para exploradores y comerciantes.",
+        "voice": "Enérgica, cercana y muy expresiva cuando habla de animales.",
+        "likes": [
+          "caballos tranquilos",
+          "rutas nuevas",
+          "personas pacientes"
+        ],
+        "dislikes": [
+          "maltrato animal",
+          "jinetes imprudentes"
+        ],
+        "private_tension": "Una yegua que conoce desde potranca se asusta cada vez que se acerca al camino del bosque."
+      }
     },
     {
       "id": "corvin_ash",
@@ -574,7 +709,22 @@
       ],
       "quest_hooks": [
         "the_old_ferry_token"
-      ]
+      ],
+      "profile": {
+        "background": "Conoce el río desde niño y heredó la barca de su padre. Tras un accidente durante una crecida, se volvió cauteloso y supersticioso con ciertas corrientes.",
+        "goal": "Mantener el viejo cruce en funcionamiento mientras enseña a otro barquero.",
+        "voice": "Reservada, frases breves y referencias a señales del agua.",
+        "likes": [
+          "mañanas tranquilas",
+          "barcas bien cuidadas",
+          "promesas cumplidas"
+        ],
+        "dislikes": [
+          "navegar contra la corriente por orgullo",
+          "prisas"
+        ],
+        "private_tension": "No ha contado todos los detalles de la última travesía de su padre."
+      }
     },
     {
       "id": "lysette_vane",
@@ -600,7 +750,22 @@
       ],
       "quest_hooks": [
         "salt_on_the_window"
-      ]
+      ],
+      "profile": {
+        "background": "Alquimista itinerante formada por varios maestros independientes. Viaja con un pequeño laboratorio portátil y vende preparados útiles, evitando fórmulas que no comprende por completo.",
+        "goal": "Encontrar ingredientes raros y documentar sus propiedades sin poner a nadie en riesgo.",
+        "voice": "Curiosa, rápida y llena de preguntas; admite cuando no sabe algo.",
+        "likes": [
+          "experimentos controlados",
+          "libros de campo",
+          "ingredientes extraños"
+        ],
+        "dislikes": [
+          "recetas secretas peligrosas",
+          "desperdiciar muestras"
+        ],
+        "private_tension": "Una mezcla salina reaccionó de forma inesperada cerca del muelle y busca repetir el fenómeno con seguridad."
+      }
     },
     {
       "id": "darian_wick",
@@ -627,7 +792,22 @@
       ],
       "quest_hooks": [
         "the_map_with_no_road"
-      ]
+      ],
+      "profile": {
+        "background": "Cartógrafo retirado que pasó décadas dibujando caminos, ríos y pasos de montaña. Perdió parte de la vista de un ojo y ahora enseña a viajeros a leer el terreno.",
+        "goal": "Corregir los mapas locales antes de que una ruta mal dibujada cause otra tragedia.",
+        "voice": "Irónico, paciente y meticuloso; corrige distancias de memoria.",
+        "likes": [
+          "mapas anotados",
+          "viajeros observadores",
+          "buen papel"
+        ],
+        "dislikes": [
+          "mapas copiados sin comprobar",
+          "atajos inventados"
+        ],
+        "private_tension": "Tiene un mapa antiguo con un camino que no aparece en ninguna carta moderna."
+      }
     }
   ],
   "quest_hooks": [
@@ -749,5 +929,122 @@
     "independent_quest_hooks": 8,
     "all_interactive_npcs_adult": true,
     "all_locations_provisional": true
-  }
+  },
+  "social_links": [
+    {
+      "between": [
+        "mara_veld",
+        "selka_rinn"
+      ],
+      "type": "business_alliance",
+      "detail": "Mara encarga a Selka uniformes resistentes para los cargadores; ambas discuten precios, pero se respetan."
+    },
+    {
+      "between": [
+        "oren_hale",
+        "brannic_dowe"
+      ],
+      "type": "old_friendship",
+      "detail": "Brannic guarda una mesa para Oren después del cierre de la forja; Oren repara sin cobrar las bisagras de la taberna."
+    },
+    {
+      "between": [
+        "iva_morren",
+        "corvin_ash"
+      ],
+      "type": "professional_friction",
+      "detail": "Iva exige registros precisos; Corvin considera que el río no siempre obedece a un horario. No son enemigos."
+    },
+    {
+      "between": [
+        "tovin_reed",
+        "nella_ferrow"
+      ],
+      "type": "friendly_rivalry",
+      "detail": "Compiten por quién detecta primero los cambios del clima y las señales de los animales."
+    },
+    {
+      "between": [
+        "sister_alenne",
+        "darian_wick"
+      ],
+      "type": "research_exchange",
+      "detail": "Intercambian mapas y relatos antiguos, sin asumir que una leyenda sea un hecho."
+    },
+    {
+      "between": [
+        "garran_pike",
+        "mara_veld"
+      ],
+      "type": "civic_cooperation",
+      "detail": "Garran consulta a Mara cuando necesita reconstruir el recorrido de una mercancía perdida."
+    },
+    {
+      "between": [
+        "lysette_vane",
+        "oren_hale"
+      ],
+      "type": "craft_collaboration",
+      "detail": "Lysette compra recipientes resistentes y Oren pide ocasionalmente compuestos seguros para templar herramientas."
+    }
+  ],
+  "life_events": [
+    {
+      "id": "market_opening",
+      "period": "dawn",
+      "district": "market_ward",
+      "participants": [
+        "mara_veld"
+      ],
+      "activity": "abrir puestos, revisar mercancía y actualizar precios"
+    },
+    {
+      "id": "forge_shift",
+      "period": "morning",
+      "district": "craft_lane",
+      "participants": [
+        "oren_hale"
+      ],
+      "activity": "forja activa, reparaciones y entrega de encargos"
+    },
+    {
+      "id": "quay_unloading",
+      "period": "morning",
+      "district": "river_quay",
+      "participants": [
+        "iva_morren",
+        "tovin_reed"
+      ],
+      "activity": "descarga de embarcaciones, revisión de redes y movimiento de carga"
+    },
+    {
+      "id": "shrine_pause",
+      "period": "midday",
+      "district": "shrine_court",
+      "participants": [
+        "sister_alenne"
+      ],
+      "activity": "limpieza del santuario y atención a visitantes"
+    },
+    {
+      "id": "lantern_house_evening",
+      "period": "evening",
+      "district": "lantern_row",
+      "participants": [
+        "brannic_dowe",
+        "oren_hale",
+        "selka_rinn"
+      ],
+      "activity": "cena, charla, rumores y música ocasional"
+    },
+    {
+      "id": "quay_patrol",
+      "period": "night",
+      "district": "river_quay",
+      "participants": [
+        "garran_pike"
+      ],
+      "activity": "ronda de faroles y comprobación de almacenes"
+    }
+  ]
 }
