@@ -17,7 +17,7 @@ static func build_shoreline(alignment: Dictionary, wall_material: Material = nul
 	root.set_meta("final_art_ready", false)
 	root.set_meta("terrain_seam_verified", false)
 
-	var wall_group := StaticBody3D.new()
+	var wall_group := Node3D.new()
 	wall_group.name = "NorthQuayRetainingWall"
 	wall_group.set_meta("material_required", wall_material == null)
 	var wall_segments := 0

@@ -13,6 +13,9 @@ class_name BrackenfordSceneAssembler
 @export var riverbed_material: Material
 @export var pier_deck_material: Material
 @export var pier_timber_material: Material
+@export var quay_wall_material: Material
+@export var shoreline_gravel_material: Material
+@export var shoreline_mud_material: Material
 
 
 func _ready() -> void:
@@ -27,7 +30,7 @@ func assemble() -> bool:
 		push_error("Brackenford assembly stopped because a required manifest could not be loaded.")
 		return false
 
-	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver", "GeneratedHarbor"]:
+	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver", "GeneratedHarbor", "GeneratedShoreline"]:
 		var previous := get_node_or_null(child_name)
 		if previous != null:
 			remove_child(previous)
@@ -65,8 +68,18 @@ func assemble() -> bool:
 	harbor.name = "GeneratedHarbor"
 	add_child(harbor)
 
-	set_meta("assembly_status", "terrain_street_river_and_harbor_blockout")
+	var shoreline := BrackenfordShorelineBuilder.build_shoreline(
+		river_alignment,
+		quay_wall_material,
+		shoreline_gravel_material,
+		shoreline_mud_material
+	)
+	shoreline.name = "GeneratedShoreline"
+	add_child(shoreline)
+
+	set_meta("assembly_status", "terrain_street_river_harbor_and_shoreline_blockout")
 	set_meta("final_art_ready", false)
+	set_meta("shoreline_integration", "provisional_geometry_materials_and_terrain_seams_pending")
 	return true
 
 
