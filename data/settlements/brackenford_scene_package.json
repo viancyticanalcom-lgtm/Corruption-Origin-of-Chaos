@@ -1,0 +1,180 @@
+{
+  "settlement_id": "brackenford",
+  "status": "provisional_scene_package_and_streaming_plan",
+  "coordinate_system": "Local X/Z; Y elevation; metres. Uses anchors from brackenford_exterior.json and plots from brackenford_site_plan.json.",
+  "district_chunks": [
+    {
+      "id": "river_quay",
+      "anchor": [
+        -120,
+        -45
+      ],
+      "load_radius_m": 105,
+      "priority": 1,
+      "contents": [
+        "quay terrain and retaining wall",
+        "three piers and cargo crane",
+        "harbor office",
+        "net loft",
+        "ferryman cottage",
+        "watch house",
+        "river edge dressing"
+      ],
+      "keep_loaded_with": [
+        "market_ward"
+      ],
+      "unload_rule": "Unload only when player is outside radius and no active interaction or quest target references the chunk."
+    },
+    {
+      "id": "market_ward",
+      "anchor": [
+        0,
+        0
+      ],
+      "load_radius_m": 95,
+      "priority": 0,
+      "contents": [
+        "market terrace and square",
+        "market hall",
+        "Tide & Tallow",
+        "street junctions",
+        "well and covered stalls"
+      ],
+      "keep_loaded_with": [
+        "river_quay",
+        "craft_lane"
+      ],
+      "unload_rule": "Central navigation hub; retain while player is in any adjacent town district."
+    },
+    {
+      "id": "lantern_row",
+      "anchor": [
+        -35,
+        -115
+      ],
+      "load_radius_m": 75,
+      "priority": 2,
+      "contents": [
+        "lower residential terrace",
+        "Lantern House",
+        "residential lane",
+        "lantern props and rain barrels"
+      ],
+      "keep_loaded_with": [
+        "river_quay"
+      ],
+      "unload_rule": "Keep inn interior scene separately loadable; do not unload during an active room visit."
+    },
+    {
+      "id": "craft_lane",
+      "anchor": [
+        55,
+        65
+      ],
+      "load_radius_m": 90,
+      "priority": 1,
+      "contents": [
+        "craft terrace and retaining walls",
+        "Red Anvil and work yard",
+        "Hide & Hackle",
+        "Silver Thimble",
+        "smith court"
+      ],
+      "keep_loaded_with": [
+        "market_ward",
+        "shrine_court"
+      ],
+      "unload_rule": "Keep active shop or crafting interaction alive until interaction closes."
+    },
+    {
+      "id": "shrine_court",
+      "anchor": [
+        95,
+        -5
+      ],
+      "load_radius_m": 70,
+      "priority": 2,
+      "contents": [
+        "upper shrine terrace",
+        "shrine building",
+        "forecourt",
+        "standing stones and herb beds"
+      ],
+      "keep_loaded_with": [
+        "craft_lane"
+      ],
+      "unload_rule": "Shrine interior can stream independently from exterior."
+    },
+    {
+      "id": "east_gate",
+      "anchor": [
+        145,
+        105
+      ],
+      "load_radius_m": 90,
+      "priority": 2,
+      "contents": [
+        "east gate rise",
+        "stables and turning yard",
+        "gatehouse",
+        "road transition to Greenveil Forest"
+      ],
+      "keep_loaded_with": [
+        "craft_lane"
+      ],
+      "unload_rule": "Regional exit transition must complete before unloading town navigation anchors."
+    }
+  ],
+  "shared_world_systems": {
+    "terrain": "one continuous heightfield or authored mesh set with district material layers; avoid visible seams at chunk borders",
+    "river": "continuous water surface and shoreline collision across quay and adjacent chunks",
+    "navigation": "one connected pedestrian route graph; chunk borders must not create navigation gaps",
+    "lighting": "shared time-of-day and ambient environment; district-specific local lights",
+    "audio": "district ambience crossfades by proximity; no duplicated persistent ambience emitters",
+    "npc_persistence": "NPC schedule and current task live in world state, not in disposable district scene nodes"
+  },
+  "streaming_rules": {
+    "preload_margin_m": 25,
+    "unload_hysteresis_m": 20,
+    "max_simultaneous_district_chunks": 4,
+    "never_unload_player_chunk": true,
+    "never_unload_active_interaction": true,
+    "never_unload_quest_critical_actor": true,
+    "retain_neighbor_navigation_links": true,
+    "avoid_load_unload_chatter": true
+  },
+  "scene_build_order": [
+    "continuous terrain and river basin",
+    "district terrain layers and retaining walls",
+    "street and vertical navigation surfaces",
+    "building shells and entrances",
+    "roof silhouettes and landmark sightlines",
+    "piers, shoreline and water",
+    "collisions and navigation bake",
+    "district dressing, lights and audio",
+    "NPC spawn anchors and schedule hooks",
+    "LOD and streaming integration"
+  ],
+  "device_profile": {
+    "target_device_class": "low-mid Android, including Infinix X6515 as a later validation target",
+    "renderer": "Godot Compatibility / OpenGL",
+    "initial_fps_objective": 30,
+    "quality_scaling_order": [
+      "render resolution",
+      "shadow distance and quality",
+      "distant foliage density",
+      "distant clutter",
+      "water reflection detail",
+      "particle density"
+    ],
+    "non_negotiable_visuals": [
+      "human-scale proportions",
+      "distinct building silhouettes",
+      "real window and door depth",
+      "coherent materials",
+      "readable terrain elevation"
+    ],
+    "status": "unverified; no device benchmark or playable scene exists"
+  },
+  "implementation_boundary": "This plan defines chunk ownership and streaming behavior. It does not create the scenes or implement a runtime streamer."
+}

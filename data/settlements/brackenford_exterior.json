@@ -1,0 +1,623 @@
+{
+  "settlement_id": "brackenford",
+  "region_id": "greenveil_march",
+  "status": "provisional_exterior_blockout",
+  "units": "metres",
+  "coordinate_note": "Local X/Z blockout coordinates. Elevations are metres above the quay datum. These are scene-authoring guides, not surveyed terrain or final scene geometry.",
+  "design_intent": "A compact working river port climbing from the western quay to a raised market, then east and north-east toward the forest road. Keep the river, docks and roofs readable as one coherent town silhouette.",
+  "districts": [
+    {
+      "id": "market_ward",
+      "center": [
+        0,
+        0
+      ],
+      "elevation_m": 3,
+      "plaza": {
+        "id": "market_square",
+        "size_m": [
+          34,
+          28
+        ],
+        "surface": "irregular_worn_limestone",
+        "features": [
+          "central_well",
+          "covered_stalls",
+          "notice_board",
+          "two_shade_trees"
+        ],
+        "clear_route_width_m": 5
+      }
+    },
+    {
+      "id": "river_quay",
+      "center": [
+        -120,
+        -45
+      ],
+      "elevation_m": 0,
+      "plaza": {
+        "id": "cargo_apron",
+        "size_m": [
+          48,
+          18
+        ],
+        "surface": "stone_cobble_and_timber",
+        "features": [
+          "cargo_winches",
+          "mooring_posts",
+          "fish_scale_tables",
+          "warehouse_loading_bays"
+        ],
+        "clear_route_width_m": 4
+      }
+    },
+    {
+      "id": "craft_lane",
+      "center": [
+        55,
+        65
+      ],
+      "elevation_m": 5,
+      "plaza": {
+        "id": "smith_court",
+        "size_m": [
+          22,
+          18
+        ],
+        "surface": "compacted_stone_and_gravel",
+        "features": [
+          "forge_work_yard",
+          "covered_repair_bench",
+          "wood_stack"
+        ],
+        "clear_route_width_m": 3
+      }
+    },
+    {
+      "id": "shrine_court",
+      "center": [
+        95,
+        -5
+      ],
+      "elevation_m": 7,
+      "plaza": {
+        "id": "shrine_forecourt",
+        "size_m": [
+          20,
+          16
+        ],
+        "surface": "aged_flagstone",
+        "features": [
+          "herb_beds",
+          "standing_stones",
+          "quiet_bench"
+        ],
+        "clear_route_width_m": 3
+      }
+    },
+    {
+      "id": "lantern_row",
+      "center": [
+        -35,
+        -115
+      ],
+      "elevation_m": 2,
+      "plaza": {
+        "id": "lantern_lane_widening",
+        "size_m": [
+          18,
+          12
+        ],
+        "surface": "worn_cobble",
+        "features": [
+          "overhead_lanterns",
+          "public_notice_post",
+          "rain_barrels"
+        ],
+        "clear_route_width_m": 2.5
+      }
+    },
+    {
+      "id": "east_gate",
+      "center": [
+        145,
+        105
+      ],
+      "elevation_m": 9,
+      "plaza": {
+        "id": "east_gate_approach",
+        "size_m": [
+          24,
+          16
+        ],
+        "surface": "packed_gravel_and_stone",
+        "features": [
+          "gatehouse",
+          "roadside_trough",
+          "watch_platform"
+        ],
+        "clear_route_width_m": 4
+      }
+    }
+  ],
+  "street_nodes": [
+    {
+      "id": "market_center",
+      "district": "market_ward",
+      "position": [
+        0,
+        0,
+        3
+      ],
+      "kind": "plaza"
+    },
+    {
+      "id": "market_south",
+      "district": "market_ward",
+      "position": [
+        -25,
+        -28,
+        2
+      ],
+      "kind": "junction"
+    },
+    {
+      "id": "quay_ramp_top",
+      "district": "river_quay",
+      "position": [
+        -76,
+        -22,
+        2
+      ],
+      "kind": "ramp_top"
+    },
+    {
+      "id": "quay_apron",
+      "district": "river_quay",
+      "position": [
+        -120,
+        -45,
+        0
+      ],
+      "kind": "dock_apron"
+    },
+    {
+      "id": "lantern_crossing",
+      "district": "lantern_row",
+      "position": [
+        -55,
+        -90,
+        1.5
+      ],
+      "kind": "junction"
+    },
+    {
+      "id": "craft_junction",
+      "district": "craft_lane",
+      "position": [
+        42,
+        45,
+        4.5
+      ],
+      "kind": "junction"
+    },
+    {
+      "id": "shrine_steps",
+      "district": "shrine_court",
+      "position": [
+        80,
+        8,
+        6
+      ],
+      "kind": "stair_landing"
+    },
+    {
+      "id": "east_gate_inner",
+      "district": "east_gate",
+      "position": [
+        132,
+        92,
+        8.5
+      ],
+      "kind": "gate"
+    },
+    {
+      "id": "east_gate_outer",
+      "district": "east_gate",
+      "position": [
+        160,
+        118,
+        9
+      ],
+      "kind": "region_exit"
+    }
+  ],
+  "street_edges": [
+    {
+      "id": "market_to_quay",
+      "from": "market_center",
+      "to": "quay_ramp_top",
+      "width_m": 6,
+      "surface": "setts_and_worn_stone",
+      "slope_max_percent": 8,
+      "traffic": [
+        "pedestrian",
+        "handcart",
+        "light_wagon"
+      ],
+      "route_type": "main_street"
+    },
+    {
+      "id": "quay_ramp",
+      "from": "quay_ramp_top",
+      "to": "quay_apron",
+      "width_m": 5,
+      "surface": "rough_stone_ramp",
+      "slope_max_percent": 10,
+      "traffic": [
+        "pedestrian",
+        "handcart"
+      ],
+      "route_type": "dock_access"
+    },
+    {
+      "id": "market_to_south",
+      "from": "market_center",
+      "to": "market_south",
+      "width_m": 4,
+      "surface": "irregular_cobble",
+      "slope_max_percent": 6,
+      "traffic": [
+        "pedestrian",
+        "handcart"
+      ],
+      "route_type": "side_street"
+    },
+    {
+      "id": "south_to_lantern",
+      "from": "market_south",
+      "to": "lantern_crossing",
+      "width_m": 3.5,
+      "surface": "worn_cobble",
+      "slope_max_percent": 7,
+      "traffic": [
+        "pedestrian",
+        "handcart"
+      ],
+      "route_type": "residential_lane"
+    },
+    {
+      "id": "market_to_craft",
+      "from": "market_center",
+      "to": "craft_junction",
+      "width_m": 5,
+      "surface": "stone_setts",
+      "slope_max_percent": 7,
+      "traffic": [
+        "pedestrian",
+        "handcart",
+        "light_wagon"
+      ],
+      "route_type": "main_street"
+    },
+    {
+      "id": "craft_to_shrine",
+      "from": "craft_junction",
+      "to": "shrine_steps",
+      "width_m": 3.5,
+      "surface": "stone_paving",
+      "slope_max_percent": 8,
+      "traffic": [
+        "pedestrian",
+        "handcart"
+      ],
+      "route_type": "connector"
+    },
+    {
+      "id": "craft_to_gate",
+      "from": "craft_junction",
+      "to": "east_gate_inner",
+      "width_m": 5,
+      "surface": "packed_gravel_and_setts",
+      "slope_max_percent": 6,
+      "traffic": [
+        "pedestrian",
+        "handcart",
+        "light_wagon",
+        "mount"
+      ],
+      "route_type": "regional_road"
+    },
+    {
+      "id": "gate_to_outside",
+      "from": "east_gate_inner",
+      "to": "east_gate_outer",
+      "width_m": 6,
+      "surface": "compacted_gravel",
+      "slope_max_percent": 5,
+      "traffic": [
+        "pedestrian",
+        "handcart",
+        "light_wagon",
+        "mount"
+      ],
+      "route_type": "region_exit"
+    }
+  ],
+  "river": {
+    "flow_direction": "east_to_west",
+    "town_reach": "south_of_market_then_west_to_harbor",
+    "width_m_range": [
+      18,
+      32
+    ],
+    "depth_m_range": [
+      1.2,
+      4.5
+    ],
+    "navigation": "small_workboats_only",
+    "banks": [
+      {
+        "id": "north_bank",
+        "treatment": "stone_retaining_wall_near_quay_then_grassy_terraces",
+        "walkable": true
+      },
+      {
+        "id": "south_bank",
+        "treatment": "mud_gravel_reeds_and_scattered_willow",
+        "walkable": "intermittent"
+      }
+    ],
+    "water_art_targets": [
+      "layered shallow-to-deep color response",
+      "small directional ripples",
+      "soft sky and building reflections",
+      "subtle foam at stone edges",
+      "visible underwater stones in shallows"
+    ],
+    "safety_rules": [
+      "No abrupt invisible water collider edges",
+      "Dock edges require visible lips, posts or ropes",
+      "Wading depth and current strength must be readable"
+    ]
+  },
+  "harbor": {
+    "waterline_elevation_m": 0,
+    "piers": [
+      {
+        "id": "main_loading_pier",
+        "length_m": 32,
+        "width_m": 5,
+        "deck": "weathered_oak_planks",
+        "supports": "dark_wet_timber_piles",
+        "features": [
+          "bollards",
+          "cargo_crane",
+          "rope_fenders"
+        ]
+      },
+      {
+        "id": "fishers_pier",
+        "length_m": 18,
+        "width_m": 3.5,
+        "deck": "weathered_oak_planks",
+        "supports": "timber_piles",
+        "features": [
+          "small_boat_moorings",
+          "net_racks",
+          "gutting_table"
+        ]
+      },
+      {
+        "id": "ferry_landing",
+        "length_m": 12,
+        "width_m": 4,
+        "deck": "stone_and_timber",
+        "supports": "stone_abutment",
+        "features": [
+          "boarding_step",
+          "mooring_ring",
+          "lantern"
+        ]
+      }
+    ],
+    "shoreline_transitions": [
+      "stone_quay_wall_to_water",
+      "pebble_river_beach",
+      "muddy_reed_margin"
+    ],
+    "boat_clearance_m": 2.5
+  },
+  "vertical_connections": [
+    {
+      "id": "quay_to_market_ramp",
+      "from": "quay_apron",
+      "to": "quay_ramp_top",
+      "type": "broad_ramp",
+      "max_slope_percent": 10,
+      "steps": false
+    },
+    {
+      "id": "market_to_shrine_stairs",
+      "from": "craft_junction",
+      "to": "shrine_steps",
+      "type": "stone_stairs_with_adjacent_walkable_ramp",
+      "max_slope_percent": 8,
+      "steps": true
+    },
+    {
+      "id": "east_gate_rise",
+      "from": "craft_junction",
+      "to": "east_gate_inner",
+      "type": "graded_road",
+      "max_slope_percent": 6,
+      "steps": false
+    }
+  ],
+  "bridges": [
+    {
+      "id": "old_mill_bridge_approach",
+      "role": "regional_landmark_connection",
+      "position": [
+        -205,
+        12
+      ],
+      "span_m": 24,
+      "deck_width_m": 4.5,
+      "structure": "stone_arch_with_weathered_masonry",
+      "connects": [
+        "river_farms",
+        "brackenford"
+      ],
+      "status": "regional_connection_not_town_centerpiece"
+    }
+  ],
+  "navigation_rules": {
+    "minimum_pedestrian_clear_width_m": 1.8,
+    "preferred_main_route_width_m": 4,
+    "door_and_shopfront_clearance_m": 1.2,
+    "no_blocking_props_in_route": true,
+    "stairs_need_landing": true,
+    "ramps_need_visible_edges": true,
+    "dock_walkways_need_fall_protection_or_clear_edge_cues": true,
+    "npc_work_areas_may_be_busy_but_must_preserve_a_bypass": true
+  },
+  "sightlines": [
+    {
+      "id": "harbor_to_lantern_house",
+      "from": "main_loading_pier",
+      "target": "lantern_row_roofline",
+      "purpose": "town_identity"
+    },
+    {
+      "id": "market_to_shrine_roof",
+      "from": "market_square",
+      "target": "shrine_court",
+      "purpose": "orientation"
+    },
+    {
+      "id": "east_gate_to_forest",
+      "from": "east_gate_outer",
+      "target": "greenveil_forest",
+      "purpose": "regional_navigation"
+    },
+    {
+      "id": "upper_street_to_sea",
+      "from": "craft_junction",
+      "target": "western_harbor_horizon",
+      "purpose": "coastal_presence"
+    }
+  ],
+  "environment_zones": [
+    {
+      "id": "quay_salt_wear",
+      "materials": [
+        "wet_stone",
+        "salt_stained_limestone",
+        "dark_oak",
+        "oxidized_iron"
+      ],
+      "vegetation": [
+        "rope_planters",
+        "sparse_sea_grass"
+      ],
+      "clutter_density": "high_but_ordered"
+    },
+    {
+      "id": "market_lived_in",
+      "materials": [
+        "worn_limestone",
+        "timber",
+        "canvas",
+        "plaster"
+      ],
+      "vegetation": [
+        "two_mature_shade_trees",
+        "herb_pots"
+      ],
+      "clutter_density": "medium"
+    },
+    {
+      "id": "craft_smoke",
+      "materials": [
+        "soot_darkened_stone",
+        "charred_timber",
+        "iron",
+        "gravel"
+      ],
+      "vegetation": [
+        "small_resilient_shrubs"
+      ],
+      "clutter_density": "medium"
+    },
+    {
+      "id": "shrine_quiet",
+      "materials": [
+        "aged_flagstone",
+        "mossed_stone",
+        "weathered_wood"
+      ],
+      "vegetation": [
+        "herb_beds",
+        "climbing_vines",
+        "small_flowering_plants"
+      ],
+      "clutter_density": "low"
+    },
+    {
+      "id": "lantern_residential",
+      "materials": [
+        "plaster",
+        "timber",
+        "slate",
+        "aged_copper"
+      ],
+      "vegetation": [
+        "window_boxes",
+        "courtyard_vines"
+      ],
+      "clutter_density": "medium"
+    },
+    {
+      "id": "east_gate_edge",
+      "materials": [
+        "packed_earth",
+        "rough_stone",
+        "timber",
+        "iron"
+      ],
+      "vegetation": [
+        "hedgerow",
+        "fern_edges",
+        "roadside_grass"
+      ],
+      "clutter_density": "low"
+    }
+  ],
+  "visual_quality_gate": {
+    "target": "high_quality_anime_semi_realistic_3d",
+    "required": [
+      "believable building proportions and roof silhouettes",
+      "rich PBR material response",
+      "hand-authored shoreline and river transitions",
+      "layered vegetation with varied scale",
+      "readable wear, drainage and waterline details",
+      "coherent lighting at daylight, dusk and night"
+    ],
+    "forbidden_final_art": [
+      "primitive cube buildings",
+      "voxel or block terrain",
+      "obvious low-poly village kits",
+      "flat unlit materials",
+      "repeated identical facades"
+    ],
+    "optimization": [
+      "LOD by authored silhouette tiers",
+      "instance repeated props and vegetation",
+      "stream distant district groups",
+      "use occlusion without removing playable route geometry",
+      "preserve material definition in low settings"
+    ]
+  }
+}

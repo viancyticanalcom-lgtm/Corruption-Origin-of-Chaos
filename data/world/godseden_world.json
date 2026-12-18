@@ -1,0 +1,180 @@
+{
+  "world_id": "godseden",
+  "display_name": "Godseden",
+  "status": "working_world_proposal",
+  "continent": true,
+  "notes": [
+    "This is a provisional world layout, not immutable canon.",
+    "Cardinal directions are reserved as lore associations for the Four Legendary Beasts; their locations are not assigned here.",
+    "The central corruption mystery is not explained by regional rumours."
+  ],
+  "first_region": {
+    "id": "greenveil_march",
+    "name": "Greenveil March",
+    "status": "provisional_first_playable_region",
+    "scale_km": {
+      "width": 12,
+      "height": 10
+    },
+    "anchor": {
+      "x": 0,
+      "z": 0
+    },
+    "geography": {
+      "west": "rugged coast, cliffs, sheltered inlet and sea caves",
+      "center": "river valley, farms, road network and market town",
+      "east": "dense temperate forest and wooded ridge",
+      "north": "old watch ridge and mountain foothills",
+      "underground": "underroot cave network beneath the forested ridge"
+    },
+    "subregions": [
+      {
+        "id": "river_farms",
+        "name": "River Farms",
+        "biome": "heartland",
+        "center": [
+          0,
+          0
+        ],
+        "radius_km": 2.2,
+        "scene": "",
+        "settlement": false,
+        "dungeon": false,
+        "landmarks": [
+          "Mill Bridge",
+          "Three-Well Farm",
+          "Old Ferry Crossing"
+        ]
+      },
+      {
+        "id": "brackenford",
+        "name": "Brackenford",
+        "biome": "heartland",
+        "center": [
+          -1.2,
+          0.4
+        ],
+        "radius_km": 1.1,
+        "scene": "",
+        "settlement": true,
+        "dungeon": false,
+        "landmarks": [
+          "Market Square",
+          "Harbor Docks",
+          "Craft Lane",
+          "Shrine Court",
+          "The Lantern House"
+        ]
+      },
+      {
+        "id": "saltwind_coast",
+        "name": "Saltwind Coast",
+        "biome": "coast",
+        "center": [
+          -4,
+          0.5
+        ],
+        "radius_km": 2.4,
+        "scene": "",
+        "settlement": false,
+        "dungeon": false,
+        "landmarks": [
+          "Windcut Cliffs",
+          "Tide Pools",
+          "Wreckers' Beach",
+          "Sea Cave Mouth"
+        ]
+      },
+      {
+        "id": "greenveil_forest",
+        "name": "Greenveil Forest",
+        "biome": "forest",
+        "center": [
+          3.1,
+          0.7
+        ],
+        "radius_km": 3,
+        "scene": "",
+        "settlement": false,
+        "dungeon": false,
+        "landmarks": [
+          "Mosswater Stream",
+          "Charcoal Camp",
+          "Hollow Oak Clearing",
+          "Old Boundary Stones"
+        ]
+      },
+      {
+        "id": "old_watch_ridge",
+        "name": "Old Watch Ridge",
+        "biome": "mountain",
+        "center": [
+          0.8,
+          4
+        ],
+        "radius_km": 1.8,
+        "scene": "",
+        "settlement": false,
+        "dungeon": false,
+        "landmarks": [
+          "Broken Watchtower",
+          "Ridge Trail",
+          "High Lookout"
+        ]
+      },
+      {
+        "id": "underroot_caverns",
+        "name": "Underroot Caverns",
+        "biome": "underground",
+        "center": [
+          2.5,
+          2
+        ],
+        "radius_km": 1,
+        "scene": "",
+        "settlement": false,
+        "dungeon": true,
+        "landmarks": [
+          "Root Hall",
+          "Flooded Gallery",
+          "Sealed Lower Door"
+        ]
+      }
+    ],
+    "routes": [
+      [
+        "river_farms",
+        "brackenford",
+        "river_road"
+      ],
+      [
+        "brackenford",
+        "saltwind_coast",
+        "harbor_path"
+      ],
+      [
+        "brackenford",
+        "greenveil_forest",
+        "east_gate_track"
+      ],
+      [
+        "greenveil_forest",
+        "old_watch_ridge",
+        "ridge_switchback"
+      ],
+      [
+        "greenveil_forest",
+        "underroot_caverns",
+        "root_sink"
+      ]
+    ],
+    "content_targets": {
+      "independent_quests": 8,
+      "character_quests": 3,
+      "optional_dungeon_count": 1,
+      "major_settlement_count": 1,
+      "accessible_interiors_target": 8,
+      "adult_interactable_characters_only": true
+    }
+  }
+}
