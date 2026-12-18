@@ -20,6 +20,26 @@ static func validate(manifest: Dictionary) -> Array[String]:
 	var issues: Array[String] = []
 	if String(manifest.get("settlement_id", "")).is_empty():
 		issues.append("Settlement is missing settlement_id.")
+	var layout: Variant = manifest.get("layout", {})
+	if not layout is Dictionary:
+		issues.append("layout must be an object.")
+		return issues
+	var district_ids: Dictionary = {}
+	var districts: Variant = layout.get("districts", [])
+	if not districts is Array:
+		issues.append("layout.districts must be an array.")
+		return issues
+	for district in districts:
+		if not district is Dictionary:
+			issues.append("District entry is not an object.")
+			continue
+		var district_id := String(district.get("id", ""))
+		if district_id.is_empty():
+			issues.append("District is missing id.")
+		elif district_ids.has(district_id):
+			issues.append("Duplicate district id: %s" % district_id)
+		else:
+			district_ids[district_id] = true
 	var buildings: Variant = manifest.get("buildings", [])
 	if not buildings is Array:
 		issues.append("buildings must be an array.")
@@ -36,6 +56,9 @@ static func validate(manifest: Dictionary) -> Array[String]:
 			issues.append("Duplicate building id: %s" % building_id)
 		else:
 			building_ids[building_id] = true
+		var district_id := String(building.get("district", ""))
+		if not district_ids.has(district_id):
+			issues.append("Building %s references unknown district: %s" % [building_id, district_id])
 	var npcs: Variant = manifest.get("npcs", [])
 	if not npcs is Array:
 		issues.append("npcs must be an array.")
@@ -56,6 +79,6 @@ static func validate(manifest: Dictionary) -> Array[String]:
 			issues.append("Interactive NPC must be an adult: %s" % npc_id)
 		for location_key in ["home", "workplace"]:
 			var location_id := String(npc.get(location_key, ""))
-			if not building_ids.has(location_id) and not manifest.get("layout", {}).get("districts", []).any(func(district): return String(district.get("id", "")) == location_id):
+			if not building_ids.has(location_id) and not district_ids.has(location_id):
 				issues.append("NPC %s references unknown %s: %s" % [npc_id, location_key, location_id])
 	return issues
