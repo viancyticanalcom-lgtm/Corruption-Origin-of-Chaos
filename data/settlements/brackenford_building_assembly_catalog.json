@@ -1,0 +1,78 @@
+{
+  "settlement_id": "brackenford",
+  "status": "scene_shells_generated_by_script_imported_hero_models_pending",
+  "buildings": [
+    {
+      "id": "market_hall",
+      "plot": "market_hall",
+      "visual_identity": "long civic timber market hall with covered arcade",
+      "replacement_model": null
+    },
+    {
+      "id": "tide_and_tallow",
+      "plot": "tide_and_tallow",
+      "visual_identity": "narrow plaster-and-timber merchant frontage with projecting sign"
+    },
+    {
+      "id": "red_anvil",
+      "plot": "red_anvil",
+      "visual_identity": "heavy stone forge with offset chimney and work yard",
+      "candidate_model": "https://tevy.dev/models/blacksmith-forge/v1/lod0.glb",
+      "candidate_license": "CC0-1.0",
+      "candidate_size_mb": 1.8,
+      "candidate_triangles": 9334,
+      "candidate_dimensions_m": [
+        9.39,
+        7.34,
+        7.03
+      ],
+      "candidate_status": "not_downloaded_fit_and_style_review_pending"
+    },
+    {
+      "id": "hide_and_hackle",
+      "plot": "hide_and_hackle",
+      "visual_identity": "compact leather workshop with drying gallery"
+    },
+    {
+      "id": "silver_thimble",
+      "plot": "silver_thimble",
+      "visual_identity": "refined tailor shop with tall workroom windows"
+    },
+    {
+      "id": "lantern_house",
+      "plot": "lantern_house",
+      "visual_identity": "three-storey harbor inn with balcony and lantern sign"
+    },
+    {
+      "id": "harbor_office",
+      "plot": "harbor_office",
+      "visual_identity": "compact stone civic office with tide marker"
+    },
+    {
+      "id": "net_loft",
+      "plot": "net_loft",
+      "visual_identity": "tall timber net loft with river-facing drying rack"
+    },
+    {
+      "id": "shrine_of_the_turning_tide",
+      "plot": "shrine_of_the_turning_tide",
+      "visual_identity": "small old stone shrine with copper ridge and standing stones"
+    },
+    {
+      "id": "east_gate_stables",
+      "plot": "east_gate_stables",
+      "visual_identity": "long stable with hitch rail and tack-room wing"
+    },
+    {
+      "id": "ferryman_cottage",
+      "plot": "ferryman_cottage",
+      "visual_identity": "small asymmetrical riverside cottage"
+    },
+    {
+      "id": "watch_house",
+      "plot": "watch_house",
+      "visual_identity": "two-storey quay watch post with bell bracket"
+    }
+  ],
+  "shared_asset_policy": "Keep each building identity and authored plot. Do not duplicate a single downloaded model across the town as a final solution."
+}
