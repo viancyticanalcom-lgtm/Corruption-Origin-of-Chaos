@@ -1,0 +1,122 @@
+{
+  "settlement_id": "brackenford",
+  "region_id": "greenveil_march",
+  "status": "provisional_river_alignment_blockout",
+  "units": "metres",
+  "coordinate_system": "Local X/Z with Y elevation. West is negative X, north is positive Z. The route is a provisional interpretation of the approved river intent, not final geography.",
+  "design_intent": "A navigable river enters from the eastern valley, runs south of Market Ward, then bends west along the north side of the harbor basin. Keep the main quay on the north bank and a more natural reed-and-gravel margin on the south bank.",
+  "waterline_elevation_m": 0,
+  "flow_direction": "east_to_west",
+  "navigation": "small_workboats_only",
+  "centerline_points": [
+    {
+      "id": "east_valley_entry",
+      "position": [
+        95,
+        -92
+      ],
+      "width_m": 22,
+      "depth_m": 2.2
+    },
+    {
+      "id": "southern_bend",
+      "position": [
+        48,
+        -98
+      ],
+      "width_m": 24,
+      "depth_m": 2.8
+    },
+    {
+      "id": "market_south_reach",
+      "position": [
+        0,
+        -94
+      ],
+      "width_m": 26,
+      "depth_m": 3.2
+    },
+    {
+      "id": "lantern_reach",
+      "position": [
+        -52,
+        -84
+      ],
+      "width_m": 28,
+      "depth_m": 3.5
+    },
+    {
+      "id": "quay_approach",
+      "position": [
+        -105,
+        -66
+      ],
+      "width_m": 30,
+      "depth_m": 4
+    },
+    {
+      "id": "harbor_basin",
+      "position": [
+        -158,
+        -48
+      ],
+      "width_m": 32,
+      "depth_m": 4.5
+    },
+    {
+      "id": "western_outflow",
+      "position": [
+        -215,
+        -28
+      ],
+      "width_m": 26,
+      "depth_m": 3
+    }
+  ],
+  "bank_zones": [
+    {
+      "id": "north_quay_bank",
+      "side": "north",
+      "treatment": "stone_retaining_wall_near_loading_quay_then_grassy_terraces",
+      "walkable": true
+    },
+    {
+      "id": "south_natural_bank",
+      "side": "south",
+      "treatment": "mud_gravel_reeds_scattered_willow_and_pebble_shelves",
+      "walkable": "intermittent"
+    }
+  ],
+  "pier_placement_proposals": [
+    {
+      "id": "main_loading_pier",
+      "near_centerline_point": "harbor_basin",
+      "bank": "north",
+      "shore_offset_m": 18,
+      "orientation": "perpendicular_to_local_flow",
+      "status": "provisional"
+    },
+    {
+      "id": "fishers_pier",
+      "near_centerline_point": "quay_approach",
+      "bank": "north",
+      "shore_offset_m": 17,
+      "orientation": "perpendicular_to_local_flow",
+      "status": "provisional"
+    },
+    {
+      "id": "ferry_landing",
+      "near_centerline_point": "lantern_reach",
+      "bank": "north",
+      "shore_offset_m": 16,
+      "orientation": "perpendicular_to_local_flow",
+      "status": "provisional"
+    }
+  ],
+  "implementation_notes": [
+    "Centerline positions and pier placements are provisional and must be reconciled with the final town terrain and building footprints.",
+    "The water surface is a visual mesh; do not use it as an invisible solid wall.",
+    "The riverbed collision is a blockout floor only. Final banks require sculpted terrain transitions, visible shallow shelves and authored shoreline materials.",
+    "Water shader, reflections, foam, current simulation and boat navigation are not included in this geometry builder."
+  ]
+}

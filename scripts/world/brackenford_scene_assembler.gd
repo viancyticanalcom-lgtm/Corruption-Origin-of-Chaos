@@ -1,13 +1,16 @@
 extends Node3D
 class_name BrackenfordSceneAssembler
 
-## Composes the current terrain and street foundations from the authored manifests.
+## Composes the current terrain, street and river foundations from authored manifests.
 ## Attach to a Node3D in a future Brackenford scene and assign final materials in the Inspector.
 
 @export_file("*.json") var exterior_manifest_path := "res://data/settlements/brackenford_exterior.json"
 @export_file("*.json") var site_plan_manifest_path := "res://data/settlements/brackenford_site_plan.json"
+@export_file("*.json") var river_alignment_path := "res://data/settlements/brackenford_river_alignment.json"
 @export var terrain_material: Material
 @export var street_materials: Dictionary = {}
+@export var river_water_material: Material
+@export var riverbed_material: Material
 
 
 func _ready() -> void:
@@ -17,16 +20,16 @@ func _ready() -> void:
 func assemble() -> bool:
 	var exterior := _load_manifest(exterior_manifest_path)
 	var site_plan := _load_manifest(site_plan_manifest_path)
-	if exterior.is_empty() or site_plan.is_empty():
+	var river_alignment := _load_manifest(river_alignment_path)
+	if exterior.is_empty() or site_plan.is_empty() or river_alignment.is_empty():
 		push_error("Brackenford assembly stopped because a required manifest could not be loaded.")
 		return false
 
-	var previous_terrain := get_node_or_null("GeneratedTerrain")
-	if previous_terrain != null:
-		previous_terrain.queue_free()
-	var previous_streets := get_node_or_null("GeneratedStreets")
-	if previous_streets != null:
-		previous_streets.queue_free()
+	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver"]:
+		var previous := get_node_or_null(child_name)
+		if previous != null:
+			remove_child(previous)
+			previous.queue_free()
 
 	var terrain := BrackenfordTerrainBuilder.build_terrain(
 		exterior,
@@ -43,7 +46,15 @@ func assemble() -> bool:
 	streets.name = "GeneratedStreets"
 	add_child(streets)
 
-	set_meta("assembly_status", "terrain_and_street_blockout")
+	var river := BrackenfordRiverBuilder.build_river(
+		river_alignment,
+		river_water_material,
+		riverbed_material
+	)
+	river.name = "GeneratedRiver"
+	add_child(river)
+
+	set_meta("assembly_status", "terrain_street_and_river_blockout")
 	set_meta("final_art_ready", false)
 	return true
 
