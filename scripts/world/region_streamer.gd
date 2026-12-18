@@ -11,6 +11,33 @@ signal region_unloaded(region_id: StringName)
 var _loaded_regions: Dictionary = {}
 var _loading_regions: Dictionary = {}
 
+func _process(_delta: float) -> void:
+	if _loading_regions.is_empty():
+		return
+	var pending_ids: Array = _loading_regions.keys()
+	for region_id_variant in pending_ids:
+		var region_id := StringName(region_id_variant)
+		var scene_path: String = _loading_regions[region_id]
+		var status := ResourceLoader.load_threaded_get_status(scene_path)
+		if status == ResourceLoader.THREAD_LOAD_IN_PROGRESS:
+			continue
+		_loading_regions.erase(region_id)
+		if status != ResourceLoader.THREAD_LOAD_LOADED:
+			push_error("Region failed to load: %s" % scene_path)
+			continue
+		var packed := ResourceLoader.load_threaded_get(scene_path) as PackedScene
+		if packed == null:
+			push_error("Loaded region is not a PackedScene: %s" % scene_path)
+			continue
+		var instance := packed.instantiate() as Node3D
+		if instance == null:
+			push_error("Region root must inherit Node3D: %s" % scene_path)
+			continue
+		var target_parent := region_parent if region_parent != null else self
+		target_parent.add_child(instance)
+		_loaded_regions[region_id] = instance
+		region_loaded.emit(region_id, instance)
+
 func load_region(region_id: StringName) -> void:
 	if _loaded_regions.has(region_id) or _loading_regions.has(region_id):
 		return
@@ -21,40 +48,16 @@ func load_region(region_id: StringName) -> void:
 	if definition == null:
 		push_warning("Unknown region: %s" % region_id)
 		return
-	if not ResourceLoader.exists(definition.scene_path):
-		push_error("Region scene does not exist: %s" % definition.scene_path)
+	if definition.scene_path.is_empty() or not ResourceLoader.exists(definition.scene_path):
+		push_error("Region scene is not configured or does not exist: %s" % definition.scene_path)
 		return
 
-	_loading_regions[region_id] = true
 	region_load_started.emit(region_id)
 	var request_error := ResourceLoader.load_threaded_request(definition.scene_path, "PackedScene")
 	if request_error != OK:
-		_loading_regions.erase(region_id)
 		push_error("Could not request region load: %s" % definition.scene_path)
 		return
-	_finish_threaded_load.call_deferred(region_id, definition.scene_path)
-
-func _finish_threaded_load(region_id: StringName, scene_path: String) -> void:
-	var status := ResourceLoader.load_threaded_get_status(scene_path)
-	if status == ResourceLoader.THREAD_LOAD_IN_PROGRESS:
-		_finish_threaded_load.call_deferred(region_id, scene_path)
-		return
-	_loading_regions.erase(region_id)
-	if status != ResourceLoader.THREAD_LOAD_LOADED:
-		push_error("Region failed to load: %s" % scene_path)
-		return
-	var packed := ResourceLoader.load_threaded_get(scene_path) as PackedScene
-	if packed == null:
-		push_error("Loaded region is not a PackedScene: %s" % scene_path)
-		return
-	var instance := packed.instantiate() as Node3D
-	if instance == null:
-		push_error("Region root must inherit Node3D: %s" % scene_path)
-		return
-	var target_parent := region_parent if region_parent != null else self
-	target_parent.add_child(instance)
-	_loaded_regions[region_id] = instance
-	region_loaded.emit(region_id, instance)
+	_loading_regions[region_id] = definition.scene_path
 
 func unload_region(region_id: StringName) -> void:
 	if not _loaded_regions.has(region_id):
