@@ -52,6 +52,9 @@ func assemble() -> bool:
 	var buildings := BrackenfordBuildingBuilder.build_buildings(site_plan, exterior, facades, building_materials)
 	buildings.name = "GeneratedBuildings"
 	add_child(buildings)
+	var dressing := BrackenfordDistrictDressingBuilder.build_dressing(exterior, dressing_materials)
+	dressing.name = "GeneratedDistrictDressing"
+	add_child(dressing)
 	set_meta("assembly_status", "terrain_streets_river_harbor_shoreline_building_shells_and_district_dressing")
 	set_meta("building_count", buildings.get_child_count())
 	set_meta("final_art_ready", false)
