@@ -1,0 +1,88 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/brackenford_scene_assembler.gd" id="1_assembler"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial"]
+sky_top_color = Color(0.12, 0.2, 0.31, 1)
+sky_horizon_color = Color(0.62, 0.68, 0.72, 1)
+ground_bottom_color = Color(0.12, 0.16, 0.13, 1)
+ground_horizon_color = Color(0.45, 0.48, 0.43, 1)
+energy_multiplier = 0.8
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMaterial")
+
+[sub_resource type="Environment" id="WorldEnvironment"]
+background_mode = 2
+sky = SubResource("Sky")
+tonemap_mode = 2
+tonemap_exposure = 1.05
+glow_enabled = false
+
+[sub_resource type="StandardMaterial3D" id="TerrainMaterial"]
+albedo_color = Color(0.24, 0.31, 0.22, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StreetMaterial"]
+albedo_color = Color(0.38, 0.36, 0.32, 1)
+roughness = 0.96
+
+[sub_resource type="StandardMaterial3D" id="GravelMaterial"]
+albedo_color = Color(0.34, 0.31, 0.25, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="WaterMaterial"]
+albedo_color = Color(0.08, 0.25, 0.32, 1)
+roughness = 0.22
+metallic = 0.08
+
+[sub_resource type="StandardMaterial3D" id="RiverbedMaterial"]
+albedo_color = Color(0.19, 0.18, 0.14, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="TimberMaterial"]
+albedo_color = Color(0.22, 0.13, 0.075, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="StoneWallMaterial"]
+albedo_color = Color(0.38, 0.37, 0.33, 1)
+roughness = 0.95
+
+[node name="Brackenford" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("WorldEnvironment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -32, 0)
+light_color = Color(1, 0.91, 0.78, 1)
+light_energy = 1.25
+shadow_enabled = true
+directional_shadow_max_distance = 180.0
+
+[node name="MapCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.819152, 0.573576, 0, -0.573576, 0.819152, 0, 245, 325)
+projection = 1
+size = 420.0
+current = true
+
+[node name="WorldAssembly" type="Node3D" parent="."]
+script = ExtResource("1_assembler")
+terrain_material = SubResource("TerrainMaterial")
+street_materials = {
+"setts_and_worn_stone": SubResource("StreetMaterial"),
+"rough_stone_ramp": SubResource("StreetMaterial"),
+"irregular_cobble": SubResource("StreetMaterial"),
+"worn_cobble": SubResource("StreetMaterial"),
+"stone_setts": SubResource("StreetMaterial"),
+"stone_paving": SubResource("StreetMaterial"),
+"packed_gravel_and_setts": SubResource("GravelMaterial"),
+"compacted_gravel": SubResource("GravelMaterial")
+}
+river_water_material = SubResource("WaterMaterial")
+riverbed_material = SubResource("RiverbedMaterial")
+pier_deck_material = SubResource("TimberMaterial")
+pier_timber_material = SubResource("TimberMaterial")
+quay_wall_material = SubResource("StoneWallMaterial")
+shoreline_gravel_material = SubResource("GravelMaterial")
+shoreline_mud_material = SubResource("RiverbedMaterial")

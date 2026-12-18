@@ -1,11 +1,12 @@
 ; Engine configuration file.
-; Corruption: Origin of Chaos - Godot 4 foundation.
+; Corruption: Origin of Chaos - Godseden world foundation.
 config_version=5
 
 [application]
 config/name="Corruption: Origin of Chaos"
 config/description="Third-person fantasy RPG set in Godseden."
-config/version="0.1.0-foundation"
+config/version="0.2.0-world-scene"
+run/main_scene="res://scenes/world/brackenford.tscn"
 
 [rendering]
 renderer/rendering_method="gl_compatibility"
