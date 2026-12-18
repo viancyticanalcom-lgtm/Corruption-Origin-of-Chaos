@@ -1,0 +1,117 @@
+{
+  "settlement_id": "brackenford",
+  "status": "workshop_asset_research",
+  "assets": [
+    {
+      "id": "tevy_blacksmith_forge_v1",
+      "name": "Blacksmith Forge",
+      "source": "https://tevy.dev/models/blacksmith-forge",
+      "pinned_download": "https://tevy.dev/models/blacksmith-forge/v1/lod0.glb",
+      "format": "GLB",
+      "license": "CC0 1.0",
+      "dimensions_m": [
+        9.39,
+        7.34,
+        7.03
+      ],
+      "lods": [
+        {
+          "level": 0,
+          "triangles": 9334,
+          "size_mb": 1.8
+        },
+        {
+          "level": 1,
+          "triangles": 6480,
+          "size_mb": 0.647
+        },
+        {
+          "level": 2,
+          "triangles": 1570,
+          "size_mb": 0.145
+        }
+      ],
+      "moving_parts": [
+        "bellows",
+        "grindstone"
+      ],
+      "features": [
+        "open-fronted oak-shingle workshop",
+        "stone forge hearth",
+        "hooded flue",
+        "leather bellows",
+        "anvil on stump",
+        "quench trough",
+        "tool racks",
+        "grindstone",
+        "charcoal heap"
+      ],
+      "candidate_for": [
+        "red_anvil_workshop_module",
+        "forge_activity_area"
+      ],
+      "decision": "strong_candidate_pending_actual_glb_inspection",
+      "caveats": [
+        "Open-fronted workshop, not a verified complete enclosed building.",
+        "Do not replace Red Anvil's custom facade or full building shell.",
+        "Inspect scale, pivots, materials, collision and Godot import before approval."
+      ]
+    },
+    {
+      "id": "3dassets_village_smithy",
+      "name": "Village smithy, open fronted",
+      "source": "https://3dassets.dev/assets/blacksmith-forge-and-armoury-blacksmith--bb9e9c8a-starter-scene",
+      "format": "GLB",
+      "license": "CC0 1.0",
+      "triangles": 42072,
+      "materials": 12,
+      "textures": 2,
+      "size_mb": 1.9,
+      "dimensions_m": [
+        16.42,
+        4.97,
+        17.478
+      ],
+      "ai_assisted_reported": true,
+      "decision": "secondary_comparison_candidate_only",
+      "caveats": [
+        "Higher geometry cost than Tevy forge.",
+        "AI-assisted workflow reported by listing.",
+        "Inspect actual visual quality and mesh before considering."
+      ]
+    },
+    {
+      "id": "mint_medieval_blacksmith_shop",
+      "name": "Medieval Blacksmith Shop",
+      "source": "https://mint.gg/free-3d-models/medieval-blacksmith-shop",
+      "license": "CC0 1.0",
+      "decision": "rejected_as_final_closeup_art",
+      "caveats": [
+        "Listing explicitly labels this asset low-poly."
+      ]
+    }
+  ],
+  "red_anvil_assignment": {
+    "use": "Tevy forge as a possible workshop module, not as the complete building.",
+    "preserve": [
+      "custom Red Anvil facade",
+      "full building shell",
+      "yard clearances",
+      "street identity"
+    ],
+    "approval_gate": [
+      "actual GLB visual review",
+      "scale and pivot review",
+      "material and texture review",
+      "Godot import and collision review",
+      "site-plan fit review"
+    ]
+  },
+  "project_status": {
+    "downloaded": false,
+    "imported": false,
+    "scene_modified": false,
+    "tests_run": false,
+    "build_run": false
+  }
+}
