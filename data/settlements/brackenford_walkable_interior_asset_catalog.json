@@ -1,0 +1,178 @@
+{
+  "audit_id": "brackenford_walkable_interiors_2026_12_18",
+  "status": "research_only_not_imported_or_tested",
+  "quality_gate": {
+    "preserve_authored_building_identity": true,
+    "require_walkable_openings_and_floors": true,
+    "verify_scale_stairs_doors_camera_collision_navigation": true,
+    "reject_low_poly_or_cutaway_as_final_hero_assets": true,
+    "no_bulk_import_without_individual_review": true,
+    "android_budget_requires_lod_and_texture_review": true
+  },
+  "candidates": [
+    {
+      "id": "sketchfab_medieval_building_interior_01",
+      "name": "Medieval Building with Interior",
+      "creator": "Pedro de Santi",
+      "source": "https://sketchfab.com/3d-models/medieval-building-with-interior-2d995df46dd4420093925736f411077b",
+      "license": "CC BY (confirm exact version and attribution string)",
+      "format": "downloadable format not confirmed",
+      "reported_triangles": 12800,
+      "reported_floors": 3,
+      "reported_features": [
+        "separate interior objects",
+        "separate windows",
+        "separate doors",
+        "stairs"
+      ],
+      "status": "priority_inspection_candidate",
+      "risks": [
+        "listing does not prove traversability",
+        "scale and collision unknown",
+        "attribution required"
+      ],
+      "potential_use": "structural reference for multi-floor building"
+    },
+    {
+      "id": "tevy_blacksmith_forge",
+      "name": "Blacksmith Forge",
+      "creator": "Tevy",
+      "source": "https://tevy.dev/models/blacksmith-forge",
+      "download": "https://tevy.dev/models/blacksmith-forge/v1/lod0.glb",
+      "license": "CC0-1.0",
+      "format": "GLB",
+      "reported_triangles": 9334,
+      "file_size_mb": 1.8,
+      "dimensions_m": [
+        9.39,
+        7.34,
+        7.03
+      ],
+      "lods": [
+        9334,
+        6480,
+        1570
+      ],
+      "reported_features": [
+        "open-fronted workshop",
+        "stone forge",
+        "bellows",
+        "anvil",
+        "quench trough",
+        "tool racks",
+        "grindstone"
+      ],
+      "status": "strong_functional_candidate_pending_inspection",
+      "risks": [
+        "open-fronted, not enclosed",
+        "may exceed authored workshop plot",
+        "materials, collision and moving parts uninspected"
+      ],
+      "potential_use": "forge work-area reference or selective base parts"
+    },
+    {
+      "id": "anyrpg_medieval_medium_house_interior",
+      "name": "Medieval Medium House Interior",
+      "creator": "AnyRPG / OpenGameArt",
+      "source": "https://getassetpack.com/asset/oga-medieval-medium-house-interior",
+      "license": "CC0 (verify original source chain on download)",
+      "format": "BLEND",
+      "reported_triangles": 10196,
+      "reported_features": [
+        "modular multi-floor layout",
+        "stairs",
+        "two roof configurations",
+        "two heights",
+        "plaster or brick skins",
+        "wide or narrow doors",
+        "chimney"
+      ],
+      "status": "priority_structural_candidate_pending_conversion",
+      "risks": [
+        "Blender source requires conversion",
+        "walkability, scale, hierarchy and collision unverified"
+      ],
+      "potential_use": "modular interior construction grammar"
+    },
+    {
+      "id": "sketchfab_medieval_building_interior_02",
+      "name": "Medieval Building with Interior 02",
+      "creator": "Pedro de Santi",
+      "source": "https://sketchfab.com/3d-models/medieval-building-with-interior-02-41172abc325741b1bf2d7b927fe2e51f",
+      "license": "CC BY (confirm exact version and attribution string)",
+      "format": "downloadable format not confirmed",
+      "reported_triangles": 14200,
+      "reported_floors": 4,
+      "reported_features": [
+        "separate interior objects",
+        "separate windows",
+        "separate doors",
+        "stairs"
+      ],
+      "status": "secondary_inspection_candidate",
+      "risks": [
+        "scale and collision unknown",
+        "attribution required",
+        "compatibility with candidate 01 unknown"
+      ],
+      "potential_use": "backup multi-floor architecture reference"
+    },
+    {
+      "id": "innerscene_blacksmith_corner",
+      "name": "Blacksmith workshop corner 4 x 3 m",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/blacksmith-s-workshop-corner-4bce5d7b",
+      "license": "CC0",
+      "format": "GLB",
+      "file_size_mb": 4.8,
+      "dimensions_m": [
+        4.23,
+        3.23,
+        3
+      ],
+      "reported_features": [
+        "brick forge and hood",
+        "anvil",
+        "quench tank",
+        "vise bench",
+        "hammers",
+        "tongs",
+        "tools"
+      ],
+      "status": "selective_room_dressing_candidate",
+      "risks": [
+        "not a complete building",
+        "texture and geometry density uninspected"
+      ],
+      "potential_use": "blacksmith room dressing"
+    },
+    {
+      "id": "mint_cutaway_house_interior",
+      "name": "Cutaway House Interior",
+      "creator": "Mint",
+      "source": "https://mint.gg/free-3d-models/cutaway-house-interior",
+      "license": "CC0-1.0",
+      "format": "GLB",
+      "file_size_mb": 2.1,
+      "reported_triangles": 19906,
+      "reported_floors": 2,
+      "reported_features": [
+        "cutaway half-timbered house",
+        "wooden staircase",
+        "bedroom",
+        "kitchen furniture"
+      ],
+      "status": "rejected_as_playable_building_reference_only",
+      "risks": [
+        "one side intentionally cut away; dollhouse presentation"
+      ],
+      "potential_use": "room dressing and vertical layout reference"
+    }
+  ],
+  "next_actions": [
+    "inspect multi-floor Sketchfab building and AnyRPG modular house source",
+    "inspect Tevy forge GLB and compare scale to Red Anvil plot",
+    "verify license attribution and conversion pipeline",
+    "do not import or test until consolidated final integration phase"
+  ]
+}
