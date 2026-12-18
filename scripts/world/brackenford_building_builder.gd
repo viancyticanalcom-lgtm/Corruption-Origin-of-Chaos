@@ -90,7 +90,7 @@ static func _build_one(plot: Dictionary, profile: Dictionary, base_height: float
 	if id == "market_hall":
 		_add_market_arcade(root, width, depth, ground_h, timber_mat)
 	if id == "shrine_of_the_turning_tide":
-		_add_shrine_markers(root, width, depth, wall_mat, metal_mat)
+		_add_shrine_markers(root, width, depth, roof_y, wall_mat, metal_mat)
 	if id == "east_gate_stables":
 		_add_stable_rail(root, width, depth, timber_mat)
 	if id == "net_loft":
