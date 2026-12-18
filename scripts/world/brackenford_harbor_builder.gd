@@ -24,6 +24,7 @@ static func build_harbor(alignment: Dictionary, exterior: Dictionary, deck_mater
 		var pier := _build_pier(control, points, proposal, spec, deck_material, timber_material)
 		if pier != null:
 			root.add_child(pier)
+	_add_pier_fittings(root, str(spec.get("id", "")), width_m, length_m, timber_material, deck_material)
 	return root
 
 
@@ -137,3 +138,54 @@ static func _build_pier(point: Dictionary, all_points: Array, proposal: Dictiona
 			root.add_child(post_node)
 
 	return root
+
+
+static func _add_pier_fittings(root: Node3D, pier_id: String, width: float, length: float, timber: Material, deck_material: Material) -> void:
+	if pier_id == "main_loading_pier":
+		# A compact timber cargo derrick, scaled to the loading pier.
+		for side in [-1.0, 1.0]:
+			_add_prop_box(root, "CraneLeg", Vector3(0.34, 5.4, 0.34), Vector3(side * 1.25, 2.9, -length * 0.18), timber, deg_to_rad(side * -7.0))
+		_add_prop_box(root, "CraneCrossbeam", Vector3(3.2, 0.42, 0.42), Vector3(0, 5.55, -length * 0.18), timber, 0.0)
+		_add_prop_box(root, "CraneBrace", Vector3(0.22, 2.5, 0.22), Vector3(0.65, 4.15, -length * 0.18), timber, deg_to_rad(-28.0))
+		_add_prop_cylinder(root, "CranePulley", 0.38, 0.22, Vector3(0.0, 5.15, -length * 0.18), deck_material)
+		_add_prop_box(root, "CraneRope", Vector3(0.055, 2.2, 0.055), Vector3(0.0, 3.9, -length * 0.18), deck_material, 0.0)
+		for index in range(3):
+			_add_prop_box(root, "CargoCrate_%d" % index, Vector3(0.9, 0.85, 0.9), Vector3(-width * 0.22 + float(index) * 0.95, 0.9, length * 0.27), timber, 0.0)
+	elif pier_id == "fishers_pier":
+		for side in [-1.0, 1.0]:
+			_add_prop_box(root, "NetDryingPost", Vector3(0.14, 2.4, 0.14), Vector3(side * (width * 0.34), 1.45, -length * 0.12), timber, 0.0)
+		_add_prop_box(root, "NetDryingBeam", Vector3(width * 0.72, 0.14, 0.14), Vector3(0, 2.55, -length * 0.12), timber, 0.0)
+		_add_prop_box(root, "FishGuttingTable", Vector3(1.6, 0.16, 0.8), Vector3(width * 0.22, 1.0, length * 0.25), deck_material, 0.0)
+		_add_prop_box(root, "FishBarrel", Vector3(0.58, 0.82, 0.58), Vector3(-width * 0.22, 0.78, length * 0.28), timber, 0.0)
+	elif pier_id == "ferry_landing":
+		_add_prop_box(root, "FerryLanternPost", Vector3(0.16, 2.8, 0.16), Vector3(0, 1.7, -length * 0.35), timber, 0.0)
+		_add_prop_box(root, "FerryLantern", Vector3(0.42, 0.5, 0.42), Vector3(0, 3.15, -length * 0.35), deck_material, 0.0)
+		_add_prop_cylinder(root, "MooringRingBase", 0.24, 0.55, Vector3(0, 0.72, length * 0.32), deck_material)
+
+
+static func _add_prop_box(parent: Node3D, name: String, size: Vector3, position: Vector3, material: Material, rotation_z: float) -> void:
+	var mesh := BoxMesh.new()
+	mesh.size = size
+	var visual := MeshInstance3D.new()
+	visual.name = name
+	visual.mesh = mesh
+	visual.position = position
+	visual.rotation.z = rotation_z
+	if material != null:
+		visual.material_override = material
+	parent.add_child(visual)
+
+
+static func _add_prop_cylinder(parent: Node3D, name: String, radius: float, height: float, position: Vector3, material: Material) -> void:
+	var mesh := CylinderMesh.new()
+	mesh.top_radius = radius
+	mesh.bottom_radius = radius
+	mesh.height = height
+	mesh.radial_segments = 16
+	var visual := MeshInstance3D.new()
+	visual.name = name
+	visual.mesh = mesh
+	visual.position = position
+	if material != null:
+		visual.material_override = material
+	parent.add_child(visual)
