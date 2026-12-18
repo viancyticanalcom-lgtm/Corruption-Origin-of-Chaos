@@ -1,0 +1,291 @@
+{
+  "settlement_id": "brackenford",
+  "status": "asset_backed_dressing_plan_candidate",
+  "units": "metres",
+  "coordinate_system": "Local X/Z; Y elevation. North is positive Z. Positions are provisional and must be reconciled with final pier transforms and terrain.",
+  "visual_intent": "A working medieval river harbor with layered cargo activity, fishing equipment, worn timber, rope, iron fittings and weathered stone. Avoid a pristine marina or modern commercial port appearance.",
+  "rules": {
+    "preserve_pedestrian_route_width_m": 2,
+    "keep_pier_centerline_clear": true,
+    "no_props_on_ramp_clearance": true,
+    "no_prop_blocks_boat_clearance": true,
+    "use_instancing_for_repeated_small_props": true,
+    "closeup_props_need_authored_pbr_or_detailed_mesh": true,
+    "no_low_poly_asset_as_final_hero_prop": true
+  },
+  "zones": [
+    {
+      "id": "river_quay_cargo_apron",
+      "anchor": [
+        -120,
+        -45,
+        0
+      ],
+      "mood": "busy but ordered loading apron",
+      "placements": [
+        {
+          "id": "cargo_crane",
+          "asset_role": "small timber harbor crane",
+          "position": [
+            -132,
+            -39,
+            0
+          ],
+          "rotation_y_deg": 90,
+          "scale": 1,
+          "priority": "hero"
+        },
+        {
+          "id": "cargo_stack_a",
+          "asset_role": "mixed timber crates and two barrels",
+          "position": [
+            -127,
+            -50,
+            0
+          ],
+          "rotation_y_deg": 18,
+          "scale": 1,
+          "priority": "mid"
+        },
+        {
+          "id": "cargo_stack_b",
+          "asset_role": "rope-bound cargo bundles and one barrel",
+          "position": [
+            -115,
+            -53,
+            0
+          ],
+          "rotation_y_deg": -12,
+          "scale": 1,
+          "priority": "mid"
+        },
+        {
+          "id": "quay_bollards",
+          "asset_role": "iron mooring bollards with hemp rope",
+          "positions": [
+            [
+              -139,
+              -43,
+              0
+            ],
+            [
+              -124,
+              -36,
+              0
+            ],
+            [
+              -108,
+              -49,
+              0
+            ]
+          ],
+          "priority": "high"
+        },
+        {
+          "id": "fish_scale_table",
+          "asset_role": "weathered fish gutting and weighing table",
+          "position": [
+            -110,
+            -40,
+            0
+          ],
+          "rotation_y_deg": 180,
+          "scale": 1,
+          "priority": "mid"
+        },
+        {
+          "id": "handcart",
+          "asset_role": "wooden two-wheel handcart",
+          "position": [
+            -126,
+            -58,
+            0
+          ],
+          "rotation_y_deg": 35,
+          "scale": 1,
+          "priority": "mid"
+        }
+      ]
+    },
+    {
+      "id": "main_loading_pier",
+      "anchor_from_river_alignment": "main_loading_pier",
+      "placements": [
+        {
+          "id": "crane_rope_fenders",
+          "asset_role": "hanging rope fenders and pulley details",
+          "placement": "landward half of pier, outside 2m walking strip",
+          "priority": "high"
+        },
+        {
+          "id": "cargo_bollards",
+          "asset_role": "paired mooring bollards",
+          "placement": "outer corners and pier head, never across central route",
+          "priority": "high"
+        },
+        {
+          "id": "cargo_crates",
+          "asset_role": "two small secured cargo clusters",
+          "placement": "one near landward end, one near outer third",
+          "priority": "mid"
+        }
+      ]
+    },
+    {
+      "id": "fishers_pier",
+      "anchor_from_river_alignment": "fishers_pier",
+      "placements": [
+        {
+          "id": "net_rack",
+          "asset_role": "timber drying rack with fishing net",
+          "placement": "landward edge, preserve 1.8m bypass",
+          "priority": "high"
+        },
+        {
+          "id": "net_float_bundle",
+          "asset_role": "cork and glass fishing floats",
+          "placement": "one cluster near net rack",
+          "priority": "mid"
+        },
+        {
+          "id": "small_rowboat",
+          "asset_role": "weathered wooden rowboat",
+          "placement": "moored on downstream side, outside pier collision",
+          "priority": "hero"
+        },
+        {
+          "id": "fish_table",
+          "asset_role": "fish cleaning table",
+          "placement": "near shore end, not at pier head",
+          "priority": "mid"
+        }
+      ]
+    },
+    {
+      "id": "ferry_landing",
+      "anchor_from_river_alignment": "ferry_landing",
+      "placements": [
+        {
+          "id": "boarding_lantern",
+          "asset_role": "weathered iron-and-glass lantern",
+          "placement": "landward corner",
+          "priority": "high"
+        },
+        {
+          "id": "ferry_ring",
+          "asset_role": "large iron mooring ring",
+          "placement": "outer stone abutment",
+          "priority": "high"
+        },
+        {
+          "id": "boarding_steps",
+          "asset_role": "stone boarding steps with timber rubbing strip",
+          "placement": "water-facing edge",
+          "priority": "high"
+        }
+      ]
+    },
+    {
+      "id": "south_natural_bank",
+      "placements": [
+        {
+          "id": "reed_clusters",
+          "asset_role": "common reeds and cattails",
+          "placement": "irregular clusters with open gaps for access",
+          "spacing_m": [
+            8,
+            15
+          ],
+          "priority": "mid"
+        },
+        {
+          "id": "pebble_shelves",
+          "asset_role": "mixed pebble and rock deposits",
+          "placement": "near waterline, sparse variation",
+          "spacing_m": [
+            5,
+            11
+          ],
+          "priority": "mid"
+        },
+        {
+          "id": "small_willow",
+          "asset_role": "one or two small willow trees",
+          "placement": "set back from bank edge and navigation corridor",
+          "spacing_m": [
+            24,
+            40
+          ],
+          "priority": "background"
+        }
+      ]
+    }
+  ],
+  "asset_candidates": [
+    {
+      "id": "ambientcg_bricks096",
+      "role": "quay masonry PBR material",
+      "url": "https://ambientcg.com/view?id=Bricks096",
+      "license": "CC0",
+      "source_resolution": "1K JPG ZIP 4 MB; 2K JPG ZIP 14 MB",
+      "status": "candidate_material",
+      "mobile_target": "start with 1K or 2K; verify tiling and normal response"
+    },
+    {
+      "id": "mint_wooden_rowboat",
+      "role": "small wooden rowboat",
+      "url": "https://mint.gg/free-3d-models/collection/harbor-and-port/realistic",
+      "license": "CC0",
+      "status": "collection_candidate_requires_individual_model_selection",
+      "notes": "Collection includes Wooden Rowboat; inspect exact preview and era fit before approval"
+    },
+    {
+      "id": "mint_wooden_dock_pier",
+      "role": "detailed timber reference or possible secondary asset",
+      "url": "https://mint.gg/free-3d-models/collection/harbor-and-port/realistic",
+      "license": "CC0",
+      "status": "candidate_requires_preview",
+      "notes": "19,882 triangles, reported 2.2 MB GLB; may not match medieval construction"
+    },
+    {
+      "id": "grab3d_modular_fishing_pier",
+      "role": "technical reference only",
+      "url": "https://grab3d.com/models/buildings/wooden-fishing-pier/",
+      "license": "CC0",
+      "status": "not_approved_final_art",
+      "notes": "12,476 triangles, 2K PBR, explicitly stylized cozy quality tier"
+    },
+    {
+      "id": "grab3d_dock_bollard",
+      "role": "possible secondary mooring detail",
+      "url": "https://grab3d.com/models/props/dock-bollard/",
+      "license": "CC0",
+      "status": "not_approved_final_art",
+      "notes": "6,652 triangles, stylized 2K; only use if it passes style review"
+    },
+    {
+      "id": "grab3d_net_float_bundle",
+      "role": "fishing prop candidate",
+      "url": "https://grab3d.com/models/props/net-float-cluster/",
+      "license": "CC0",
+      "status": "candidate_requires_preview",
+      "notes": "17,700 triangles, 2K textures; stylized cozy family"
+    },
+    {
+      "id": "mint_realistic_harbor_collection",
+      "role": "source pool for individually reviewed harbor props",
+      "url": "https://mint.gg/free-3d-models/collection/harbor-and-port/realistic",
+      "license": "CC0",
+      "status": "research_pool",
+      "notes": "71 realistic models listed; individual model suitability and file sizes vary"
+    }
+  ],
+  "integration_gate": [
+    "Select exact individual model pages and inspect previews before download.",
+    "Verify source license files and preserve any required attribution.",
+    "Normalize pivots, scale, orientation and collision in Godot import settings.",
+    "Create close, mid and distant variants where the asset warrants them.",
+    "Do not use stylized or low-poly candidates as hero assets.",
+    "Run the single consolidated project verification only after all current corrections and resources are integrated."
+  ]
+}
