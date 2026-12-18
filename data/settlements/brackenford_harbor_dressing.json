@@ -234,18 +234,18 @@
     {
       "id": "mint_wooden_rowboat",
       "role": "small wooden rowboat",
-      "url": "https://mint.gg/free-3d-models/collection/harbor-and-port/realistic",
+      "url": "https://mint.gg/free-3d-models/wooden-rowboat",
       "license": "CC0",
-      "status": "collection_candidate_requires_individual_model_selection",
-      "notes": "Collection includes Wooden Rowboat; inspect exact preview and era fit before approval"
+      "status": "approved_candidate_for_import_review",
+      "notes": "Individual page verified: 19,190 triangles, 1.6 MB GLB, 4 embedded textures, 1 mesh/material, static, CC0. Check medieval fit, scale and waterline in project before final approval."
     },
     {
       "id": "mint_wooden_dock_pier",
       "role": "detailed timber reference or possible secondary asset",
-      "url": "https://mint.gg/free-3d-models/collection/harbor-and-port/realistic",
+      "url": "https://mint.gg/free-3d-models/wooden-dock-pier",
       "license": "CC0",
-      "status": "candidate_requires_preview",
-      "notes": "19,882 triangles, reported 2.2 MB GLB; may not match medieval construction"
+      "status": "rejected_as_final_art_pending_replacement",
+      "notes": "Individual page describes a stylized square dock with translucent blue water base; despite collection placement under realistic, it conflicts with the game's non-stylized visual gate. Do not import as a hero or final pier."
     },
     {
       "id": "grab3d_modular_fishing_pier",
@@ -276,8 +276,8 @@
       "role": "source pool for individually reviewed harbor props",
       "url": "https://mint.gg/free-3d-models/collection/harbor-and-port/realistic",
       "license": "CC0",
-      "status": "research_pool",
-      "notes": "71 realistic models listed; individual model suitability and file sizes vary"
+      "status": "research_pool_not_asset_approval",
+      "notes": "Collection category is not sufficient evidence of individual asset style; inspect each model page separately."
     }
   ],
   "integration_gate": [

@@ -1,0 +1,58 @@
+{
+  "settlement_id": "brackenford",
+  "status": "individual_asset_page_audit",
+  "license_policy": "Only use assets whose individual page confirms CC0. Collection-level labels do not override an individual model's visible style or era mismatch.",
+  "assets": [
+    {
+      "id": "mint_wooden_rowboat",
+      "role": "fishing pier moored workboat",
+      "source": "https://mint.gg/free-3d-models/wooden-rowboat",
+      "format": "GLB",
+      "file_size_mb": 1.6,
+      "triangles": 19190,
+      "meshes": 1,
+      "materials": 1,
+      "textures": 4,
+      "geometry": "1.23 x 0.819 x 1.9 m delivered bounds; static single mesh",
+      "license": "CC0 1.0",
+      "download": "Free individual GLB; no account or attribution stated",
+      "visual_review": "Candidate: open brown wooden hull, white gunwale, bench seats and oarlocks. Plausible silhouette for a small harbor craft; white paint and exact proportions need in-engine art review.",
+      "decision": "candidate_for_import_review",
+      "mobile_notes": "One 1.6 MB asset with embedded textures. Use as one visible boat first; do not scatter duplicate full-detail copies. Check scale and waterline."
+    },
+    {
+      "id": "mint_wooden_dock_pier",
+      "role": "dock reference only",
+      "source": "https://mint.gg/free-3d-models/wooden-dock-pier",
+      "format": "GLB",
+      "file_size_mb": 2.2,
+      "triangles": 19882,
+      "license": "CC0 1.0",
+      "visual_review": "Individual page calls it a stylized square dock section and includes a flat translucent blue water base. This conflicts with the medieval harbor art direction even though the collection categorizes it as realistic.",
+      "decision": "reject_as_final_art",
+      "mobile_notes": "Do not import into final harbor. Existing custom pier geometry remains the basis until a visually compatible replacement is found."
+    },
+    {
+      "id": "mint_harbor_mooring_bollard",
+      "role": "modern mooring detail reference only",
+      "source": "https://mint.gg/free-3d-models/harbor-mooring-bollard",
+      "format": "GLB",
+      "file_size_mb": 2.4,
+      "triangles": 19128,
+      "meshes": 1,
+      "materials": 1,
+      "textures": 3,
+      "license": "CC0 1.0",
+      "visual_review": "Black cast mushroom bollard mounted on a weathered concrete block with rope coils. Realistic rendering, but the concrete base and modern harbor fitting are poor matches for Brackenford's medieval quay.",
+      "decision": "reject_as_final_hero_prop_use_as_reference_only",
+      "mobile_notes": "Do not place unchanged. A medieval iron ring/post with timber or stone mounting should be sourced or authored instead."
+    }
+  ],
+  "integration_gate": [
+    "Download only the rowboat candidate for first-pass review; do not bulk-download the collection.",
+    "Inspect actual GLB in a viewer and Godot import before final approval.",
+    "Normalize scale, pivot, forward axis and waterline; verify no collision protrudes into pier walking space.",
+    "Keep the dock and bollard out of the final asset set unless materially reworked and re-reviewed.",
+    "No build, test or publish verification until all project corrections and assets are integrated."
+  ]
+}
