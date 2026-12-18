@@ -1,0 +1,150 @@
+{
+  "settlement_id": "brackenford",
+  "status": "market_and_shrine_asset_research",
+  "site_constraints": {
+    "market_hall": {
+      "footprint_m": [
+        20,
+        13
+      ],
+      "floors": 2,
+      "style": "covered timber market hall",
+      "yard_clearance_m": 3
+    },
+    "shrine_of_the_turning_tide": {
+      "footprint_m": [
+        12,
+        10
+      ],
+      "floors": 1,
+      "style": "old stone shrine with copper roof",
+      "yard_clearance_m": 4
+    }
+  },
+  "assets": [
+    {
+      "id": "tevy_stone_chapel_v2",
+      "name": "Stone Chapel",
+      "source": "https://tevy.dev/models/stone-chapel",
+      "pinned_download": "https://tevy.dev/models/stone-chapel/v2/lod0.glb",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "size_mb": 2.2,
+      "triangles": 16802,
+      "lods": [
+        16802,
+        9734,
+        3722
+      ],
+      "features": [
+        "Romanesque stone shell",
+        "slate gable roof",
+        "round apse",
+        "bell gable with two bells",
+        "round-arched windows",
+        "stepped portal",
+        "interior plaster walls",
+        "pews",
+        "candlelit altar",
+        "opening door"
+      ],
+      "candidate_for": "shrine_of_the_turning_tide_base_shell",
+      "decision": "strong_candidate_pending_glb_inspection",
+      "caveats": [
+        "Do not import its Christian/Romanesque religious iconography as Godseden canon.",
+        "Custom copper roof, tide symbolism, ritual dressing and shrine identity remain required.",
+        "Verify model orientation and actual dimensions against 12 x 10 m plot."
+      ]
+    },
+    {
+      "id": "rail_island_market_hall",
+      "name": "Market Hall",
+      "source": "https://factory.railisland.com/model/proc-building-market-hall/",
+      "license": "CC0",
+      "format": "GLB",
+      "triangles": 26030,
+      "materials": 11,
+      "dimensions_m": [
+        49.2,
+        34.4,
+        25
+      ],
+      "candidate_for": "historic_massing_reference_only",
+      "decision": "reject_direct_placement",
+      "caveats": [
+        "Current market plot is 20 x 13 m, much smaller than the asset.",
+        "Do not non-uniformly scale or alter the market plot just to fit it.",
+        "Visual close-up quality and interior access not verified."
+      ]
+    },
+    {
+      "id": "stuffin3d_medieval_merchant_stall",
+      "name": "Medieval Merchant Stall",
+      "source": "https://stuffin3d.com/en/model/medieval-market-stall",
+      "license": "CC0",
+      "format": "GLB",
+      "triangles": 29975,
+      "size_mb": 7.3,
+      "textures": "3 embedded PBR maps up to 2K",
+      "candidate_for": "one_market_stall_after_inspection",
+      "decision": "candidate_but_costly_to_duplicate",
+      "caveats": [
+        "Inspect model and reduce texture/LOD cost before repeating in market."
+      ]
+    },
+    {
+      "id": "mint_wooden_market_stall",
+      "name": "Wooden Market Stall",
+      "source": "https://mint.gg/free-3d-models/wooden-market-stall",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "triangles": 18804,
+      "size_mb": 2.2,
+      "textures": 3,
+      "style": "stylized",
+      "candidate_for": "secondary_market_stall",
+      "decision": "secondary_candidate_not_hero"
+    },
+    {
+      "id": "mint_medieval_market_stand",
+      "name": "Medieval Market Stand",
+      "source": "https://mint.gg/free-3d-models/medieval-market-stand",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "triangles": 1548,
+      "size_kb": 85,
+      "style": "low-poly",
+      "decision": "reject_final_closeup"
+    },
+    {
+      "id": "3dassets_merchant_stall",
+      "name": "Merchant Stall",
+      "source": "https://3dassets.dev/assets/medieval-tournament-and-jousting-ground-merchant-stall-9a839369",
+      "license": "CC0 1.0",
+      "triangles": 752,
+      "dimensions_m": [
+        2.9,
+        2.36,
+        1.48
+      ],
+      "style": "lightweight stylized",
+      "decision": "reject_as_visual_quality_anchor"
+    },
+    {
+      "id": "3dassets_indoor_market_hall",
+      "name": "Indoor Market Hall and Traders",
+      "source": "https://3dassets.dev/packs/indoor-market-hall-and-traders",
+      "license": "CC0 1.0",
+      "triangles": 131638,
+      "style": "Victorian iron-and-glass market",
+      "ai_assisted_reported": true,
+      "decision": "reject_wrong_historical_style"
+    }
+  ],
+  "rules": [
+    "Market Hall and Shrine site plots remain unchanged by asset research.",
+    "Never adopt religious symbols or cosmology from a downloaded chapel without deliberate lore approval.",
+    "No low-poly assets as final close-up architecture.",
+    "No downloads/imports/builds/tests until all resources and corrections are integrated for one consolidated verification."
+  ]
+}
