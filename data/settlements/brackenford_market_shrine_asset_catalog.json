@@ -23,38 +23,94 @@
   },
   "assets": [
     {
-      "id": "tevy_stone_chapel_v2",
-      "name": "Stone Chapel",
-      "source": "https://tevy.dev/models/stone-chapel",
-      "pinned_download": "https://tevy.dev/models/stone-chapel/v2/lod0.glb",
+      "id": "3dassets_indoor_market_hall",
+      "name": "Indoor Market Hall and Traders",
+      "source": "https://3dassets.dev/packs/indoor-market-hall-and-traders",
+      "license": "CC0 1.0",
+      "triangles": 131638,
+      "style": "Victorian iron-and-glass market",
+      "ai_assisted_reported": true,
+      "decision": "reject_wrong_historical_style"
+    },
+    {
+      "id": "3dassets_merchant_stall",
+      "name": "Merchant Stall",
+      "source": "https://3dassets.dev/assets/medieval-tournament-and-jousting-ground-merchant-stall-9a839369",
+      "license": "CC0 1.0",
+      "triangles": 752,
+      "dimensions_m": [
+        2.9,
+        2.36,
+        1.48
+      ],
+      "style": "lightweight stylized",
+      "decision": "reject_as_visual_quality_anchor"
+    },
+    {
+      "id": "mint_covered_market_hall",
+      "name": "Covered Market Hall",
+      "source": "https://mint.gg/free-3d-models/covered-market-hall",
       "license": "CC0 1.0",
       "format": "GLB",
-      "size_mb": 2.2,
-      "triangles": 16802,
-      "lods": [
-        16802,
-        9734,
-        3722
+      "size_mb": 2.6,
+      "triangles": 19916,
+      "style": "realistic listing; green cast-iron and glazed gable",
+      "candidate_for": "market_structure_reference",
+      "decision": "reference_only_not_direct_placement",
+      "caveats": [
+        "Iron-and-glass visual language does not match the intended timber civic hall."
+      ]
+    },
+    {
+      "id": "mint_medieval_house",
+      "name": "Medieval House",
+      "source": "https://mint.gg/free-3d-models/medieval-house",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "size_mb": 3.03,
+      "triangles": 19014,
+      "dimensions_m_as_delivered": [
+        1.7,
+        1.92,
+        1.42
       ],
       "features": [
-        "Romanesque stone shell",
-        "slate gable roof",
-        "round apse",
-        "bell gable with two bells",
-        "round-arched windows",
-        "stepped portal",
-        "interior plaster walls",
-        "pews",
-        "candlelit altar",
-        "opening door"
+        "stone ground floor",
+        "timber-framed upper floor",
+        "cream plaster panels",
+        "leaded windows",
+        "shingled roof",
+        "chimney"
       ],
-      "candidate_for": "shrine_of_the_turning_tide_base_shell",
-      "decision": "strong_candidate_pending_glb_inspection",
+      "candidate_for": "secondary_residential_building",
+      "decision": "candidate_pending_scale_and_geometry_inspection",
       "caveats": [
-        "Do not import its Christian/Romanesque religious iconography as Godseden canon.",
-        "Custom copper roof, tide symbolism, ritual dressing and shrine identity remain required.",
-        "Verify model orientation and actual dimensions against 12 x 10 m plot."
+        "Delivered bounds are unusually small; verify scale, pivot, door and floor heights."
       ]
+    },
+    {
+      "id": "mint_medieval_market_stand",
+      "name": "Medieval Market Stand",
+      "source": "https://mint.gg/free-3d-models/medieval-market-stand",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "triangles": 1548,
+      "size_kb": 85,
+      "style": "low-poly",
+      "decision": "reject_final_closeup"
+    },
+    {
+      "id": "mint_wooden_market_stall",
+      "name": "Wooden Market Stall",
+      "source": "https://mint.gg/free-3d-models/wooden-market-stall",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "triangles": 18804,
+      "size_mb": 2.2,
+      "textures": 3,
+      "style": "stylized",
+      "candidate_for": "secondary_market_stall",
+      "decision": "secondary_candidate_not_hero"
     },
     {
       "id": "rail_island_market_hall",
@@ -93,52 +149,75 @@
       ]
     },
     {
-      "id": "mint_wooden_market_stall",
-      "name": "Wooden Market Stall",
-      "source": "https://mint.gg/free-3d-models/wooden-market-stall",
+      "id": "tevy_stone_chapel_v2",
+      "name": "Stone Chapel",
+      "source": "https://tevy.dev/models/stone-chapel",
+      "pinned_download": "https://tevy.dev/models/stone-chapel/v2/lod0.glb",
       "license": "CC0 1.0",
       "format": "GLB",
-      "triangles": 18804,
       "size_mb": 2.2,
-      "textures": 3,
-      "style": "stylized",
-      "candidate_for": "secondary_market_stall",
-      "decision": "secondary_candidate_not_hero"
+      "triangles": 16802,
+      "lods": [
+        16802,
+        9734,
+        3722
+      ],
+      "features": [
+        "Romanesque stone shell",
+        "slate gable roof",
+        "round apse",
+        "bell gable with two bells",
+        "round-arched windows",
+        "stepped portal",
+        "interior plaster walls",
+        "pews",
+        "candlelit altar",
+        "opening door"
+      ],
+      "candidate_for": "shrine_of_the_turning_tide_base_shell",
+      "decision": "strong_candidate_pending_glb_inspection",
+      "caveats": [
+        "Do not import its Christian/Romanesque religious iconography as Godseden canon.",
+        "Custom copper roof, tide symbolism, ritual dressing and shrine identity remain required.",
+        "Verify model orientation and actual dimensions against 12 x 10 m plot."
+      ]
     },
     {
-      "id": "mint_medieval_market_stand",
-      "name": "Medieval Market Stand",
-      "source": "https://mint.gg/free-3d-models/medieval-market-stand",
+      "id": "tevy_timber_framed_house_v1",
+      "name": "Timber-Framed House",
+      "source": "https://tevy.dev/models/timber-frame-house",
+      "pinned_download": "https://tevy.dev/models/timber-frame-house/v1/lod0.glb",
       "license": "CC0 1.0",
       "format": "GLB",
-      "triangles": 1548,
-      "size_kb": 85,
-      "style": "low-poly",
-      "decision": "reject_final_closeup"
-    },
-    {
-      "id": "3dassets_merchant_stall",
-      "name": "Merchant Stall",
-      "source": "https://3dassets.dev/assets/medieval-tournament-and-jousting-ground-merchant-stall-9a839369",
-      "license": "CC0 1.0",
-      "triangles": 752,
-      "dimensions_m": [
-        2.9,
-        2.36,
-        1.48
+      "size_mb": 2,
+      "triangles": 20308,
+      "lods": [
+        20308,
+        10946,
+        2054
       ],
-      "style": "lightweight stylized",
-      "decision": "reject_as_visual_quality_anchor"
-    },
-    {
-      "id": "3dassets_indoor_market_hall",
-      "name": "Indoor Market Hall and Traders",
-      "source": "https://3dassets.dev/packs/indoor-market-hall-and-traders",
-      "license": "CC0 1.0",
-      "triangles": 131638,
-      "style": "Victorian iron-and-glass market",
-      "ai_assisted_reported": true,
-      "decision": "reject_wrong_historical_style"
+      "dimensions_m": [
+        13.1,
+        10.44,
+        7.48
+      ],
+      "features": [
+        "jettied upper floor",
+        "dark oak framing",
+        "lime-washed daub",
+        "steep thatched roof",
+        "stone chimney",
+        "shuttered windows",
+        "lean-to woodshed",
+        "walk-in furnished ground floor",
+        "opening door and shutters"
+      ],
+      "candidate_for": "one_distinct_residential_building",
+      "decision": "strong_candidate_pending_glb_inspection",
+      "caveats": [
+        "Use as one distinct house, not repeated identical copies.",
+        "Inspect scale, interior, materials and pivot before import."
+      ]
     }
   ],
   "rules": [
