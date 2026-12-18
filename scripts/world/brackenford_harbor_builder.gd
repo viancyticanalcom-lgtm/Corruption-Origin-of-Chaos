@@ -24,7 +24,6 @@ static func build_harbor(alignment: Dictionary, exterior: Dictionary, deck_mater
 		var pier := _build_pier(control, points, proposal, spec, deck_material, timber_material)
 		if pier != null:
 			root.add_child(pier)
-	_add_pier_fittings(root, str(spec.get("id", "")), width_m, length_m, timber_material, deck_material)
 	return root
 
 
@@ -137,6 +136,7 @@ static func _build_pier(point: Dictionary, all_points: Array, proposal: Dictiona
 				post_node.material_override = timber_material
 			root.add_child(post_node)
 
+	_add_pier_fittings(root, str(spec.get("id", "")), width_m, length_m, timber_material, deck_material)
 	return root
 
 
