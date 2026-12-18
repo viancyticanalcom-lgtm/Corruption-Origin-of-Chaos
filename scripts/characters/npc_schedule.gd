@@ -19,6 +19,21 @@ static func location_for_period(npc: Dictionary, period: String) -> String:
 		return String(schedule[period])
 	return String(npc.get("workplace", ""))
 
+static func district_for_location(settlement: Dictionary, location_id: String) -> String:
+	var buildings: Variant = settlement.get("buildings", [])
+	if buildings is Array:
+		for building in buildings:
+			if building is Dictionary and String(building.get("id", "")) == location_id:
+				return String(building.get("district", ""))
+	var layout: Variant = settlement.get("layout", {})
+	if layout is Dictionary:
+		var districts: Variant = layout.get("districts", [])
+		if districts is Array:
+			for district in districts:
+				if district is Dictionary and String(district.get("id", "")) == location_id:
+					return location_id
+	return ""
+
 static func active_in_district(settlement: Dictionary, period: String, district_id: String) -> Array[Dictionary]:
 	var active: Array[Dictionary] = []
 	var npcs: Variant = settlement.get("npcs", [])
@@ -28,7 +43,7 @@ static func active_in_district(settlement: Dictionary, period: String, district_
 		if not npc is Dictionary:
 			continue
 		var location_id := location_for_period(npc, period)
-		if location_id == district_id:
+		if district_for_location(settlement, location_id) == district_id:
 			active.append(npc)
 	return active
 
