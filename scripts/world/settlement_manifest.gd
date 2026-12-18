@@ -56,9 +56,9 @@ static func validate(manifest: Dictionary) -> Array[String]:
 			issues.append("Duplicate building id: %s" % building_id)
 		else:
 			building_ids[building_id] = true
-		var district_id := String(building.get("district", ""))
-		if not district_ids.has(district_id):
-			issues.append("Building %s references unknown district: %s" % [building_id, district_id])
+		var building_district_id := String(building.get("district", ""))
+		if not district_ids.has(building_district_id):
+			issues.append("Building %s references unknown district: %s" % [building_id, building_district_id])
 	var npcs: Variant = manifest.get("npcs", [])
 	if not npcs is Array:
 		issues.append("npcs must be an array.")
