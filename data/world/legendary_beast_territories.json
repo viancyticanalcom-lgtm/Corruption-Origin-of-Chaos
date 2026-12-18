@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "status": "provisional_territory_framework",
+  "canon_constraints": {
+    "beast_count": 4,
+    "cardinal_associations": ["north", "south", "east", "west"],
+    "beasts_are_unique_and_almost_indestructible": true,
+    "territories_are_optional": true,
+    "convergence_points_do_not_imply_a_canonical_origin_or_power_mechanism": true
+  },
+  "territories": [
+    {
+      "id": "north_frostbound_reach",
+      "direction": "north",
+      "working_name": "Frostbound Reach",
+      "biome_proposal": ["highlands", "glacial_valleys", "frozen_lakes", "mountain_passes"],
+      "convergence_points": [
+        {"id": "north_wind_scoured_summit", "role": "environmental_landmark"},
+        {"id": "north_icefield_cavern", "role": "exploration"},
+        {"id": "north_frozen_lake", "role": "environmental_puzzle"},
+        {"id": "north_ancient_pass", "role": "lore_discovery"}
+      ],
+      "beast_identity": "unassigned",
+      "element": "unassigned"
+    },
+    {
+      "id": "south_emberfall_expanse",
+      "direction": "south",
+      "working_name": "Emberfall Expanse",
+      "biome_proposal": ["badlands", "red_rock_canyons", "geothermal_basins", "dry_forest"],
+      "convergence_points": [
+        {"id": "south_blackrock_cavern", "role": "exploration"},
+        {"id": "south_mineral_spring", "role": "rare_resource_habitat"},
+        {"id": "south_echoing_canyon", "role": "environmental_puzzle"},
+        {"id": "south_buried_ruin", "role": "lore_discovery"}
+      ],
+      "beast_identity": "unassigned",
+      "element": "unassigned"
+    },
+    {
+      "id": "east_verdant_deep",
+      "direction": "east",
+      "working_name": "Verdant Deep",
+      "biome_proposal": ["ancient_forest", "root_ravines", "misty_waterfalls", "overgrown_ruins"],
+      "convergence_points": [
+        {"id": "east_giant_root_chamber", "role": "exploration"},
+        {"id": "east_ancient_clearing", "role": "environmental_landmark"},
+        {"id": "east_waterfall_basin", "role": "environmental_puzzle"},
+        {"id": "east_swallowed_ruin", "role": "lore_discovery"}
+      ],
+      "beast_identity": "unassigned",
+      "element": "unassigned"
+    },
+    {
+      "id": "west_shattercoast",
+      "direction": "west",
+      "working_name": "Shattercoast",
+      "biome_proposal": ["storm_cliffs", "sea_stacks", "tidal_caverns", "offshore_islets"],
+      "convergence_points": [
+        {"id": "west_low_tide_cave", "role": "tide_gated_exploration"},
+        {"id": "west_cliff_basin", "role": "environmental_landmark"},
+        {"id": "west_submerged_chamber", "role": "optional_challenge"},
+        {"id": "west_offshore_rock_ring", "role": "lore_discovery"}
+      ],
+      "beast_identity": "unassigned",
+      "element": "unassigned"
+    }
+  ]
+}
