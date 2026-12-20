@@ -231,6 +231,26 @@
         9
       ],
       "kind": "region_exit"
+    },
+    {
+      "id": "rosewater_gate",
+      "district": "lantern_row",
+      "position": [
+        -75,
+        -119,
+        1.5
+      ],
+      "kind": "side_lane_entry"
+    },
+    {
+      "id": "rosewater_court_center",
+      "district": "lantern_row",
+      "position": [
+        -91,
+        -139,
+        1.5
+      ],
+      "kind": "adult_district_court"
     }
   ],
   "street_edges": [
@@ -343,6 +363,30 @@
         "mount"
       ],
       "route_type": "region_exit"
+    },
+    {
+      "id": "lantern_to_rosewater",
+      "from": "lantern_crossing",
+      "to": "rosewater_gate",
+      "width_m": 2.8,
+      "surface": "worn_cobble",
+      "slope_max_percent": 7,
+      "traffic": [
+        "pedestrian"
+      ],
+      "route_type": "discreet_side_lane"
+    },
+    {
+      "id": "rosewater_court_lane",
+      "from": "rosewater_gate",
+      "to": "rosewater_court_center",
+      "width_m": 2.5,
+      "surface": "dark_cobble_and_setts",
+      "slope_max_percent": 5,
+      "traffic": [
+        "pedestrian"
+      ],
+      "route_type": "pedestrian_court"
     }
   ],
   "river": {

@@ -692,6 +692,231 @@
           ]
         }
       ]
+    },
+    {
+      "building_id": "la_rosa_de_sal",
+      "floors": [
+        {
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "rosa_reception",
+              "size_m": [
+                6,
+                5
+              ],
+              "purpose": "discreet reception and guest welcome",
+              "features": [
+                "curved oak reception desk",
+                "guest ledger",
+                "warm amber glass lamps",
+                "visible public lounge entrance"
+              ],
+              "interactions": [
+                "speak with host",
+                "ask about house rules",
+                "book available public services"
+              ]
+            },
+            {
+              "id": "rosa_common_lounge",
+              "size_m": [
+                9,
+                7
+              ],
+              "purpose": "public social lounge",
+              "features": [
+                "hearth",
+                "small tables",
+                "music corner",
+                "clear exits",
+                "staff sightlines"
+              ],
+              "interactions": [
+                "conversation",
+                "listen to music",
+                "social events",
+                "optional consensual flirt dialogue"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Upper Floors",
+          "rooms": [
+            {
+              "id": "rosa_private_suites",
+              "size_m": [
+                4,
+                5
+              ],
+              "purpose": "private guest suites",
+              "features": [
+                "lockable privacy doors",
+                "washstand",
+                "soft seating",
+                "call bell for staff"
+              ],
+              "interactions": [
+                "book a private room",
+                "rest",
+                "private non-graphic relationship scene"
+              ]
+            },
+            {
+              "id": "rosa_staff_quarters",
+              "size_m": [
+                7,
+                5
+              ],
+              "purpose": "staff rest and changing room",
+              "features": [
+                "individual lockers",
+                "wash area",
+                "separate secure exit"
+              ],
+              "interactions": [
+                "staff conversations",
+                "rest between shifts"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "building_id": "casa_del_velo",
+      "floors": [
+        {
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "velo_salon",
+              "size_m": [
+                10,
+                8
+              ],
+              "purpose": "private dining and conversation salon",
+              "features": [
+                "round tables",
+                "curtained alcoves",
+                "small stage",
+                "warm layered lighting"
+              ],
+              "interactions": [
+                "private meal",
+                "conversation",
+                "listen to performers"
+              ]
+            },
+            {
+              "id": "velo_stage",
+              "size_m": [
+                8,
+                6
+              ],
+              "purpose": "music and dance room",
+              "features": [
+                "wooden dance floor",
+                "musician platform",
+                "audience benches",
+                "costume storage"
+              ],
+              "interactions": [
+                "watch dance",
+                "join public dance event",
+                "request a song"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Upper Floor",
+          "rooms": [
+            {
+              "id": "velo_gallery",
+              "size_m": [
+                8,
+                5
+              ],
+              "purpose": "quiet upper gallery",
+              "features": [
+                "balcony rail",
+                "reading chairs",
+                "street view"
+              ],
+              "interactions": [
+                "private conversation",
+                "relationship dialogue"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "building_id": "banos_de_marea",
+      "floors": [
+        {
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "marea_reception",
+              "size_m": [
+                6,
+                5
+              ],
+              "purpose": "bathhouse reception",
+              "features": [
+                "towel counter",
+                "water schedule board",
+                "changing cubicles"
+              ],
+              "interactions": [
+                "pay entry",
+                "rent towel and locker"
+              ]
+            },
+            {
+              "id": "marea_main_baths",
+              "size_m": [
+                12,
+                9
+              ],
+              "purpose": "public bathing hall",
+              "features": [
+                "two tiled pools",
+                "stone benches",
+                "copper water channels",
+                "non-slip walkways"
+              ],
+              "interactions": [
+                "bathe",
+                "recover stamina",
+                "ambient conversation"
+              ]
+            },
+            {
+              "id": "marea_private_baths",
+              "size_m": [
+                7,
+                6
+              ],
+              "purpose": "bookable private bathing rooms",
+              "features": [
+                "individual plunge pools",
+                "privacy screens",
+                "staff call bell"
+              ],
+              "interactions": [
+                "book private bath",
+                "rest",
+                "non-graphic relaxation scene"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

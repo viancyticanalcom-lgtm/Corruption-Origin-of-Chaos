@@ -196,6 +196,54 @@
       "identity": "two-storey quay watch post with lookout",
       "asset_gate": "watch post model required",
       "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "la_rosa_de_sal",
+      "district": "lantern_row",
+      "center_xz": [
+        -88,
+        -133
+      ],
+      "footprint_m": [
+        11,
+        9
+      ],
+      "floors": 3,
+      "identity": "river-stone and dark-oak townhouse with deep wine-red shutters",
+      "asset_gate": "unique inspected imported architectural model required; no procedural proxy permitted",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "casa_del_velo",
+      "district": "lantern_row",
+      "center_xz": [
+        -103,
+        -140
+      ],
+      "footprint_m": [
+        10,
+        9
+      ],
+      "floors": 2,
+      "identity": "refined half-timbered private salon with upper gallery",
+      "asset_gate": "unique inspected imported architectural model required; no procedural proxy permitted",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "banos_de_marea",
+      "district": "lantern_row",
+      "center_xz": [
+        -78,
+        -151
+      ],
+      "footprint_m": [
+        14,
+        11
+      ],
+      "floors": 1,
+      "identity": "stone bathhouse with tiled pools and enclosed courtyard",
+      "asset_gate": "unique inspected imported architectural model required; no procedural proxy permitted",
+      "status": "imported_model_not_yet_present"
     }
   ]
 }

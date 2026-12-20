@@ -1,0 +1,145 @@
+{
+  "settlement_id": "brackenford",
+  "district_parent": "lantern_row",
+  "subdistrict_id": "rosewater_court",
+  "display_name": "Rosewater Court",
+  "working_name_es": "Patio del Agua de Rosas",
+  "status": "integrated_gameplay_and_layout_data_imported_architecture_pending",
+  "tone": "adult nightlife district with discreet hospitality, music, bathing, conversation and consensual companionship; not a combat arena or a caricatured vice den",
+  "placement": {
+    "entry_node": "rosewater_gate",
+    "center_node": "rosewater_court_center",
+    "elevation_m": 1.5,
+    "street_character": "narrow cobbled lane opening into a sheltered court; red, amber and muted plum lanterns; rain-dark stone; discreet signs; no obstruction to Lantern Row's public route"
+  },
+  "venues": [
+    "la_rosa_de_sal",
+    "casa_del_velo",
+    "banos_de_marea"
+  ],
+  "operating_rules": [
+    "All staff and guests represented in adult social content are 18+.",
+    "Every companion chooses their clients and may refuse or end an interaction.",
+    "No coercive debt, forced service, blackmail or player-owned staff mechanics.",
+    "Prices and room availability are explicit before booking.",
+    "Private scenes remain non-graphic and can be declined without penalty.",
+    "Staff safety and privacy are enforceable world rules, not decorative dialogue."
+  ],
+  "economy": {
+    "currency": "Pilo",
+    "services_paid_in_copper_value_units": true,
+    "pricing_policy": "venue-specific prices, finite daily capacity, staff share and operating costs; no infinite stock or free repeatable sell loop",
+    "service_categories": [
+      "public_lounge_entry",
+      "private_dining",
+      "performance",
+      "bathhouse_entry",
+      "private_room",
+      "optional_companionship"
+    ],
+    "no_fixed_prices_yet": true
+  },
+  "social_system": {
+    "interaction_flow": [
+      "greet",
+      "read_public_house_rules",
+      "talk",
+      "listen_to_music",
+      "watch_dance",
+      "offer_flirtation",
+      "receive_clear_accept_or_decline",
+      "book_available_service",
+      "end_interaction"
+    ],
+    "consent_states": [
+      "not_offered",
+      "offered",
+      "accepted",
+      "declined",
+      "ended"
+    ],
+    "decline_effect": "No affinity penalty, no forced follow-up, and the NPC returns to their chosen activity.",
+    "relationship_progression": "Affinity grows through repeated respectful interactions, fulfilled promises and shared story moments, not through payment alone.",
+    "privacy": "Private-room booking never bypasses a character's own consent."
+  },
+  "npcs": [
+    "valeria_sorn",
+    "mirel_tasse",
+    "nyra_vel",
+    "sera_dalm",
+    "talia_renn"
+  ],
+  "daily_events": [
+    {
+      "id": "lantern_lighting",
+      "period": "evening",
+      "activity": "staff light the court lanterns and open the public lounge"
+    },
+    {
+      "id": "supper_music",
+      "period": "evening",
+      "activity": "small supper and live music at Casa del Velo"
+    },
+    {
+      "id": "late_bath_closing",
+      "period": "night",
+      "activity": "Talia closes public baths and checks the private rooms"
+    },
+    {
+      "id": "morning_delivery",
+      "period": "dawn",
+      "activity": "Mirel receives linens, tea and perfume deliveries"
+    }
+  ],
+  "quest_hooks": [
+    {
+      "id": "the_missing_saffron_case",
+      "giver": "valeria_sorn",
+      "premise": "A perfume and spice shipment vanished before reaching the house; trace the missing cargo without accusing the dockworkers blindly."
+    },
+    {
+      "id": "the_guest_without_a_name",
+      "giver": "mirel_tasse",
+      "premise": "An anonymous guest left a sealed letter and a distinctive signet; discover its owner only if the trail can be followed without violating private correspondence."
+    },
+    {
+      "id": "the_silent_lute",
+      "giver": "nyra_vel",
+      "premise": "Find the instrument taken from the salon and decide whether it was theft or a desperate pawn."
+    },
+    {
+      "id": "the_cold_spring",
+      "giver": "talia_renn",
+      "premise": "The bathhouse spring is cooling; investigate the upstream channel and restore the water flow."
+    },
+    {
+      "id": "three_letters_unopened",
+      "giver": "sera_dalm",
+      "premise": "Three letters could settle a family dispute, but their recipients must choose whether to read them."
+    }
+  ],
+  "art_requirements": {
+    "architecture": "three distinct imported architectural models with real door/window depth, material variation and readable silhouettes",
+    "interiors": "furnished lounge, dance salon, bathhouse pools, private suites, staff quarters and service spaces",
+    "lighting": "warm practical lanterns, wine-red and amber glass, controlled window spill, readable dark corners",
+    "props": [
+      "fabric awnings",
+      "carved signs",
+      "brass lantern brackets",
+      "planters",
+      "curtains",
+      "washstands",
+      "towels",
+      "music instruments",
+      "low tables",
+      "privacy screens"
+    ],
+    "forbidden": [
+      "primitive cube buildings",
+      "procedural proxy facades presented as finished art",
+      "reused identical house model across all three venues",
+      "explicit sexual animation assets"
+    ],
+    "asset_gate": "No venue building is marked complete until a real imported model has been sourced, previewed, licensed and fitted."
+  }
+}

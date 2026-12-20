@@ -72,6 +72,27 @@
       "id": "watch_house",
       "plot": "watch_house",
       "visual_identity": "two-storey quay watch post with bell bracket"
+    },
+    {
+      "id": "la_rosa_de_sal",
+      "plot": "la_rosa_de_sal",
+      "visual_identity": "river-stone and dark-oak townhouse with deep wine-red shutters",
+      "replacement_model": null,
+      "asset_status": "not sourced; no placeholder geometry allowed"
+    },
+    {
+      "id": "casa_del_velo",
+      "plot": "casa_del_velo",
+      "visual_identity": "refined half-timbered private salon with upper gallery",
+      "replacement_model": null,
+      "asset_status": "not sourced; no placeholder geometry allowed"
+    },
+    {
+      "id": "banos_de_marea",
+      "plot": "banos_de_marea",
+      "visual_identity": "stone bathhouse with tiled pools and enclosed courtyard",
+      "replacement_model": null,
+      "asset_status": "not sourced; no placeholder geometry allowed"
     }
   ],
   "shared_asset_policy": "Keep each building identity and authored plot. Do not duplicate a single downloaded model across the town as a final solution."

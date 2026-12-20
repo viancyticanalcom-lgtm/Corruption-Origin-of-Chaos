@@ -116,7 +116,10 @@
           "inn rooms",
           "residential buildings",
           "narrow lanes",
-          "overhead lanterns"
+          "overhead lanterns",
+          "Rosewater Court adult-nightlife lane",
+          "discreet red and amber lanterns",
+          "adult salon, bathhouse and private hospitality house"
         ],
         "connections": [
           "river_quay",
@@ -300,6 +303,48 @@
         "town_safety"
       ],
       "visual_anchor": "sturdy stone ground floor, timber upper room and a view over the docks"
+    },
+    {
+      "id": "la_rosa_de_sal",
+      "name": "La Rosa de Sal",
+      "district": "lantern_row",
+      "type": "adult_house",
+      "interior": true,
+      "services": [
+        "adult_social_lounge",
+        "private_room_booking",
+        "relationship_dialogue",
+        "wardrobe_and_perfume_trade"
+      ],
+      "visual_anchor": "narrow three-storey river-stone and dark-oak townhouse, deep wine-red shutters, carved rose-and-wave lintel, discreet amber glass lanterns; distinct imported architecture required"
+    },
+    {
+      "id": "casa_del_velo",
+      "name": "Casa del Velo",
+      "district": "lantern_row",
+      "type": "adult_private_salon",
+      "interior": true,
+      "services": [
+        "private_dining",
+        "music_and_dance",
+        "social_events",
+        "wardrobe_trade"
+      ],
+      "visual_anchor": "elegant half-timbered salon with enclosed upper gallery, muted plum plaster, brass fittings and a small performance room; distinct imported architecture required"
+    },
+    {
+      "id": "banos_de_marea",
+      "name": "Baños de Marea",
+      "district": "lantern_row",
+      "type": "public_bathhouse",
+      "interior": true,
+      "services": [
+        "bathing",
+        "rest",
+        "massage_service_non_graphic",
+        "social_gathering"
+      ],
+      "visual_anchor": "broad stone bathhouse with slate roof, tiled pools, copper water channels and a private courtyard; distinct imported architecture required"
     }
   ],
   "npcs": [
@@ -807,6 +852,233 @@
           "atajos inventados"
         ],
         "private_tension": "Tiene un mapa antiguo con un camino que no aparece en ninguna carta moderna."
+      }
+    },
+    {
+      "id": "valeria_sorn",
+      "name": "Valeria Sorn",
+      "age": 38,
+      "role": "owner_and_house_manager",
+      "home": "la_rosa_de_sal",
+      "workplace": "la_rosa_de_sal",
+      "personality": [
+        "astute",
+        "self-possessed",
+        "protective of her staff",
+        "dry wit"
+      ],
+      "schedule": {
+        "dawn": "la_rosa_de_sal",
+        "morning": "la_rosa_de_sal",
+        "midday": "market_ward",
+        "evening": "la_rosa_de_sal",
+        "night": "la_rosa_de_sal"
+      },
+      "services": [
+        "adult_social_lounge",
+        "private_room_booking",
+        "staff_safety",
+        "quest_dialogue"
+      ],
+      "quest_hooks": [
+        "the_missing_saffron_case",
+        "a_guest_without_a_name"
+      ],
+      "profile": {
+        "background": "Llegó a Brackenford como intérprete de una compañía viajera y acabó levantando un negocio propio con ahorros, contactos y una reputación difícil de comprar.",
+        "goal": "Mantener la casa rentable, segura e independiente de los prestamistas del puerto.",
+        "voice": "Serena, incisiva y diplomática; nunca necesita levantar la voz para hacerse entender.",
+        "likes": [
+          "discreción",
+          "cuentas transparentes",
+          "personal que decide por sí mismo"
+        ],
+        "dislikes": [
+          "intimidación",
+          "deudas abusivas",
+          "clientes que ignoran un no"
+        ],
+        "private_tension": "Un acreedor intenta forzarla a aceptar condiciones que pondrían a su personal bajo su control."
+      }
+    },
+    {
+      "id": "mirel_tasse",
+      "name": "Mirel Tasse",
+      "age": 29,
+      "role": "host_and_receptionist",
+      "home": "la_rosa_de_sal",
+      "workplace": "la_rosa_de_sal",
+      "personality": [
+        "warm",
+        "observant",
+        "quick with names",
+        "careful listener"
+      ],
+      "schedule": {
+        "dawn": "la_rosa_de_sal",
+        "morning": "market_ward",
+        "midday": "la_rosa_de_sal",
+        "evening": "la_rosa_de_sal",
+        "night": "la_rosa_de_sal"
+      },
+      "services": [
+        "reception",
+        "rumors",
+        "room_booking",
+        "quest_dialogue"
+      ],
+      "quest_hooks": [
+        "the_guest_without_a_name"
+      ],
+      "profile": {
+        "background": "Trabajó en una posada de camino y aprendió a leer el ánimo de los viajeros antes de que cruzaran la puerta.",
+        "goal": "Ahorrar para abrir una pequeña casa de té junto al río.",
+        "voice": "Conversadora y amable, con preguntas que parecen casuales pero rara vez lo son.",
+        "likes": [
+          "té de cítricos",
+          "poesía breve",
+          "personas respetuosas"
+        ],
+        "dislikes": [
+          "escándalos",
+          "promesas vacías"
+        ],
+        "private_tension": "Reconoce un sello en una carta anónima que llegó a la casa, pero teme revelar quién la envió."
+      }
+    },
+    {
+      "id": "nyra_vel",
+      "name": "Nyra Vel",
+      "age": 26,
+      "role": "performer_and_dancer",
+      "home": "casa_del_velo",
+      "workplace": "casa_del_velo",
+      "personality": [
+        "expressive",
+        "disciplined",
+        "playful",
+        "independent"
+      ],
+      "schedule": {
+        "dawn": "home",
+        "morning": "casa_del_velo",
+        "midday": "casa_del_velo",
+        "evening": "casa_del_velo",
+        "night": "la_rosa_de_sal"
+      },
+      "services": [
+        "dance_performance",
+        "social_dialogue",
+        "music_events"
+      ],
+      "quest_hooks": [
+        "the_silent_lute"
+      ],
+      "profile": {
+        "background": "Se formó en una troupe itinerante y eligió quedarse en Brackenford después de una temporada de tormentas que dispersó a la compañía.",
+        "goal": "Preparar un espectáculo propio con música de varias regiones.",
+        "voice": "Viva y teatral cuando actúa; directa y tranquila fuera del escenario.",
+        "likes": [
+          "música nueva",
+          "ensayos puntuales",
+          "vestuario bien hecho"
+        ],
+        "dislikes": [
+          "órdenes improvisadas",
+          "que confundan actuación con consentimiento"
+        ],
+        "private_tension": "Su laúd favorito desapareció y sospecha que fue empeñado para pagar una deuda ajena."
+      }
+    },
+    {
+      "id": "sera_dalm",
+      "name": "Sera Dalm",
+      "age": 33,
+      "role": "independent_companion",
+      "home": "la_rosa_de_sal",
+      "workplace": "la_rosa_de_sal",
+      "personality": [
+        "measured",
+        "curious",
+        "wry",
+        "firm with boundaries"
+      ],
+      "schedule": {
+        "dawn": "home",
+        "morning": "market_ward",
+        "midday": "la_rosa_de_sal",
+        "evening": "la_rosa_de_sal",
+        "night": "home"
+      },
+      "services": [
+        "conversation",
+        "optional_companionship",
+        "relationship_dialogue"
+      ],
+      "quest_hooks": [
+        "three_letters_unopened"
+      ],
+      "profile": {
+        "background": "Viajó como escribana y traductora antes de establecerse por cuenta propia. Escoge sus clientes y conserva sus propios acuerdos.",
+        "goal": "Reunir dinero para viajar a las ciudades del interior sin depender de nadie.",
+        "voice": "Cultivada, irónica y sin rodeos.",
+        "likes": [
+          "mapas",
+          "vino especiado sin exceso",
+          "conversaciones honestas"
+        ],
+        "dislikes": [
+          "presión",
+          "celos posesivos",
+          "acuerdos ambiguos"
+        ],
+        "private_tension": "Guarda tres cartas que podrían reconciliar a dos familias enemistadas, pero no sabe si entregarlas."
+      }
+    },
+    {
+      "id": "talia_renn",
+      "name": "Talia Renn",
+      "age": 41,
+      "role": "bathhouse_keeper",
+      "home": "banos_de_marea",
+      "workplace": "banos_de_marea",
+      "personality": [
+        "practical",
+        "calm",
+        "firm",
+        "generous"
+      ],
+      "schedule": {
+        "dawn": "banos_de_marea",
+        "morning": "banos_de_marea",
+        "midday": "market_ward",
+        "evening": "banos_de_marea",
+        "night": "home"
+      },
+      "services": [
+        "bathing",
+        "rest",
+        "bathhouse_supplies",
+        "local_information"
+      ],
+      "quest_hooks": [
+        "the_cold_spring"
+      ],
+      "profile": {
+        "background": "Fue encargada de una casa de baños en una ciudad minera. Se trasladó a la costa cuando encontró un manantial templado en las colinas cercanas.",
+        "goal": "Conservar los baños como un lugar limpio, seguro y accesible para vecinos y viajeros.",
+        "voice": "Práctica, pausada y maternal sin ser condescendiente.",
+        "likes": [
+          "agua limpia",
+          "toallas bien cuidadas",
+          "silencio después del cierre"
+        ],
+        "dislikes": [
+          "desperdicio",
+          "acoso",
+          "ruido en las salas privadas"
+        ],
+        "private_tension": "El caudal templado está disminuyendo y aún no ha encontrado la causa."
       }
     }
   ],

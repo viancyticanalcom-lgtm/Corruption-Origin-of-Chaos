@@ -293,6 +293,58 @@
       "floors": 2,
       "style": "quay watch post with upper lookout",
       "yard_clearance_m": 3
+    },
+    {
+      "id": "la_rosa_de_sal",
+      "district": "lantern_row",
+      "center": [
+        -88,
+        -133
+      ],
+      "footprint_m": [
+        11,
+        9
+      ],
+      "rotation_deg": 0,
+      "entrance_facing": "south",
+      "floors": 3,
+      "style": "river-stone and dark-oak townhouse with deep wine-red shutters",
+      "yard_clearance_m": 1.5,
+      "priority": "adult_social_venue"
+    },
+    {
+      "id": "casa_del_velo",
+      "district": "lantern_row",
+      "center": [
+        -103,
+        -140
+      ],
+      "footprint_m": [
+        10,
+        9
+      ],
+      "rotation_deg": 90,
+      "entrance_facing": "east",
+      "floors": 2,
+      "style": "refined half-timbered private salon with upper gallery",
+      "yard_clearance_m": 1.5
+    },
+    {
+      "id": "banos_de_marea",
+      "district": "lantern_row",
+      "center": [
+        -78,
+        -151
+      ],
+      "footprint_m": [
+        14,
+        11
+      ],
+      "rotation_deg": 0,
+      "entrance_facing": "north",
+      "floors": 1,
+      "style": "stone bathhouse with tiled pools and enclosed courtyard",
+      "yard_clearance_m": 2
     }
   ],
   "landmark_composition": [
