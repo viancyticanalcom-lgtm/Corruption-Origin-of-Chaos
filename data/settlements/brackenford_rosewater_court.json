@@ -5,7 +5,7 @@
   "display_name": "Rosewater Court",
   "working_name_es": "Patio del Agua de Rosas",
   "status": "three_distinct_cc0_architectural_glbs_sourced_and_added_to_map_manifest; npc_roster_and_wardrobe_profiles_integrated; runtime_fit_and_clothing_meshes_pending",
-  "tone": "adult nightlife district with discreet hospitality, music, bathing, conversation and consensual companionship; not a combat arena or a caricatured vice den",
+  "tone": "Predominantly impoverished, dangerous and corrupt waterfront vice quarter. Most residents live by precarious work, theft, sex work, smuggling or survival. A few wealthy houses profit from the district while the surrounding lanes decay.",
   "placement": {
     "entry_node": "rosewater_gate",
     "center_node": "rosewater_court_center",
@@ -15,7 +15,11 @@
   "venues": [
     "la_rosa_de_sal",
     "casa_del_velo",
-    "banos_de_marea"
+    "banos_de_marea",
+    "red_lantern_stage",
+    "the_broken_cup",
+    "the_sunken_counter",
+    "the_chain_yard"
   ],
   "operating_rules": [
     "All staff and guests represented in adult social content are 18+.",
@@ -23,7 +27,11 @@
     "No coercive debt, forced service, blackmail or player-owned staff mechanics.",
     "Prices and room availability are explicit before booking.",
     "Private scenes remain non-graphic and can be declined without penalty.",
-    "Staff safety and privacy are enforceable world rules, not decorative dialogue."
+    "Staff safety and privacy are enforceable world rules, not decorative dialogue.",
+    "The Chain Yard depicts illegal trafficking of adults as an exploitative criminal operation; no children are present and no captive is sold as a companion or sexual service.",
+    "Captive NPCs retain agency, dialogue, personal goals and possible rescue/escape story paths.",
+    "The black market has finite stock, changing contacts and traceable stolen goods; it is not an infinite player exploit.",
+    "Most of the district is poor and unsafe; wealthy venues occupy a small minority of its footprint."
   ],
   "economy": {
     "currency": "Pilo",
@@ -63,6 +71,21 @@
     "privacy": "Private-room booking never bypasses a character's own consent."
   },
   "npcs": [
+    "lena_voss",
+    "mira_dell",
+    "veska_rill",
+    "adara_nox",
+    "tess_amber",
+    "brik_sallow",
+    "nella_quill",
+    "dorn_reeve",
+    "maela_vorn",
+    "jorek_fenn",
+    "vargo_mott",
+    "silas_kerr",
+    "elin_marr",
+    "rohan_vey",
+    "safi_renn",
     "valeria_sorn",
     "mirel_tasse",
     "nyra_vel",
@@ -92,6 +115,26 @@
       "id": "morning_delivery",
       "period": "dawn",
       "activity": "Mirel receives linens, tea and perfume deliveries"
+    },
+    {
+      "id": "dancers_rehearsal",
+      "period": "morning",
+      "activity": "the six adult dancers rehearse different routines and rotate between the small stage and the tavern"
+    },
+    {
+      "id": "street_pickpocketing",
+      "period": "midday",
+      "activity": "pickpockets and lookouts work the crowded lanes; guards and shopkeepers react dynamically"
+    },
+    {
+      "id": "black_market_exchange",
+      "period": "night",
+      "activity": "the Sunken Counter opens by coded invitation; stock and buyers vary by night"
+    },
+    {
+      "id": "chain_yard_auction",
+      "period": "night",
+      "activity": "an illegal adult-captive auction may occur on selected nights; it can be investigated or disrupted, and is not a player shopping service"
     }
   ],
   "quest_hooks": [
@@ -134,10 +177,35 @@
       "id": "the_silver_perfume_vial",
       "giver": "ilyra_venn",
       "premise": "A silver perfume vial from Ilyra's former workshop has appeared in a pawn shop. Recovering it may reveal why her old partner is searching for her."
+    },
+    {
+      "id": "six_steps_to_freedom",
+      "giver": "elin_marr",
+      "premise": "Help Elin map the Chain Yard guard rotation and find a safe route for the captives."
+    },
+    {
+      "id": "the_chain_yard_ledger",
+      "giver": "silas_kerr",
+      "premise": "Recover a ledger that records the traffickers, buyers and corrupt officials protecting the operation."
+    },
+    {
+      "id": "a_price_on_the_wrong_relic",
+      "giver": "maela_vorn",
+      "premise": "A stolen relic appears in the black market; decide whether to return it, expose the broker or follow its buyer."
+    },
+    {
+      "id": "the_missing_dancer",
+      "giver": "mira_dell",
+      "premise": "A performer vanished after refusing a patron's private contract; trace the people who last threatened her."
+    },
+    {
+      "id": "ratline_debts",
+      "giver": "brik_sallow",
+      "premise": "A gang is forcing street children and adult runners into impossible debts; break the racket without triggering a street war."
     }
   ],
   "art_requirements": {
-    "architecture": "Three distinct imported models now sourced: realistic English Country Manor for La Rosa de Sal, maroon-velvet palace audience house for Casa del Velo, and a realistic open-top Roman thermal precinct for Baños de Marea. Final scale, doorway, collision and camera fit require engine verification.",
+    "architecture": "Three distinct imported models now sourced: realistic English Country Manor for La Rosa de Sal, maroon-velvet palace audience house for Casa del Velo, and a realistic open-top Roman thermal precinct for Baños de Marea. Final scale, doorway, collision and camera fit require engine verification. The lower quarter must look visibly poorer and more damaged than the three existing imported luxury/thermal structures. New building models are not yet sourced; do not substitute primitive geometry.",
     "interiors": "furnished lounge, dance salon, bathhouse pools, private suites, staff quarters and service spaces",
     "lighting": "warm practical lanterns, wine-red and amber glass, controlled window spill, readable dark corners",
     "props": [
@@ -159,7 +227,57 @@
       "explicit sexual animation assets"
     ],
     "asset_gate": "Buildings are sourced and configured for automatic map-load import; final engine fit verification pending. NPC wardrobe profiles are defined, but fitted clothing meshes remain a separate import gate.",
-    "wardrobe": "Character-specific adult outfits are defined in data/settlements/rosewater_court_wardrobe.json. No outfit is claimed mesh-ready until fitted and skinned garment assets are imported.",
-    "npc_visuals": "Use adult-proportioned humanoid rigs with varied faces, hair and body profiles; spawn by schedule, not as a dense always-loaded crowd. No low-poly placeholder characters."
-  }
+    "wardrobe": "Character-specific adult outfits are defined in data/settlements/rosewater_court_wardrobe.json. No outfit is claimed mesh-ready until fitted and skinned garment assets are imported. Additional role-specific streetwear, performer outfits, thief clothing, broker coats and plain travel clothes for adult captives are defined in the wardrobe data. Fitted garment meshes remain pending.",
+    "npc_visuals": "Use adult-proportioned humanoid rigs with varied faces, hair and body profiles; spawn by schedule, not as a dense always-loaded crowd. No low-poly placeholder characters. Add at least six distinct adult dancers (Nyra plus five newcomers), varied silhouettes, faces, hairstyles and stage costumes; schedule them in rotating groups rather than cloning one dancer."
+  },
+  "zones": [
+    {
+      "id": "low_quarter",
+      "name": "Lower Lanes",
+      "share": "majority",
+      "mood": "poverty, overcrowding, street prostitution, cheap taverns, thieves, gambling and protection rackets",
+      "locations": [
+        "the_broken_cup",
+        "ratline_alley"
+      ]
+    },
+    {
+      "id": "performance_strip",
+      "name": "Red Lantern Strip",
+      "share": "majority",
+      "mood": "small dance halls, crowded rooms, adult performers, sailors, workers and loud nightlife",
+      "locations": [
+        "red_lantern_stage",
+        "casa_del_velo"
+      ]
+    },
+    {
+      "id": "black_market_cellars",
+      "name": "The Sunken Exchange",
+      "share": "hidden",
+      "mood": "stolen goods, forged papers, contraband, cursed objects and rival brokers",
+      "locations": [
+        "the_sunken_counter"
+      ]
+    },
+    {
+      "id": "chain_yard",
+      "name": "The Chain Yard",
+      "share": "hidden",
+      "mood": "illegal trafficking and auction of captured adults; coercion is treated as a crime and a quest conflict, not a purchasable companion system",
+      "locations": [
+        "the_chain_yard"
+      ]
+    },
+    {
+      "id": "upper_houses",
+      "name": "Upper Houses",
+      "share": "minority",
+      "mood": "a few wealthy houses, guarded entrances, expensive rooms and patrons insulated from street poverty",
+      "locations": [
+        "la_rosa_de_sal",
+        "banos_de_marea"
+      ]
+    }
+  ]
 }

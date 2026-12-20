@@ -203,6 +203,237 @@
         "chooses clients and terms independently",
         "can refuse or end any encounter"
       ]
+    },
+    {
+      "npc_id": "lena_voss",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "lena_stage_dancer",
+      "role_style": "stage_dancer",
+      "look": "crimson split skirt, black fitted bodice, brass bangles and ankle boots",
+      "equipped_item_ids": [
+        "lena_stage_dancer_main",
+        "lena_stage_dancer_boots"
+      ],
+      "boundaries": [
+        "dance performance is a public performance, not consent to private interaction"
+      ]
+    },
+    {
+      "npc_id": "mira_dell",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "mira_stage_dancer",
+      "role_style": "stage_dancer",
+      "look": "plum wrap top, layered charcoal dance skirt, sheer sleeves and soft dance shoes",
+      "equipped_item_ids": [
+        "mira_stage_dancer_main",
+        "mira_stage_dancer_boots"
+      ],
+      "boundaries": [
+        "dance performance is a public performance, not consent to private interaction"
+      ]
+    },
+    {
+      "npc_id": "veska_rill",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "veska_tavern_dancer",
+      "role_style": "stage_dancer",
+      "look": "wine-red short overskirt over fitted black shorts, sleeveless velvet bodice and lace-up boots",
+      "equipped_item_ids": [
+        "veska_tavern_dancer_main",
+        "veska_tavern_dancer_boots"
+      ],
+      "boundaries": [
+        "dance performance is a public performance, not consent to private interaction"
+      ]
+    },
+    {
+      "npc_id": "adara_nox",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "adara_masked_dancer",
+      "role_style": "stage_dancer",
+      "look": "midnight-blue fitted dance dress, silver waist chains, half-mask and heeled boots",
+      "equipped_item_ids": [
+        "adara_masked_dancer_main",
+        "adara_masked_dancer_boots"
+      ],
+      "boundaries": [
+        "dance performance is a public performance, not consent to private interaction"
+      ]
+    },
+    {
+      "npc_id": "tess_amber",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "tess_dock_dancer",
+      "role_style": "stage_dancer",
+      "look": "amber scarf top, dark burgundy split trousers, wrist wraps and flexible boots",
+      "equipped_item_ids": [
+        "tess_dock_dancer_main",
+        "tess_dock_dancer_boots"
+      ],
+      "boundaries": [
+        "dance performance is a public performance, not consent to private interaction"
+      ]
+    },
+    {
+      "npc_id": "brik_sallow",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "brik_street_thief",
+      "role_style": "street_thief",
+      "look": "patched brown coat, dark scarf, worn trousers, soft leather boots",
+      "equipped_item_ids": [
+        "brik_street_thief_main",
+        "brik_street_thief_boots"
+      ],
+      "boundaries": [
+        "no coercive service; character may refuse interaction"
+      ]
+    },
+    {
+      "npc_id": "nella_quill",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "nella_runner",
+      "role_style": "street_thief",
+      "look": "patched hooded vest, fitted trousers, fingerless gloves and soft boots",
+      "equipped_item_ids": [
+        "nella_runner_main",
+        "nella_runner_boots"
+      ],
+      "boundaries": [
+        "no coercive service; character may refuse interaction"
+      ]
+    },
+    {
+      "npc_id": "dorn_reeve",
+      "body_profile_id": "human_adult_masculine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "dorn_dice_cheat",
+      "role_style": "street_thief",
+      "look": "greasy waistcoat, faded shirt, patched trousers and scuffed boots",
+      "equipped_item_ids": [
+        "dorn_dice_cheat_main",
+        "dorn_dice_cheat_boots"
+      ],
+      "boundaries": [
+        "no coercive service; character may refuse interaction"
+      ]
+    },
+    {
+      "npc_id": "maela_vorn",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "maela_broker",
+      "role_style": "black_market_broker",
+      "look": "dark plum coat, leather gloves, high-collared blouse and brass key pendant",
+      "equipped_item_ids": [
+        "maela_broker_main",
+        "maela_broker_boots"
+      ],
+      "boundaries": [
+        "no coercive service; character may refuse interaction"
+      ]
+    },
+    {
+      "npc_id": "jorek_fenn",
+      "body_profile_id": "human_adult_masculine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "jorek_appraiser",
+      "role_style": "black_market_appraiser",
+      "look": "charcoal vest, rolled-sleeve shirt, leather apron and tool belt",
+      "equipped_item_ids": [
+        "jorek_appraiser_main",
+        "jorek_appraiser_boots"
+      ],
+      "boundaries": [
+        "no coercive service; character may refuse interaction"
+      ]
+    },
+    {
+      "npc_id": "vargo_mott",
+      "body_profile_id": "human_adult_masculine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "vargo_overseer",
+      "role_style": "slave_market_overseer",
+      "look": "heavy dark coat, iron clasp, reinforced gloves and riding boots",
+      "equipped_item_ids": [
+        "vargo_overseer_main",
+        "vargo_overseer_boots"
+      ],
+      "boundaries": [
+        "antagonist involved in trafficking; no player-owned person mechanics"
+      ]
+    },
+    {
+      "npc_id": "silas_kerr",
+      "body_profile_id": "human_adult_masculine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "silas_guard",
+      "role_style": "slave_market_guard",
+      "look": "patched leather jack, dark trousers, arm guards and heavy boots",
+      "equipped_item_ids": [
+        "silas_guard_main",
+        "silas_guard_boots"
+      ],
+      "boundaries": [
+        "no coercive service; character may refuse interaction"
+      ]
+    },
+    {
+      "npc_id": "elin_marr",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "elin_captive",
+      "role_style": "enslaved_adult_captive",
+      "look": "plain travel tunic, weathered cloak and practical boots",
+      "equipped_item_ids": [
+        "elin_captive_main",
+        "elin_captive_boots"
+      ],
+      "boundaries": [
+        "adult captive; never treated as a purchasable companion or sexual service",
+        "player may investigate, disrupt the sale, assist escape or report traffickers",
+        "character retains agency and chooses whether to trust the player"
+      ]
+    },
+    {
+      "npc_id": "rohan_vey",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "rohan_captive",
+      "role_style": "enslaved_adult_captive",
+      "look": "worn shirt, patched trousers, old leather bracers and boots",
+      "equipped_item_ids": [
+        "rohan_captive_main",
+        "rohan_captive_boots"
+      ],
+      "boundaries": [
+        "adult captive; never treated as a purchasable companion or sexual service",
+        "player may investigate, disrupt the sale, assist escape or report traffickers",
+        "character retains agency and chooses whether to trust the player"
+      ]
+    },
+    {
+      "npc_id": "safi_renn",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "safi_captive",
+      "role_style": "enslaved_adult_captive",
+      "look": "simple linen blouse, patched skirt, travel shawl and worn shoes",
+      "equipped_item_ids": [
+        "safi_captive_main",
+        "safi_captive_boots"
+      ],
+      "boundaries": [
+        "adult captive; never treated as a purchasable companion or sexual service",
+        "player may investigate, disrupt the sale, assist escape or report traffickers",
+        "character retains agency and chooses whether to trust the player"
+      ]
     }
   ],
   "wardrobe_catalog": [

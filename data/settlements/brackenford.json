@@ -345,6 +345,69 @@
         "social_gathering"
       ],
       "visual_anchor": "broad stone bathhouse with slate roof, tiled pools, copper water channels and a private courtyard; distinct imported architecture required"
+    },
+    {
+      "id": "red_lantern_stage",
+      "name": "The Red Lantern Stage",
+      "district": "lantern_row",
+      "type": "dance_house",
+      "interior": true,
+      "services": [
+        "dance_performance",
+        "music",
+        "public_drinks"
+      ],
+      "visual_anchor": "crowded low-ceiling performance hall, worn timber, patched awnings, smoky lanterns and a narrow stage"
+    },
+    {
+      "id": "the_broken_cup",
+      "name": "The Broken Cup",
+      "district": "lantern_row",
+      "type": "cheap_tavern",
+      "interior": true,
+      "services": [
+        "cheap_food",
+        "rumors",
+        "dice_games"
+      ],
+      "visual_anchor": "dilapidated dockside tavern with warped beams, patched roof, stained plaster and crowded benches"
+    },
+    {
+      "id": "ratline_alley",
+      "name": "Ratline Alley",
+      "district": "lantern_row",
+      "type": "street_network",
+      "interior": false,
+      "services": [
+        "thief_contacts",
+        "street_events"
+      ],
+      "visual_anchor": "tight crooked alley, sagging balconies, wet cobbles, refuse piles and concealed doors"
+    },
+    {
+      "id": "the_sunken_counter",
+      "name": "The Sunken Counter",
+      "district": "lantern_row",
+      "type": "black_market",
+      "interior": true,
+      "services": [
+        "black_market_trade",
+        "appraisal",
+        "forged_documents"
+      ],
+      "visual_anchor": "concealed cellar exchange under a collapsed warehouse, shuttered booths, guarded stair and hidden vault"
+    },
+    {
+      "id": "the_chain_yard",
+      "name": "The Chain Yard",
+      "district": "lantern_row",
+      "type": "illegal_slave_market",
+      "interior": true,
+      "services": [
+        "illegal_auction",
+        "rescue_investigation"
+      ],
+      "visual_anchor": "walled former customs yard behind a false cooperage, barred holding rooms, auction platform and guard walkways"
     }
   ],
   "npcs": [
@@ -1217,6 +1280,614 @@
           "promesas que no se cumplen"
         ],
         "private_tension": "Está ahorrando para independizarse, pero una antigua socia reclama parte de sus ganancias."
+      }
+    },
+    {
+      "id": "lena_voss",
+      "name": "Lena Voss",
+      "age": 24,
+      "role": "stage_dancer",
+      "home": "red_lantern_stage",
+      "workplace": "red_lantern_stage",
+      "personality": [
+        "bold",
+        "witty",
+        "restless"
+      ],
+      "schedule": {
+        "dawn": "red_lantern_stage",
+        "morning": "red_lantern_stage",
+        "midday": "red_lantern_stage",
+        "evening": "red_lantern_stage",
+        "night": "red_lantern_stage"
+      },
+      "services": [
+        "dance_performance",
+        "dance_rehearsal",
+        "social_dialogue"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A quick-footed dancer who choreographs sharp, energetic routines and hides a talent for lockpicking.",
+        "goal": "Earn enough to buy her younger brother's fishing boat out of debt.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "mira_dell",
+      "name": "Mira Dell",
+      "age": 27,
+      "role": "stage_dancer",
+      "home": "red_lantern_stage",
+      "workplace": "red_lantern_stage",
+      "personality": [
+        "disciplined",
+        "proud",
+        "guarded"
+      ],
+      "schedule": {
+        "dawn": "red_lantern_stage",
+        "morning": "red_lantern_stage",
+        "midday": "red_lantern_stage",
+        "evening": "red_lantern_stage",
+        "night": "red_lantern_stage"
+      },
+      "services": [
+        "dance_performance",
+        "dance_rehearsal",
+        "social_dialogue"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A trained classical dancer who fled a noble household after refusing an arranged contract.",
+        "goal": "Build a troupe that can tour without being owned by a patron.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "veska_rill",
+      "name": "Veska Rill",
+      "age": 22,
+      "role": "stage_dancer",
+      "home": "the_broken_cup",
+      "workplace": "the_broken_cup",
+      "personality": [
+        "cheerful",
+        "daring",
+        "streetwise"
+      ],
+      "schedule": {
+        "dawn": "the_broken_cup",
+        "morning": "red_lantern_stage",
+        "midday": "red_lantern_stage",
+        "evening": "the_broken_cup",
+        "night": "the_broken_cup"
+      },
+      "services": [
+        "dance_performance",
+        "dance_rehearsal",
+        "social_dialogue"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A tavern dancer with a loud laugh and a knack for turning a hostile room into a singing crowd.",
+        "goal": "Find the travelling troupe that left her behind.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "adara_nox",
+      "name": "Adara Nox",
+      "age": 30,
+      "role": "stage_dancer",
+      "home": "red_lantern_stage",
+      "workplace": "red_lantern_stage",
+      "personality": [
+        "mysterious",
+        "observant",
+        "patient"
+      ],
+      "schedule": {
+        "dawn": "red_lantern_stage",
+        "morning": "red_lantern_stage",
+        "midday": "red_lantern_stage",
+        "evening": "red_lantern_stage",
+        "night": "red_lantern_stage"
+      },
+      "services": [
+        "dance_performance",
+        "dance_rehearsal",
+        "social_dialogue"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A masked performer whose slow dances are famous among sailors and smugglers.",
+        "goal": "Discover who has been copying her mask design and selling it to a rival house.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "tess_amber",
+      "name": "Tess Amber",
+      "age": 25,
+      "role": "stage_dancer",
+      "home": "the_broken_cup",
+      "workplace": "the_broken_cup",
+      "personality": [
+        "resourceful",
+        "impulsive",
+        "generous"
+      ],
+      "schedule": {
+        "dawn": "the_broken_cup",
+        "morning": "red_lantern_stage",
+        "midday": "red_lantern_stage",
+        "evening": "the_broken_cup",
+        "night": "the_broken_cup"
+      },
+      "services": [
+        "dance_performance",
+        "dance_rehearsal",
+        "social_dialogue"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A former street busker who learned acrobatics and dance from dock performers.",
+        "goal": "Save enough to leave the district and open a small performance school.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "brik_sallow",
+      "name": "Brik Sallow",
+      "age": 39,
+      "role": "street_thief",
+      "home": "ratline_alley",
+      "workplace": "ratline_alley",
+      "personality": [
+        "cunning",
+        "nervous",
+        "opportunistic"
+      ],
+      "schedule": {
+        "dawn": "ratline_alley",
+        "morning": "ratline_alley",
+        "midday": "ratline_alley",
+        "evening": "ratline_alley",
+        "night": "ratline_alley"
+      },
+      "services": [
+        "rumors",
+        "fence_contacts",
+        "street_jobs"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A fence and pickpocket who knows every back door in Lantern Row.",
+        "goal": "Keep his crew alive while avoiding the attention of the watch.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "nella_quill",
+      "name": "Nella Quill",
+      "age": 21,
+      "role": "street_thief",
+      "home": "ratline_alley",
+      "workplace": "ratline_alley",
+      "personality": [
+        "quick",
+        "suspicious",
+        "brave"
+      ],
+      "schedule": {
+        "dawn": "ratline_alley",
+        "morning": "ratline_alley",
+        "midday": "ratline_alley",
+        "evening": "ratline_alley",
+        "night": "ratline_alley"
+      },
+      "services": [
+        "rumors",
+        "fence_contacts",
+        "street_jobs"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A fast-handed runner who carries messages and stolen keys between taverns.",
+        "goal": "Buy her way out of a gang debt without betraying her friends.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "dorn_reeve",
+      "name": "Dorn Reeve",
+      "age": 33,
+      "role": "street_thief",
+      "home": "the_broken_cup",
+      "workplace": "ratline_alley",
+      "personality": [
+        "smooth-talking",
+        "cynical",
+        "watchful"
+      ],
+      "schedule": {
+        "dawn": "the_broken_cup",
+        "morning": "ratline_alley",
+        "midday": "ratline_alley",
+        "evening": "ratline_alley",
+        "night": "the_broken_cup"
+      },
+      "services": [
+        "rumors",
+        "fence_contacts",
+        "street_jobs"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A dice cheat and occasional informant who sells rumours to whichever side pays first.",
+        "goal": "Find the person who framed him for a dockside robbery.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "maela_vorn",
+      "name": "Maela Vorn",
+      "age": 44,
+      "role": "black_market_broker",
+      "home": "the_sunken_counter",
+      "workplace": "the_sunken_counter",
+      "personality": [
+        "cold",
+        "meticulous",
+        "pragmatic"
+      ],
+      "schedule": {
+        "dawn": "the_sunken_counter",
+        "morning": "the_sunken_counter",
+        "midday": "the_sunken_counter",
+        "evening": "the_sunken_counter",
+        "night": "the_sunken_counter"
+      },
+      "services": [
+        "black_market_trade",
+        "appraisal",
+        "rumors"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "An ex-merchant who runs a hidden exchange for stolen relics, forged papers and contraband.",
+        "goal": "Keep the market independent from the gang trying to monopolize it.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "jorek_fenn",
+      "name": "Jorek Fenn",
+      "age": 36,
+      "role": "black_market_appraiser",
+      "home": "the_sunken_counter",
+      "workplace": "the_sunken_counter",
+      "personality": [
+        "precise",
+        "secretive",
+        "curious"
+      ],
+      "schedule": {
+        "dawn": "the_sunken_counter",
+        "morning": "the_sunken_counter",
+        "midday": "the_sunken_counter",
+        "evening": "the_sunken_counter",
+        "night": "the_sunken_counter"
+      },
+      "services": [
+        "black_market_trade",
+        "appraisal",
+        "rumors"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A quiet appraiser who identifies cursed goods and suspicious artefacts before they change hands.",
+        "goal": "Acquire a map to a sealed warehouse beneath the old quay.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "vargo_mott",
+      "name": "Vargo Mott",
+      "age": 48,
+      "role": "slave_market_overseer",
+      "home": "the_chain_yard",
+      "workplace": "the_chain_yard",
+      "personality": [
+        "authoritarian",
+        "greedy",
+        "calculating"
+      ],
+      "schedule": {
+        "dawn": "the_chain_yard",
+        "morning": "the_chain_yard",
+        "midday": "the_chain_yard",
+        "evening": "the_chain_yard",
+        "night": "the_chain_yard"
+      },
+      "services": [
+        "illegal_auction"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A brutal broker who organizes illegal sales of captured adults and debt-bonded workers.",
+        "goal": "Expand the operation before rival traffickers expose his routes.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "silas_kerr",
+      "name": "Silas Kerr",
+      "age": 29,
+      "role": "slave_market_guard",
+      "home": "the_chain_yard",
+      "workplace": "the_chain_yard",
+      "personality": [
+        "conflicted",
+        "guarded",
+        "tense"
+      ],
+      "schedule": {
+        "dawn": "the_chain_yard",
+        "morning": "the_chain_yard",
+        "midday": "the_chain_yard",
+        "evening": "the_chain_yard",
+        "night": "the_chain_yard"
+      },
+      "services": [
+        "guard_patrol"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A hired guard who has begun questioning the people he is paid to hold.",
+        "goal": "Find a way out before the traffickers decide he knows too much.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "elin_marr",
+      "name": "Elin Marr",
+      "age": 26,
+      "role": "enslaved_adult_captive",
+      "home": "the_chain_yard",
+      "workplace": "the_chain_yard",
+      "personality": [
+        "resilient",
+        "observant",
+        "defiant"
+      ],
+      "schedule": {
+        "dawn": "the_chain_yard",
+        "morning": "the_chain_yard",
+        "midday": "the_chain_yard",
+        "evening": "the_chain_yard",
+        "night": "the_chain_yard"
+      },
+      "services": [
+        "rescue_dialogue",
+        "escape_quest"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A captured adult herbalist who secretly memorizes the traffickers' routes and guard changes.",
+        "goal": "Escape and reunite with the caravan she was travelling with.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "rohan_vey",
+      "name": "Rohan Vey",
+      "age": 32,
+      "role": "enslaved_adult_captive",
+      "home": "the_chain_yard",
+      "workplace": "the_chain_yard",
+      "personality": [
+        "stoic",
+        "protective",
+        "resourceful"
+      ],
+      "schedule": {
+        "dawn": "the_chain_yard",
+        "morning": "the_chain_yard",
+        "midday": "the_chain_yard",
+        "evening": "the_chain_yard",
+        "night": "the_chain_yard"
+      },
+      "services": [
+        "rescue_dialogue",
+        "escape_quest"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A former caravan guard sold after being ambushed on the coast.",
+        "goal": "Get free and identify the gang that sold his companions.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
+      }
+    },
+    {
+      "id": "safi_renn",
+      "name": "Safi Renn",
+      "age": 23,
+      "role": "enslaved_adult_captive",
+      "home": "the_chain_yard",
+      "workplace": "the_chain_yard",
+      "personality": [
+        "creative",
+        "cautious",
+        "stubborn"
+      ],
+      "schedule": {
+        "dawn": "the_chain_yard",
+        "morning": "the_chain_yard",
+        "midday": "the_chain_yard",
+        "evening": "the_chain_yard",
+        "night": "the_chain_yard"
+      },
+      "services": [
+        "rescue_dialogue",
+        "escape_quest"
+      ],
+      "quest_hooks": [],
+      "profile": {
+        "background": "A travelling glassworker separated from her craft caravan and held for an illegal sale.",
+        "goal": "Recover her tools and find her missing mentor.",
+        "voice": "Habla con frases propias de su oficio y su situación; evita repetir líneas genéricas.",
+        "likes": [
+          "sobrevivir",
+          "conservar su independencia"
+        ],
+        "dislikes": [
+          "abusos",
+          "amenazas",
+          "deudas manipuladas"
+        ],
+        "private_tension": "Guarda información que podría cambiar el equilibrio de poder en el distrito."
       }
     }
   ],
