@@ -27,12 +27,15 @@ static func build_profiles(settlement_data: Dictionary, wardrobe_data: Dictionar
 		profile.is_adult = true
 		profile.body_profile_id = StringName(str(look.get("body_profile_id", "human_adult_average")))
 		profile.skeleton_profile_id = StringName(str(look.get("skeleton_profile_id", "humanoid_adult")))
+		var npc_profile: Variant = npc.get("profile", {})
+		if not npc_profile is Dictionary:
+			npc_profile = {}
 		profile.appearance = {
 			"age": int(npc.get("age", 18)),
 			"role": str(npc.get("role", "")),
 			"wardrobe_id": str(look.get("outfit_id", "")),
 			"wardrobe_look": look.duplicate(true),
-			"npc_profile": (npc.get("profile", {}) as Dictionary).duplicate(true)
+			"npc_profile": npc_profile.duplicate(true)
 		}
 		profile.equipped_items = _equipped_items(look)
 		profile.relationship_data = {
