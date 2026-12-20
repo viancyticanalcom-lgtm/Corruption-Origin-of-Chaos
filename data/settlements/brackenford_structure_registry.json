@@ -1,0 +1,201 @@
+{
+  "settlement_id": "brackenford",
+  "status": "structure_anchor_registry_imported_models_pending",
+  "units": "metres",
+  "coordinate_system": "Local X/Z with Y elevation; positions are plot centers from brackenford_site_plan.json",
+  "policy": "Every plot keeps a distinct architectural identity. Only inspected imported scenes may be presented as final structures. No primitive proxy buildings.",
+  "plots": [
+    {
+      "building_id": "market_hall",
+      "district": "market_ward",
+      "center_xz": [
+        -8,
+        7
+      ],
+      "footprint_m": [
+        20,
+        13
+      ],
+      "floors": 2,
+      "identity": "civic market hall with covered arcade",
+      "asset_gate": "unique timber civic hall model required",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "tide_and_tallow",
+      "district": "market_ward",
+      "center_xz": [
+        18,
+        -7
+      ],
+      "footprint_m": [
+        9,
+        8
+      ],
+      "floors": 2,
+      "identity": "provision and candle merchant",
+      "asset_gate": "narrow plaster-and-timber shop model required",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "red_anvil",
+      "district": "craft_lane",
+      "center_xz": [
+        48,
+        58
+      ],
+      "footprint_m": [
+        13,
+        11
+      ],
+      "floors": 2,
+      "identity": "stone forge with offset chimney and east work yard",
+      "asset_gate": "forge model candidate requires inspection",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "hide_and_hackle",
+      "district": "craft_lane",
+      "center_xz": [
+        67,
+        44
+      ],
+      "footprint_m": [
+        10,
+        9
+      ],
+      "floors": 2,
+      "identity": "leather workshop with drying gallery",
+      "asset_gate": "leather workshop model required",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "silver_thimble",
+      "district": "craft_lane",
+      "center_xz": [
+        78,
+        67
+      ],
+      "footprint_m": [
+        9,
+        8
+      ],
+      "floors": 2,
+      "identity": "tailor shop with tall upper workroom",
+      "asset_gate": "tailor shop model required",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "lantern_house",
+      "district": "lantern_row",
+      "center_xz": [
+        -28,
+        -108
+      ],
+      "footprint_m": [
+        17,
+        13
+      ],
+      "floors": 3,
+      "identity": "three-storey harbor inn with balcony",
+      "asset_gate": "walkable inn model required",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "harbor_office",
+      "district": "river_quay",
+      "center_xz": [
+        -104,
+        -35
+      ],
+      "footprint_m": [
+        11,
+        8
+      ],
+      "floors": 2,
+      "identity": "stone harbor administration office",
+      "asset_gate": "civic office model required",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "net_loft",
+      "district": "river_quay",
+      "center_xz": [
+        -135,
+        -62
+      ],
+      "footprint_m": [
+        12,
+        9
+      ],
+      "floors": 2,
+      "identity": "timber net loft with river-facing drying rack",
+      "asset_gate": "net loft model required",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "shrine_of_the_turning_tide",
+      "district": "shrine_court",
+      "center_xz": [
+        101,
+        0
+      ],
+      "footprint_m": [
+        12,
+        10
+      ],
+      "floors": 1,
+      "identity": "old stone shrine with copper ridge",
+      "asset_gate": "shrine model requires Godseden-specific redesign",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "east_gate_stables",
+      "district": "east_gate",
+      "center_xz": [
+        151,
+        88
+      ],
+      "footprint_m": [
+        18,
+        12
+      ],
+      "floors": 1,
+      "identity": "long stable with tack-room wing",
+      "asset_gate": "stable model required",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "ferryman_cottage",
+      "district": "river_quay",
+      "center_xz": [
+        -83,
+        -83
+      ],
+      "footprint_m": [
+        8,
+        8
+      ],
+      "floors": 2,
+      "identity": "small asymmetrical riverside cottage",
+      "asset_gate": "Tevy timber cottage candidate; scale fit pending",
+      "status": "imported_model_not_yet_present"
+    },
+    {
+      "building_id": "watch_house",
+      "district": "river_quay",
+      "center_xz": [
+        -157,
+        -29
+      ],
+      "footprint_m": [
+        12,
+        10
+      ],
+      "floors": 2,
+      "identity": "two-storey quay watch post with lookout",
+      "asset_gate": "watch post model required",
+      "status": "imported_model_not_yet_present"
+    }
+  ]
+}

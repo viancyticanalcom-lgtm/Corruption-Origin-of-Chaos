@@ -1,12 +1,12 @@
 extends Node3D
 class_name BrackenfordSceneAssembler
 
-## Assembles Brackenford terrain, routes, river, harbor, shoreline and profiled buildings.
+## Assembles terrain, routes, river, harbor, shoreline and verified imported structures.
+## Missing imported models are reported; no procedural building proxies are generated.
 
 @export_file("*.json") var exterior_manifest_path := "res://data/settlements/brackenford_exterior.json"
 @export_file("*.json") var site_plan_manifest_path := "res://data/settlements/brackenford_site_plan.json"
 @export_file("*.json") var river_alignment_path := "res://data/settlements/brackenford_river_alignment.json"
-@export_file("*.json") var facade_manifest_path := "res://data/settlements/brackenford_facades.json"
 @export var terrain_material: Material
 @export var street_materials: Dictionary = {}
 @export var river_water_material: Material
@@ -16,7 +16,6 @@ class_name BrackenfordSceneAssembler
 @export var quay_wall_material: Material
 @export var shoreline_gravel_material: Material
 @export var shoreline_mud_material: Material
-@export var building_materials: Dictionary = {}
 
 func _ready() -> void:
 	assemble()
@@ -25,11 +24,10 @@ func assemble() -> bool:
 	var exterior := _load_manifest(exterior_manifest_path)
 	var site_plan := _load_manifest(site_plan_manifest_path)
 	var river_alignment := _load_manifest(river_alignment_path)
-	var facades := _load_manifest(facade_manifest_path)
-	if exterior.is_empty() or site_plan.is_empty() or river_alignment.is_empty() or facades.is_empty():
+	if exterior.is_empty() or site_plan.is_empty() or river_alignment.is_empty():
 		push_error("Brackenford assembly stopped because a required manifest could not be loaded.")
 		return false
-	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver", "GeneratedHarbor", "GeneratedShoreline", "GeneratedBuildings"]:
+	for child_name in ["GeneratedTerrain", "GeneratedStreets", "GeneratedRiver", "GeneratedHarbor", "GeneratedShoreline", "GeneratedImportedAssets"]:
 		var previous := get_node_or_null(child_name)
 		if previous != null:
 			remove_child(previous)
@@ -49,14 +47,12 @@ func assemble() -> bool:
 	var shoreline := BrackenfordShorelineBuilder.build_shoreline(river_alignment, quay_wall_material, shoreline_gravel_material, shoreline_mud_material)
 	shoreline.name = "GeneratedShoreline"
 	add_child(shoreline)
-	var buildings := BrackenfordBuildingBuilder.build_buildings(site_plan, exterior, facades, building_materials)
-	buildings.name = "GeneratedBuildings"
-	add_child(buildings)
 	var imported_assets := BrackenfordImportedAssetPlacer.place_assets()
 	imported_assets.name = "GeneratedImportedAssets"
 	add_child(imported_assets)
-	set_meta("assembly_status", "terrain_streets_river_harbor_shoreline_building_shells_and_imported_asset_slots")
-	set_meta("building_count", buildings.get_child_count())
+	set_meta("assembly_status", "terrain_routes_river_harbor_shoreline_and_imported_structure_slots")
+	set_meta("procedural_building_shells_enabled", false)
+	set_meta("imported_structure_count", int(imported_assets.get_meta("imported_asset_instances", 0)))
 	set_meta("final_art_ready", false)
 	return true
 

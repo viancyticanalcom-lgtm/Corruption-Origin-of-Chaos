@@ -13,7 +13,18 @@
       "reported_size_mb": 7.3,
       "reported_triangles": 29975,
       "textures": "3 embedded PBR maps up to 2K",
-      "placements": ["MarketStall_West", "MarketStall_Centre", "MarketStall_East"],
+      "placements": [
+        {
+          "id": "MarketStall_Primary",
+          "position": [
+            -12,
+            3,
+            -9
+          ],
+          "rotation_deg": 0,
+          "uniform_scale": 0.85
+        }
+      ],
       "status": "source_verified_binary_not_yet_imported"
     },
     {
@@ -23,18 +34,38 @@
       "download": "https://tevy.dev/models/timber-frame-house/v1/lod0.glb",
       "license": "CC0 1.0",
       "format": "GLB",
-      "reported_size_mb": 2.0,
+      "reported_size_mb": 2,
       "reported_triangles": 20308,
-      "lods": [20308, 10946, 2054],
-      "features": ["walk-in furnished ground floor", "opening door", "opening shutters"],
-      "placement": "Ferryman's Cottage, pending in-engine scale and fit check",
+      "lods": [
+        20308,
+        10946,
+        2054
+      ],
+      "features": [
+        "walk-in furnished ground floor",
+        "opening door",
+        "opening shutters"
+      ],
+      "placements": [
+        {
+          "id": "FerrymanCottage_Imported",
+          "position": [
+            -83,
+            0,
+            -83
+          ],
+          "rotation_deg": 0,
+          "uniform_scale": 0.65
+        }
+      ],
       "status": "source_verified_binary_not_yet_imported"
     }
   ],
   "import_requirements": [
-    "Keep the original GLB mesh, materials and embedded textures.",
+    "Keep original GLB mesh, materials and embedded textures.",
     "Do not generate primitive substitutes when an asset is missing.",
     "Verify scale, pivot, doorway clearance, collision and LODs after import.",
-    "Keep the five-metre central market crossing clear."
+    "Keep the five-metre central market crossing clear.",
+    "Do not duplicate a downloaded hero structure merely to fill more plots."
   ]
 }
