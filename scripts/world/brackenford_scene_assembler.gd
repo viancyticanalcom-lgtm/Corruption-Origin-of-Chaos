@@ -50,6 +50,9 @@ func assemble() -> bool:
 	var imported_assets := BrackenfordImportedAssetPlacer.place_assets()
 	imported_assets.name = "GeneratedImportedAssets"
 	add_child(imported_assets)
+	var rosewater_assets := RosewaterRuntimeAssetPlacer.place_assets()
+	rosewater_assets.name = "GeneratedRosewaterRuntimeAssets"
+	add_child(rosewater_assets)
 	set_meta("assembly_status", "terrain_routes_river_harbor_shoreline_and_imported_structure_slots")
 	set_meta("procedural_building_shells_enabled", false)
 	set_meta("imported_structure_count", int(imported_assets.get_meta("imported_asset_instances", 0)))
