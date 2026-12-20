@@ -4,18 +4,52 @@
   "procedural_replacements": false,
   "assets": [
     {
-      "id": "medieval_merchant_stall",
+      "id": "brackenford_lantern_house_tavern",
+      "file": "res://assets/3d/brackenford/medieval_tavern.glb",
+      "source": "https://tevy.dev/models/medieval-tavern",
+      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/545c948b-1589-4b16-93d2-da97e600323c.glb",
+      "license": "CC0 1.0",
+      "format": "GLB",
+      "reported_size_mb": 1.6,
+      "reported_triangles": 22492,
+      "lods": [
+        22492,
+        12532,
+        2620
+      ],
+      "features": [
+        "walkable furnished taproom interior",
+        "hearth and tables",
+        "opening door",
+        "moving hanging sign"
+      ],
+      "placements": [
+        {
+          "id": "LanternHouse_Tavern_Imported",
+          "position": [
+            -28,
+            1.5,
+            -108
+          ],
+          "rotation_deg": 0,
+          "uniform_scale": 0.85
+        }
+      ],
+      "status": "remote_glb_imported_to_asset_cdn_cached_on_first_successful_download"
+    },
+    {
+      "id": "brackenford_market_merchant_stall",
       "file": "res://assets/3d/brackenford/medieval_merchant_stall.glb",
       "source": "https://stuffin3d.com/en/model/medieval-market-stall",
-      "download": "https://stuffin3d.com/assets/medieval-market-stall.glb",
+      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/fa874439-05dd-4c76-85b8-9ed322e8a01e.glb",
       "license": "CC0 1.0",
       "format": "GLB",
       "reported_size_mb": 7.3,
       "reported_triangles": 29975,
-      "textures": "3 embedded PBR maps up to 2K",
+      "textures": "embedded PBR textures up to 2K",
       "placements": [
         {
-          "id": "MarketStall_Primary",
+          "id": "MarketStall_Primary_Imported",
           "position": [
             -12,
             3,
@@ -25,27 +59,18 @@
           "uniform_scale": 0.85
         }
       ],
-      "status": "source_verified_binary_not_yet_imported"
+      "status": "remote_glb_imported_to_asset_cdn_cached_on_first_successful_download"
     },
     {
-      "id": "timber_framed_house",
-      "file": "res://assets/3d/brackenford/timber_framed_house.glb",
-      "source": "https://tevy.dev/models/timber-frame-house",
-      "download": "https://tevy.dev/models/timber-frame-house/v1/lod0.glb",
+      "id": "brackenford_ferryman_cottage",
+      "file": "res://assets/3d/brackenford/medieval_house.glb",
+      "source": "https://mint.gg/free-3d-models/medieval-house",
+      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/8e51cba5-3304-4c43-a493-7d7d537d6768.glb",
       "license": "CC0 1.0",
       "format": "GLB",
-      "reported_size_mb": 2,
-      "reported_triangles": 20308,
-      "lods": [
-        20308,
-        10946,
-        2054
-      ],
-      "features": [
-        "walk-in furnished ground floor",
-        "opening door",
-        "opening shutters"
-      ],
+      "reported_size_mb": 3,
+      "reported_triangles": 19014,
+      "textures": "3 embedded textures",
       "placements": [
         {
           "id": "FerrymanCottage_Imported",
@@ -55,16 +80,17 @@
             -83
           ],
           "rotation_deg": 0,
-          "uniform_scale": 0.65
+          "uniform_scale": 4
         }
       ],
-      "status": "source_verified_binary_not_yet_imported"
+      "status": "remote_glb_imported_to_asset_cdn_cached_on_first_successful_download"
     }
   ],
   "import_requirements": [
     "Keep original GLB mesh, materials and embedded textures.",
-    "Do not generate primitive substitutes when an asset is missing.",
-    "Verify scale, pivot, doorway clearance, collision and LODs after import.",
+    "Download remote assets once into user:// and reuse the cached GLB on later launches.",
+    "Do not generate primitive substitutes when an asset is missing or a download fails.",
+    "Verify scale, pivot, doorway clearance, collision and LODs during the single final verification phase.",
     "Keep the five-metre central market crossing clear.",
     "Do not duplicate a downloaded hero structure merely to fill more plots."
   ]
