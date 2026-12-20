@@ -60,12 +60,11 @@ static func place_assets(manifest_path: String = DEFAULT_MANIFEST) -> Node3D:
 		request.download_file = cache_path
 		root.add_child(request)
 		request.request_completed.connect(_on_remote_asset_completed.bind(root, asset, cache_path, request))
-		var request_error := request.request(download_url)
-		if request_error != OK:
-			_append_meta_string(root, "asset_download_failures", "%s: request_error_%s" % [str(asset.get("id", "unknown")), str(request_error)])
-			request.queue_free()
-		else:
-			root.set_meta("remote_assets_pending", int(root.get_meta("remote_assets_pending", 0)) + 1)
+		root.set_meta("remote_assets_pending", int(root.get_meta("remote_assets_pending", 0)) + 1)
+		root.set_meta("asset_loading_status", "downloading_original_models")
+		# The placer runs before its root is attached to the active scene.
+		# Defer requests until the map adds this node to the SceneTree.
+		request.call_deferred("request", download_url)
 	return root
 
 static func _on_remote_asset_completed(result: int, response_code: int, _headers: PackedStringArray, _body: PackedByteArray, root: Node3D, asset: Dictionary, cache_path: String, request: HTTPRequest) -> void:
@@ -74,12 +73,16 @@ static func _on_remote_asset_completed(result: int, response_code: int, _headers
 	if result != HTTPRequest.RESULT_SUCCESS or response_code < 200 or response_code >= 300:
 		if is_instance_valid(root):
 			_append_meta_string(root, "asset_download_failures", "%s: http_%s_result_%s" % [str(asset.get("id", "unknown")), str(response_code), str(result)])
+			if int(root.get_meta("remote_assets_pending", 0)) == 0:
+				root.set_meta("asset_loading_status", "loaded_or_failed")
 		if FileAccess.file_exists(cache_path):
 			DirAccess.remove_absolute(ProjectSettings.globalize_path(cache_path))
 		request.queue_free()
 		return
 	if is_instance_valid(root):
 		_add_cached_gltf(root, asset, cache_path)
+		if int(root.get_meta("remote_assets_pending", 0)) == 0:
+			root.set_meta("asset_loading_status", "loaded_or_failed")
 	request.queue_free()
 
 static func _add_cached_gltf(root: Node3D, asset: Dictionary, cache_path: String) -> void:
