@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "status": "approved_design_foundation_runtime_integration_pending",
+  "currency": {
+    "id": "pilo",
+    "display_name": "Pilo",
+    "storage_unit": "copper_value_integer",
+    "denominations": [
+      {
+        "id": "pilo_copper",
+        "display_name": "Pilo de cobre",
+        "copper_value": 1,
+        "rank": 1
+      },
+      {
+        "id": "pilo_bronze",
+        "display_name": "Pilo de bronce",
+        "copper_value": 10,
+        "rank": 2
+      },
+      {
+        "id": "pilo_silver",
+        "display_name": "Pilo de plata",
+        "copper_value": 100,
+        "rank": 3
+      },
+      {
+        "id": "pilo_gold",
+        "display_name": "Pilo de oro",
+        "copper_value": 1000,
+        "rank": 4
+      }
+    ],
+    "fixed_base10_exchange": true
+  },
+  "chaos_gems": {
+    "id": "chaos_gem",
+    "separate_from_pilo": true,
+    "fixed_pilo_exchange_rate": null,
+    "uses": [
+      "purchase_exceptional_artifacts",
+      "purchase_powerful_devices",
+      "weapon_enchanting_material",
+      "armor_enchanting_material"
+    ],
+    "valuation_factors": [
+      "grade",
+      "purity",
+      "size",
+      "condition",
+      "demand",
+      "trade_context"
+    ],
+    "grade_system_pending": true
+  },
+  "crafting_material_tiers": [
+    {
+      "tier": 1,
+      "id": "basic_ores_and_metals",
+      "rank": 1,
+      "role": "common_tools_weapons_armor"
+    },
+    {
+      "tier": 2,
+      "id": "mithril",
+      "rank": 2,
+      "role": "advanced_weapons_and_armor"
+    },
+    {
+      "tier": 3,
+      "id": "orichalcum",
+      "rank": 3,
+      "role": "exceptional_weapons_and_armor"
+    }
+  ],
+  "economy_rules": {
+    "shared_item_definitions": true,
+    "merchant_capital": "finite",
+    "merchant_stock": "profession_and_region_based",
+    "regional_prices": [
+      "supply",
+      "demand",
+      "scarcity",
+      "trade_route_disruption"
+    ],
+    "price_changes": "bounded_and_explainable",
+    "no_infinite_sell_loop": true
+  },
+  "food": {
+    "restores": [
+      "health",
+      "mana",
+      "health_and_mana"
+    ],
+    "effects_depend_on": "ingredients_and_preparation"
+  },
+  "homestead": {
+    "safe_area": true,
+    "upgrade_path": [
+      "small_property",
+      "expanded_homestead",
+      "villa"
+    ],
+    "production": [
+      "crops",
+      "livestock"
+    ],
+    "shared_inventory_and_crafting_items": true
+  },
+  "teleportation": {
+    "major_cities_have_portals": true,
+    "unlock_condition": "player_has_personally_visited_destination",
+    "unknown_destinations_locked": true
+  }
+}
