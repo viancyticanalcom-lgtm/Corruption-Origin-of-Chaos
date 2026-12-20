@@ -1,13 +1,12 @@
 {
   "settlement_id": "brackenford",
   "district_id": "rosewater_court",
-  "policy": "runtime_glb_assets_only_no_procedural_character_substitutes",
+  "policy": "offline_bundled_glb_assets_only_no_runtime_network",
   "assets": [
     {
       "id": "rosewater_dancer_lena_runtime",
       "kind": "performer",
       "npc_id": "lena_voss",
-      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/633fd91d-6e7e-45cd-8d9c-051a1052eb6f.glb",
       "source": "https://www.innerscene.com/tools/library/3d-parts/laid-back-two-step-dancing-3d-person-animated-62a1ed2d",
       "license": "CC0 1.0",
       "reported_size_mb": 19.6,
@@ -21,13 +20,14 @@
         ],
         "rotation_deg": 0,
         "uniform_scale": 1
-      }
+      },
+      "file": "res://assets/3d/rosewater/dancer_lena.glb",
+      "status": "local_bundle_file_required"
     },
     {
       "id": "rosewater_dancer_mira_runtime",
       "kind": "performer",
       "npc_id": "mira_dell",
-      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/adb020e9-b585-4077-949b-b4b86877c2a2.glb",
       "source": "https://www.innerscene.com/tools/library/3d-parts/compact-shuffle-dancing-3d-person-animated-731cad37",
       "license": "CC0 1.0",
       "reported_size_mb": 19.6,
@@ -41,12 +41,13 @@
         ],
         "rotation_deg": 35,
         "uniform_scale": 1
-      }
+      },
+      "file": "res://assets/3d/rosewater/dancer_mira.glb",
+      "status": "local_bundle_file_required"
     },
     {
       "id": "rosewater_broken_cup_interior_runtime",
       "kind": "environment",
-      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/774112f7-b27a-4b9a-a96d-c9de7f4af3d5.glb",
       "source": "https://mint.gg/free-3d-models/medieval-tavern-interior",
       "license": "CC0 1.0",
       "reported_size_mb": 2,
@@ -66,7 +67,16 @@
         ],
         "rotation_deg": 0,
         "uniform_scale": 1
-      }
+      },
+      "file": "res://assets/3d/rosewater/broken_cup_interior.glb",
+      "status": "local_bundle_file_required"
     }
+  ],
+  "import_requirements": [
+    "Every model must be committed as a real binary file under assets/3d/.",
+    "Runtime loading must use only res:// paths and must never issue HTTP requests.",
+    "Preserve original GLB meshes, skeletons, animations, materials and embedded textures.",
+    "Keep source URL and license as attribution metadata only, never as runtime download instructions.",
+    "Do not create primitive substitutes when a bundled model is absent."
   ]
 }

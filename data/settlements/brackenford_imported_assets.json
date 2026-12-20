@@ -1,13 +1,12 @@
 {
   "settlement_id": "brackenford",
-  "policy": "original_imported_models_only",
+  "policy": "offline_bundled_original_models_only",
   "procedural_replacements": false,
   "assets": [
     {
       "id": "brackenford_lantern_house_tavern",
       "file": "res://assets/3d/brackenford/medieval_tavern.glb",
       "source": "https://tevy.dev/models/medieval-tavern",
-      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/545c948b-1589-4b16-93d2-da97e600323c.glb",
       "license": "CC0 1.0",
       "format": "GLB",
       "reported_size_mb": 1.6,
@@ -35,13 +34,12 @@
           "uniform_scale": 0.85
         }
       ],
-      "status": "remote_glb_imported_to_asset_cdn_cached_on_first_successful_download"
+      "status": "local_bundle_file_required"
     },
     {
       "id": "brackenford_market_merchant_stall",
       "file": "res://assets/3d/brackenford/medieval_merchant_stall.glb",
       "source": "https://stuffin3d.com/en/model/medieval-market-stall",
-      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/fa874439-05dd-4c76-85b8-9ed322e8a01e.glb",
       "license": "CC0 1.0",
       "format": "GLB",
       "reported_size_mb": 7.3,
@@ -59,13 +57,12 @@
           "uniform_scale": 0.85
         }
       ],
-      "status": "remote_glb_imported_to_asset_cdn_cached_on_first_successful_download"
+      "status": "local_bundle_file_required"
     },
     {
       "id": "brackenford_ferryman_cottage",
       "file": "res://assets/3d/brackenford/medieval_house.glb",
       "source": "https://mint.gg/free-3d-models/medieval-house",
-      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/8e51cba5-3304-4c43-a493-7d7d537d6768.glb",
       "license": "CC0 1.0",
       "format": "GLB",
       "reported_size_mb": 3,
@@ -83,13 +80,12 @@
           "uniform_scale": 4
         }
       ],
-      "status": "remote_glb_imported_to_asset_cdn_cached_on_first_successful_download"
+      "status": "local_bundle_file_required"
     },
     {
       "id": "rosewater_la_rosa_de_sal_manor",
       "file": "res://assets/3d/rosewater/la_rosa_de_sal_manor.glb",
       "source": "https://mint.gg/free-3d-models/english-country-manor",
-      "download_url": "https://cdn.mint.gg/owned-artifacts/e1c37414c047e3f2c816c3d592dcac3d4f290149c1ca47a0c81b135a542d8865",
       "license": "CC0 1.0 Universal",
       "format": "GLB",
       "reported_size_mb": 3.9,
@@ -115,14 +111,13 @@
           "uniform_scale": 4.5
         }
       ],
-      "status": "source_checked_cc0_remote_glb_auto_cache_on_first_map_load",
+      "status": "local_bundle_file_required",
       "fit_note": "Uniform scale 4.5 gives an approximate imported bounds of 8.60 x 5.13 x 8.33 m; actual plot fit and entrance orientation require final in-engine verification."
     },
     {
       "id": "rosewater_casa_del_velo_palace_house",
       "file": "res://assets/3d/rosewater/casa_del_velo_palace_house.glb",
       "source": "https://3dassets.dev/assets/royal-court-and-throne-palace-palace-audience-house-55f0cb24",
-      "download_url": "https://cdn.3dassets.dev/assets/29378/v1/model.glb",
       "license": "CC0 1.0 Universal",
       "format": "GLB",
       "reported_size_mb": 0.77,
@@ -147,14 +142,13 @@
           "uniform_scale": 1
         }
       ],
-      "status": "source_checked_cc0_remote_glb_auto_cache_on_first_map_load",
+      "status": "local_bundle_file_required",
       "fit_note": "Published dimensions are 8.4 x 5.15 x 4.52 m and fit the 10 x 9 m plot envelope; door orientation must be checked in engine."
     },
     {
       "id": "rosewater_banos_de_marea_thermal_precinct",
       "file": "res://assets/3d/rosewater/banos_de_marea_thermal_precinct.glb",
       "source": "https://3dassets.dev/packs/roman-bathhouse-and-palaestra",
-      "download_url": "https://cdn.3dassets.dev/assets/37911/v1/model.glb",
       "license": "CC0 1.0 Universal",
       "format": "GLB",
       "reported_size_mb": 1.9,
@@ -180,14 +174,13 @@
           "uniform_scale": 0.4
         }
       ],
-      "status": "source_checked_cc0_remote_glb_auto_cache_on_first_map_load",
+      "status": "local_bundle_file_required",
       "fit_note": "Uniform scale 0.4 gives approximate bounds 16.7 x 3.2 x 8.04 m. Plot widened to 17 x 10 m; this is an open-top bath complex, not a sealed roofed building."
     },
     {
       "id": "rosewater_broken_cup_lower_quarter_house",
       "file": "res://assets/3d/rosewater/broken_cup_lower_quarter_house.glb",
       "source": "https://mint.gg/free-3d-models/medieval-house",
-      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/51fae614-9f1a-4929-b027-efe47336e929.glb",
       "license": "CC0 1.0 Universal",
       "format": "GLB",
       "reported_size_mb": 3,
@@ -212,14 +205,13 @@
           "uniform_scale": 4.5
         }
       ],
-      "status": "source_checked_cc0_uploaded_to_creative_claw_cdn_auto_cache_on_first_map_load",
+      "status": "local_bundle_file_required",
       "fit_note": "At uniform scale 4.5 the source bounds become approximately 7.65 x 8.64 x 6.39 m. Plot and door alignment still require final in-engine verification."
     },
     {
       "id": "rosewater_chain_yard_abandoned_customs_ruin",
       "file": "res://assets/3d/rosewater/chain_yard_abandoned_customs_ruin.glb",
       "source": "https://mint.gg/free-3d-models/castle-ruins",
-      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/41a04324-e3be-44bf-84b9-6e454aa62d0e.glb",
       "license": "CC0 1.0 Universal",
       "format": "GLB",
       "reported_size_mb": 3.5,
@@ -244,19 +236,19 @@
           "uniform_scale": 4.2
         }
       ],
-      "status": "source_checked_cc0_uploaded_to_creative_claw_cdn_auto_cache_on_first_map_load",
+      "status": "local_bundle_file_required",
       "fit_note": "At uniform scale 4.2 the source bounds become approximately 7.73 x 6.13 x 8.06 m. Verify the base, terrain intersection and usable space before finalizing."
     }
   ],
   "import_requirements": [
+    "Every model must be committed as a real binary file under assets/3d/.",
+    "Load only bundled res:// files. No first-run download, HTTP request or user:// cache is permitted.",
     "Keep original GLB mesh, materials and embedded textures.",
-    "Download remote assets once into user:// and reuse the cached GLB on later launches.",
-    "Do not generate primitive substitutes when an asset is missing or a download fails.",
-    "Verify scale, pivot, doorway clearance, collision and LODs during the single final verification phase.",
+    "Preserve source URL and license as attribution metadata only.",
+    "Do not generate primitive substitutes when an asset is missing.",
+    "Verify scale, pivot, doorway clearance, collision and LOD during the single final verification phase.",
     "Keep the five-metre central market crossing clear.",
     "Do not duplicate a downloaded hero structure merely to fill more plots.",
-    "Rosewater Court assets must remain distinct original GLBs; do not substitute primitive architecture.",
-    "Use only CC0 assets in the current imported manifest; preserve source URL and license metadata.",
     "Do not load all NPC character candidates as high-poly crowd meshes at once; use distance-based character LOD and spawn only active schedules."
   ]
 }
