@@ -281,7 +281,7 @@
     },
     {
       "npc_id": "brik_sallow",
-      "body_profile_id": "human_adult_feminine_average",
+      "body_profile_id": "human_adult_masculine_average",
       "skeleton_profile_id": "humanoid_adult",
       "outfit_id": "brik_street_thief",
       "role_style": "street_thief",
@@ -403,7 +403,7 @@
     },
     {
       "npc_id": "rohan_vey",
-      "body_profile_id": "human_adult_feminine_average",
+      "body_profile_id": "human_adult_masculine_average",
       "skeleton_profile_id": "humanoid_adult",
       "outfit_id": "rohan_captive",
       "role_style": "enslaved_adult_captive",

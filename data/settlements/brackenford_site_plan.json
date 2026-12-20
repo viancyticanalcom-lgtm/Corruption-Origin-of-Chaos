@@ -379,6 +379,40 @@
       "floors": 1,
       "style": "abandoned customs enclosure in moss-stained broken stone, false cooperage entrance and concealed holding rooms",
       "yard_clearance_m": 2
+    },
+    {
+      "id": "red_lantern_stage",
+      "district": "lantern_row",
+      "center": [
+        -72,
+        -139
+      ],
+      "footprint_m": [
+        9,
+        8
+      ],
+      "rotation_deg": 90,
+      "entrance_facing": "east",
+      "floors": 2,
+      "style": "crowded low-ceiling dance hall with worn timber, patched awnings, smoky lanterns and a narrow stage",
+      "yard_clearance_m": 1
+    },
+    {
+      "id": "the_sunken_counter",
+      "district": "lantern_row",
+      "center": [
+        -49,
+        -134
+      ],
+      "footprint_m": [
+        7,
+        6
+      ],
+      "rotation_deg": 0,
+      "entrance_facing": "south",
+      "floors": 1,
+      "style": "concealed cellar exchange beneath a shuttered warehouse, false cooperage entrance and hidden vault access",
+      "yard_clearance_m": 1
     }
   ],
   "landmark_composition": [

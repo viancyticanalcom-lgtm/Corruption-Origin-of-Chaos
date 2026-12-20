@@ -276,6 +276,38 @@
       "identity": "abandoned customs ruin concealing an illegal adult trafficking compound",
       "asset_gate": "realistic CC0 ruined stone GLB imported as exterior only; auction interior still requires separate asset",
       "status": "imported_glb_added_to_auto_download_manifest"
+    },
+    {
+      "building_id": "red_lantern_stage",
+      "district": "lantern_row",
+      "center_xz": [
+        -72,
+        -139
+      ],
+      "footprint_m": [
+        9,
+        8
+      ],
+      "floors": 2,
+      "identity": "crowded lower-quarter dance hall with rotating adult performers",
+      "asset_gate": "unique realistic dance hall exterior and stage interior still required",
+      "status": "model_not_yet_sourced"
+    },
+    {
+      "building_id": "the_sunken_counter",
+      "district": "lantern_row",
+      "center_xz": [
+        -49,
+        -134
+      ],
+      "footprint_m": [
+        7,
+        6
+      ],
+      "floors": 1,
+      "identity": "hidden black-market cellar under a false cooperage",
+      "asset_gate": "unique cellar interior and hidden entrance model still required",
+      "status": "model_not_yet_sourced"
     }
   ]
 }
