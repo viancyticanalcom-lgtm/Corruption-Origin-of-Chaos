@@ -535,7 +535,33 @@
       "license_note": "CC0, 12 outfits / 62 modular pieces.",
       "status": "rejected_as_final_art",
       "reason": "Low-poly style conflicts with Godseden's visual quality target."
+    },
+    {
+      "name": "Innerscene adult female dance loops",
+      "url": "https://www.innerscene.com/tools/library/3d-parts/compact-shuffle-dancing-3d-person-animated-731cad37",
+      "license_note": "CC0; 19.6 MB GLB with 53-bone skinned adult character and 4-second dance loop.",
+      "status": "reviewed_not_imported",
+      "reason": "The included character has one generic outfit and large file size; retain as an alternate motion source, not as a repeated final dancer."
+    },
+    {
+      "name": "Mint realistic female dancer model",
+      "url": "https://mint.gg/free-3d-models/female-dancer-character",
+      "license_note": "CC0; 1.3 MB GLB, 19,092 triangles, realistic materials.",
+      "status": "reviewed_not_imported",
+      "reason": "Static posed model with no confirmed skeleton or animation; reference only until a rigged version is available."
     }
   ],
-  "status": "wardrobe_and_character_looks_integrated; fitted wearable garment meshes and final NPC body models still pending"
+  "status": "wardrobe_profiles_expanded_for_23_rosewater_npcs; dance_animation_zip_uploaded_for_retargeting; fitted_wearable_garment_meshes_still_pending",
+  "animation_sources": [
+    {
+      "name": "Vinish.Dev rigged character animation library",
+      "source_url": "https://vinish.dev/free-3d-models/character-animations",
+      "asset_url": "https://cdn.creativeclaw.co/u/ff1b64bf/zips/e4d67c85-ac57-45f5-b111-b33dcaff6dc2.zip",
+      "license": "CC BY 4.0",
+      "download_size_mb": 1.7,
+      "contents": "36 clips on male and female 65-bone humanoid rigs using Mixamo bone names; includes one dance clip plus locomotion, gestures, sitting and actions.",
+      "status": "zip_uploaded_to_creative_claw; extraction_and_retargeting_pending",
+      "intended_use": "Retarget dance and social clips to distinct Rosewater adult NPC rigs; preserve CC BY 4.0 attribution."
+    }
+  ]
 }
