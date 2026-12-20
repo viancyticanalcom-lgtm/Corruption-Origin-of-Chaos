@@ -93,6 +93,7 @@ static func _add_cached_gltf(root: Node3D, asset: Dictionary, cache_path: String
 	if imported_scene == null:
 		_append_meta_string(root, "rejected_asset_entries", "%s: scene_generation_failed" % str(asset.get("id", "unknown")))
 		return
+	_add_static_mesh_collisions(imported_scene)
 	_add_scene_instances(root, asset, imported_scene)
 
 static func _add_packed_scene(root: Node3D, asset: Dictionary, packed_scene: PackedScene) -> void:
@@ -142,3 +143,22 @@ static func _append_meta_string(root: Node3D, key: String, value: String) -> voi
 	var values: Array = root.get_meta(key, [])
 	values.append(value)
 	root.set_meta(key, values)
+
+
+static func _add_static_mesh_collisions(node: Node) -> void:
+	for child in node.get_children():
+		_add_static_mesh_collisions(child)
+		if child is MeshInstance3D and child.mesh != null:
+			var mesh_instance := child as MeshInstance3D
+			var parent := mesh_instance.get_parent()
+			if parent == null:
+				continue
+			var body := StaticBody3D.new()
+			body.name = mesh_instance.name + "_ImportedCollision"
+			body.transform = mesh_instance.transform
+			var collision := CollisionShape3D.new()
+			collision.shape = mesh_instance.mesh.create_trimesh_shape()
+			if collision.shape == null:
+				continue
+			body.add_child(collision)
+			parent.add_child(body)
