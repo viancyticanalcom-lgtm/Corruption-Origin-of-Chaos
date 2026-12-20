@@ -77,22 +77,22 @@
       "id": "la_rosa_de_sal",
       "plot": "la_rosa_de_sal",
       "visual_identity": "river-stone and dark-oak townhouse with deep wine-red shutters",
-      "replacement_model": null,
-      "asset_status": "not sourced; no placeholder geometry allowed"
+      "replacement_model": "rosewater_la_rosa_de_sal_manor",
+      "asset_status": "remote_cc0_glb_sourced_auto_cached_final_fit_check_pending"
     },
     {
       "id": "casa_del_velo",
       "plot": "casa_del_velo",
       "visual_identity": "refined half-timbered private salon with upper gallery",
-      "replacement_model": null,
-      "asset_status": "not sourced; no placeholder geometry allowed"
+      "replacement_model": "rosewater_casa_del_velo_palace_house",
+      "asset_status": "remote_cc0_glb_sourced_auto_cached_final_fit_check_pending"
     },
     {
       "id": "banos_de_marea",
       "plot": "banos_de_marea",
       "visual_identity": "stone bathhouse with tiled pools and enclosed courtyard",
-      "replacement_model": null,
-      "asset_status": "not sourced; no placeholder geometry allowed"
+      "replacement_model": "rosewater_banos_de_marea_thermal_precinct",
+      "asset_status": "remote_cc0_glb_sourced_auto_cached_final_fit_check_pending"
     }
   ],
   "shared_asset_policy": "Keep each building identity and authored plot. Do not duplicate a single downloaded model across the town as a final solution."

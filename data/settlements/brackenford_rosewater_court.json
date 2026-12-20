@@ -4,7 +4,7 @@
   "subdistrict_id": "rosewater_court",
   "display_name": "Rosewater Court",
   "working_name_es": "Patio del Agua de Rosas",
-  "status": "integrated_gameplay_and_layout_data_imported_architecture_pending",
+  "status": "three_distinct_cc0_architectural_glbs_sourced_and_added_to_map_manifest; npc_roster_and_wardrobe_profiles_integrated; runtime_fit_and_clothing_meshes_pending",
   "tone": "adult nightlife district with discreet hospitality, music, bathing, conversation and consensual companionship; not a combat arena or a caricatured vice den",
   "placement": {
     "entry_node": "rosewater_gate",
@@ -67,7 +67,10 @@
     "mirel_tasse",
     "nyra_vel",
     "sera_dalm",
-    "talia_renn"
+    "talia_renn",
+    "rovan_kest",
+    "kael_ors",
+    "ilyra_venn"
   ],
   "daily_events": [
     {
@@ -116,10 +119,25 @@
       "id": "three_letters_unopened",
       "giver": "sera_dalm",
       "premise": "Three letters could settle a family dispute, but their recipients must choose whether to read them."
+    },
+    {
+      "id": "the_broken_lantern",
+      "giver": "rovan_kest",
+      "premise": "A lantern on the entrance lane was deliberately smashed. Rovan wants the culprit found without turning the district against its neighbours."
+    },
+    {
+      "id": "the_missing_lute_strings",
+      "giver": "kael_ors",
+      "premise": "A set of rare gut strings disappeared before the evening performance. Follow the supply trail and discover whether the theft was personal or commercial."
+    },
+    {
+      "id": "the_silver_perfume_vial",
+      "giver": "ilyra_venn",
+      "premise": "A silver perfume vial from Ilyra's former workshop has appeared in a pawn shop. Recovering it may reveal why her old partner is searching for her."
     }
   ],
   "art_requirements": {
-    "architecture": "three distinct imported architectural models with real door/window depth, material variation and readable silhouettes",
+    "architecture": "Three distinct imported models now sourced: realistic English Country Manor for La Rosa de Sal, maroon-velvet palace audience house for Casa del Velo, and a realistic open-top Roman thermal precinct for Baños de Marea. Final scale, doorway, collision and camera fit require engine verification.",
     "interiors": "furnished lounge, dance salon, bathhouse pools, private suites, staff quarters and service spaces",
     "lighting": "warm practical lanterns, wine-red and amber glass, controlled window spill, readable dark corners",
     "props": [
@@ -140,6 +158,8 @@
       "reused identical house model across all three venues",
       "explicit sexual animation assets"
     ],
-    "asset_gate": "No venue building is marked complete until a real imported model has been sourced, previewed, licensed and fitted."
+    "asset_gate": "Buildings are sourced and configured for automatic map-load import; final engine fit verification pending. NPC wardrobe profiles are defined, but fitted clothing meshes remain a separate import gate.",
+    "wardrobe": "Character-specific adult outfits are defined in data/settlements/rosewater_court_wardrobe.json. No outfit is claimed mesh-ready until fitted and skinned garment assets are imported.",
+    "npc_visuals": "Use adult-proportioned humanoid rigs with varied faces, hair and body profiles; spawn by schedule, not as a dense always-loaded crowd. No low-poly placeholder characters."
   }
 }

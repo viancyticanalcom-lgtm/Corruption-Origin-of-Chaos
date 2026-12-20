@@ -1080,6 +1080,144 @@
         ],
         "private_tension": "El caudal templado está disminuyendo y aún no ha encontrado la causa."
       }
+    },
+    {
+      "id": "rovan_kest",
+      "name": "Rovan Kest",
+      "age": 36,
+      "role": "door_host_and_security",
+      "home": "la_rosa_de_sal",
+      "workplace": "la_rosa_de_sal",
+      "personality": [
+        "calm",
+        "alert",
+        "fair",
+        "quietly humorous"
+      ],
+      "schedule": {
+        "dawn": "home",
+        "morning": "la_rosa_de_sal",
+        "midday": "market_ward",
+        "evening": "la_rosa_de_sal",
+        "night": "la_rosa_de_sal"
+      },
+      "services": [
+        "guest_welcome",
+        "house_rules",
+        "staff_safety",
+        "escort_to_public_lounge"
+      ],
+      "quest_hooks": [
+        "the_broken_lantern"
+      ],
+      "profile": {
+        "background": "Sirvió como escolta de caravanas antes de aceptar un trabajo estable en Brackenford. Conoce el lenguaje corporal de una pelea y prefiere impedirla antes de que empiece.",
+        "goal": "Mantener la entrada segura sin convertir la casa en una fortaleza.",
+        "voice": "Breve, atento y con humor seco.",
+        "likes": [
+          "normas claras",
+          "turnos justos",
+          "música de cuerda"
+        ],
+        "dislikes": [
+          "amenazas",
+          "armas desenvainadas dentro",
+          "intimidación al personal"
+        ],
+        "private_tension": "Una antigua compañera de ruta ha empezado a enviarle mensajes sin firmar."
+      }
+    },
+    {
+      "id": "kael_ors",
+      "name": "Kael Ors",
+      "age": 31,
+      "role": "musician_and_optional_companion",
+      "home": "casa_del_velo",
+      "workplace": "casa_del_velo",
+      "personality": [
+        "charming",
+        "patient",
+        "creative",
+        "self-directed"
+      ],
+      "schedule": {
+        "dawn": "home",
+        "morning": "casa_del_velo",
+        "midday": "casa_del_velo",
+        "evening": "casa_del_velo",
+        "night": "casa_del_velo"
+      },
+      "services": [
+        "live_music",
+        "song_requests",
+        "conversation",
+        "optional_companionship"
+      ],
+      "quest_hooks": [
+        "the_missing_lute_strings"
+      ],
+      "profile": {
+        "background": "Músico formado en pequeñas cortes del interior. Se instaló en Brackenford porque aquí puede escoger repertorio, clientes y horarios.",
+        "goal": "Componer una suite musical inspirada en las mareas y reunir dinero para comprar un laúd de viaje.",
+        "voice": "Melódica, ingeniosa y cordial; se vuelve muy directo al hablar de límites.",
+        "likes": [
+          "instrumentos bien cuidados",
+          "improvisación",
+          "personas curiosas"
+        ],
+        "dislikes": [
+          "peticiones humillantes",
+          "presión",
+          "que confundan cortesía con consentimiento"
+        ],
+        "private_tension": "Una melodía que compuso para alguien importante se ha convertido en una canción popular sin que nadie conozca su autor."
+      }
+    },
+    {
+      "id": "ilyra_venn",
+      "name": "Ilyra Venn",
+      "age": 28,
+      "role": "hostess_and_optional_companion",
+      "home": "la_rosa_de_sal",
+      "workplace": "la_rosa_de_sal",
+      "personality": [
+        "confident",
+        "perceptive",
+        "warm",
+        "independent"
+      ],
+      "schedule": {
+        "dawn": "home",
+        "morning": "market_ward",
+        "midday": "la_rosa_de_sal",
+        "evening": "la_rosa_de_sal",
+        "night": "casa_del_velo"
+      },
+      "services": [
+        "guest_hosting",
+        "conversation",
+        "optional_companionship",
+        "wardrobe_advice"
+      ],
+      "quest_hooks": [
+        "the_silver_perfume_vial"
+      ],
+      "profile": {
+        "background": "Aprendió etiqueta y comercio trabajando para una casa de huéspedes de una ciudad portuaria. Llegó a Brackenford por decisión propia y negoció sus condiciones antes de aceptar el puesto.",
+        "goal": "Abrir un pequeño taller de perfumes y accesorios junto a la calle principal.",
+        "voice": "Segura, elegante y juguetona sin perder claridad.",
+        "likes": [
+          "perfumes florales",
+          "joyería artesanal",
+          "buenas historias"
+        ],
+        "dislikes": [
+          "celos posesivos",
+          "presión económica",
+          "promesas que no se cumplen"
+        ],
+        "private_tension": "Está ahorrando para independizarse, pero una antigua socia reclama parte de sus ganancias."
+      }
     }
   ],
   "quest_hooks": [

@@ -337,13 +337,13 @@
         -151
       ],
       "footprint_m": [
-        14,
-        11
+        17,
+        10
       ],
       "rotation_deg": 0,
       "entrance_facing": "north",
       "floors": 1,
-      "style": "stone bathhouse with tiled pools and enclosed courtyard",
+      "style": "open-top realistic thermal precinct with travertine halls, hot and cold pools, porticoes and service yard",
       "yard_clearance_m": 2
     }
   ],

@@ -210,8 +210,8 @@
       ],
       "floors": 3,
       "identity": "river-stone and dark-oak townhouse with deep wine-red shutters",
-      "asset_gate": "unique inspected imported architectural model required; no procedural proxy permitted",
-      "status": "imported_model_not_yet_present"
+      "asset_gate": "unique imported CC0 GLB sourced; final in-engine fit verification pending",
+      "status": "imported_model_sourced_not_engine_verified"
     },
     {
       "building_id": "casa_del_velo",
@@ -226,8 +226,8 @@
       ],
       "floors": 2,
       "identity": "refined half-timbered private salon with upper gallery",
-      "asset_gate": "unique inspected imported architectural model required; no procedural proxy permitted",
-      "status": "imported_model_not_yet_present"
+      "asset_gate": "unique imported CC0 GLB sourced; final in-engine fit verification pending",
+      "status": "imported_model_sourced_not_engine_verified"
     },
     {
       "building_id": "banos_de_marea",
@@ -237,13 +237,13 @@
         -151
       ],
       "footprint_m": [
-        14,
-        11
+        17,
+        10
       ],
       "floors": 1,
-      "identity": "stone bathhouse with tiled pools and enclosed courtyard",
-      "asset_gate": "unique inspected imported architectural model required; no procedural proxy permitted",
-      "status": "imported_model_not_yet_present"
+      "identity": "open-top realistic thermal precinct with travertine halls, hot and cold pools, porticoes and service yard",
+      "asset_gate": "unique imported CC0 GLB sourced; final in-engine fit verification pending",
+      "status": "imported_model_sourced_not_engine_verified"
     }
   ]
 }

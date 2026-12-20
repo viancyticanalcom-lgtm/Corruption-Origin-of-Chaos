@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "settlement_id": "brackenford",
+  "subdistrict_id": "rosewater_court",
+  "title": "Rosewater Court adult wardrobe",
+  "design_direction": "Adult medieval-fantasy nightlife wardrobe: refined, sensual, varied and wearable. Use fitted tailoring, velvet, satin, lace, silk, translucent sleeves, corsetry, stockings, garters, jewellery and polished footwear. Keep each design character-specific rather than dressing everyone in the same red corset.",
+  "age_gate": "All NPCs and wearers represented by this wardrobe are adults aged 18+.",
+  "garment_layers": [
+    "base_underwear",
+    "corset_or_bodice",
+    "blouse_or_sleeves",
+    "dress_or_skirt_or_trousers",
+    "stockings_or_hosiery",
+    "footwear",
+    "jewellery_and_accessories",
+    "outer_wrap_or_robe"
+  ],
+  "fit_rules": [
+    "Clothing must be skinned to the target adult body and skeleton; no rigid floating garments.",
+    "Corsets and bodices sit over the base layer and follow torso deformation.",
+    "Skirts and dresses use cloth secondary motion without clipping through legs.",
+    "Stockings follow both legs and hide only under overlapping footwear or skirts where intended.",
+    "Footwear aligns to feet and never floats.",
+    "Outfits support alternate body proportions without changing the character's adult identity.",
+    "No outfit is marked runtime-ready until its fitted mesh, weights, materials and clipping are inspected."
+  ],
+  "palette": {
+    "primary": [
+      "deep burgundy",
+      "black cherry",
+      "plum",
+      "midnight blue",
+      "dark teal"
+    ],
+    "secondary": [
+      "antique gold",
+      "warm ivory",
+      "smoked silver",
+      "rose bronze"
+    ],
+    "materials": [
+      "velvet",
+      "satin",
+      "silk",
+      "fine lace",
+      "soft leather",
+      "embroidered linen",
+      "sheer woven fabric"
+    ]
+  },
+  "npc_looks": [
+    {
+      "npc_id": "valeria_sorn",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "valeria_house_master",
+      "role_style": "owner and house manager",
+      "look": "floor-length burgundy velvet gown with structured black-silk corset panel, gold rose embroidery, sheer fitted sleeves, discreet side slit, elegant low heels, antique-gold earrings and a short dark shawl",
+      "equipped_item_ids": [
+        "corset_burgundy_master",
+        "velvet_gown_long",
+        "sheer_sleeves",
+        "gold_rose_earrings",
+        "house_master_shawl"
+      ],
+      "boundaries": [
+        "manager role is not a purchasable companion service",
+        "keeps private office access restricted"
+      ]
+    },
+    {
+      "npc_id": "mirel_tasse",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "mirel_hostess",
+      "role_style": "reception and hostess",
+      "look": "wine-red fitted bodice over an ivory translucent-sleeve blouse, black tailored short skirt with safe movement split, lace thigh-high stockings, heeled ankle boots, small choker and hair pins",
+      "equipped_item_ids": [
+        "hostess_bodice_wine",
+        "ivory_sheer_blouse",
+        "black_hostess_skirt",
+        "lace_thigh_highs",
+        "heeled_ankle_boots",
+        "small_choker"
+      ],
+      "boundaries": [
+        "reception role does not imply companionship consent"
+      ]
+    },
+    {
+      "npc_id": "nyra_vel",
+      "body_profile_id": "human_adult_feminine_athletic",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "nyra_stage_dancer",
+      "role_style": "stage performer",
+      "look": "asymmetrical black-and-crimson dance corset, layered split overskirt with movement panels, gold hip chains, dark sheer stockings, flexible dance boots and detachable wine-red veil",
+      "equipped_item_ids": [
+        "stage_corset_crimson",
+        "split_dance_overskirt",
+        "gold_hip_chains",
+        "dark_sheer_stockings",
+        "dance_boots",
+        "detachable_veil"
+      ],
+      "boundaries": [
+        "performance is not consent to private interaction"
+      ]
+    },
+    {
+      "npc_id": "sera_dalm",
+      "body_profile_id": "human_adult_feminine_average",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "sera_private_salon",
+      "role_style": "independent companion",
+      "look": "plum satin fitted dress with lace-up bodice, elegant side slit, sheer black stockings, opera gloves, fine necklace and heeled shoes; optional velvet wrap for travel",
+      "equipped_item_ids": [
+        "plum_satin_dress",
+        "lace_up_bodice",
+        "sheer_black_stockings",
+        "opera_gloves",
+        "fine_necklace",
+        "heeled_shoes"
+      ],
+      "boundaries": [
+        "chooses clients and terms independently",
+        "can refuse or end any encounter"
+      ]
+    },
+    {
+      "npc_id": "talia_renn",
+      "body_profile_id": "human_adult_feminine_mature",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "talia_bathkeeper",
+      "role_style": "bathhouse keeper",
+      "look": "dark-teal wrap dress with practical side fastening, fitted linen waist apron, rolled sleeves, towel sash, simple bronze bangles and leather sandals",
+      "equipped_item_ids": [
+        "teal_wrap_dress",
+        "linen_bath_apron",
+        "towel_sash",
+        "bronze_bangles",
+        "leather_sandals"
+      ],
+      "boundaries": [
+        "bathhouse service is non-sexual unless a separate consensual interaction is explicitly offered"
+      ]
+    },
+    {
+      "npc_id": "rovan_kest",
+      "body_profile_id": "human_adult_masculine_broad",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "rovan_door_host",
+      "role_style": "door host and security",
+      "look": "tailored black wool vest over a dark burgundy shirt, reinforced fitted trousers, polished knee-high boots, discreet leather bracers and a small brass house insignia",
+      "equipped_item_ids": [
+        "black_door_vest",
+        "burgundy_shirt",
+        "tailored_trousers",
+        "knee_high_boots",
+        "leather_bracers",
+        "brass_house_pin"
+      ],
+      "boundaries": [
+        "security role protects staff and guests; no intimidation or coercive enforcement"
+      ]
+    },
+    {
+      "npc_id": "kael_ors",
+      "body_profile_id": "human_adult_masculine_lean",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "kael_musician",
+      "role_style": "musician and optional companion",
+      "look": "open-collar black silk shirt, fitted crimson velvet waistcoat, charcoal tailored trousers, polished leather boots, fine chain and a dark sash for instrument picks",
+      "equipped_item_ids": [
+        "black_silk_shirt",
+        "crimson_velvet_waistcoat",
+        "charcoal_trousers",
+        "polished_leather_boots",
+        "fine_chain",
+        "musician_sash"
+      ],
+      "boundaries": [
+        "music performance does not imply consent to private interaction",
+        "can refuse or end companionship"
+      ]
+    },
+    {
+      "npc_id": "ilyra_venn",
+      "body_profile_id": "human_adult_feminine_curvy",
+      "skeleton_profile_id": "humanoid_adult",
+      "outfit_id": "ilyra_evening_companion",
+      "role_style": "hostess and optional companion",
+      "look": "black lace corset over a burgundy satin underlayer, fitted wine-red skirt with a side slit, translucent detached sleeves, patterned stockings, heeled shoes and a removable velvet shoulder wrap",
+      "equipped_item_ids": [
+        "black_lace_corset",
+        "burgundy_satin_underlayer",
+        "wine_red_split_skirt",
+        "detached_sheer_sleeves",
+        "patterned_stockings",
+        "heeled_shoes",
+        "velvet_shoulder_wrap"
+      ],
+      "boundaries": [
+        "chooses clients and terms independently",
+        "can refuse or end any encounter"
+      ]
+    }
+  ],
+  "wardrobe_catalog": [
+    {
+      "id": "corset_burgundy_master",
+      "category": "corset",
+      "variants": [
+        "burgundy velvet",
+        "black silk",
+        "plum satin"
+      ],
+      "mesh_status": "fitted_character_mesh_not_yet_sourced"
+    },
+    {
+      "id": "hostess_bodice_wine",
+      "category": "bodice",
+      "variants": [
+        "wine red",
+        "black cherry",
+        "midnight blue"
+      ],
+      "mesh_status": "fitted_character_mesh_not_yet_sourced"
+    },
+    {
+      "id": "stage_corset_crimson",
+      "category": "corset",
+      "variants": [
+        "crimson and black",
+        "plum and gold"
+      ],
+      "mesh_status": "fitted_character_mesh_not_yet_sourced"
+    },
+    {
+      "id": "plum_satin_dress",
+      "category": "dress",
+      "variants": [
+        "plum satin",
+        "black satin",
+        "deep red velvet"
+      ],
+      "mesh_status": "fitted_character_mesh_not_yet_sourced"
+    },
+    {
+      "id": "lace_thigh_highs",
+      "category": "hosiery",
+      "variants": [
+        "black lace",
+        "wine lace",
+        "smoked sheer"
+      ],
+      "mesh_status": "fitted_character_mesh_not_yet_sourced"
+    },
+    {
+      "id": "opera_gloves",
+      "category": "accessory",
+      "variants": [
+        "black silk",
+        "ivory satin"
+      ],
+      "mesh_status": "fitted_character_mesh_not_yet_sourced"
+    },
+    {
+      "id": "detachable_veil",
+      "category": "headwear",
+      "variants": [
+        "wine red",
+        "black plum"
+      ],
+      "mesh_status": "fitted_character_mesh_not_yet_sourced"
+    },
+    {
+      "id": "leather_sandals",
+      "category": "footwear",
+      "variants": [
+        "dark brown",
+        "black leather"
+      ],
+      "mesh_status": "fitted_character_mesh_not_yet_sourced"
+    }
+  ],
+  "asset_research": [
+    {
+      "name": "Marrow rigged adult character library",
+      "url": "https://marrowrig.com/characters/",
+      "license_note": "Free for personal and commercial projects; adult-proportioned base people and fantasy characters; downloadable GLB with skeleton and animations.",
+      "status": "candidate_for_body_rigs_not_imported",
+      "reason": "People are base bodies in plain underwear and need fitted game clothing."
+    },
+    {
+      "name": "CC0 corset dress-form model",
+      "url": "https://www.innerscene.com/tools/library/3d-parts/corset-on-a-dress-form-4079cfd2",
+      "license_note": "CC0, GLTF, PBR textures.",
+      "status": "reference_only_not_wearable",
+      "reason": "Corset is mounted on a dress form, not a skinned garment for a character."
+    },
+    {
+      "name": "Quaternius Modular Character Outfits",
+      "url": "https://getassetpack.com/asset/modularcharacteroutfitsfantasy",
+      "license_note": "CC0, 12 outfits / 62 modular pieces.",
+      "status": "rejected_as_final_art",
+      "reason": "Low-poly style conflicts with Godseden's visual quality target."
+    }
+  ],
+  "status": "wardrobe_and_character_looks_integrated; fitted wearable garment meshes and final NPC body models still pending"
+}
