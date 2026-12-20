@@ -244,6 +244,38 @@
       "identity": "open-top realistic thermal precinct with travertine halls, hot and cold pools, porticoes and service yard",
       "asset_gate": "unique imported CC0 GLB sourced; final in-engine fit verification pending",
       "status": "imported_model_sourced_not_engine_verified"
+    },
+    {
+      "building_id": "the_broken_cup",
+      "district": "lantern_row",
+      "center_xz": [
+        -68,
+        -126
+      ],
+      "footprint_m": [
+        8,
+        7
+      ],
+      "floors": 2,
+      "identity": "poor dockside tavern and cheap boarding house",
+      "asset_gate": "realistic CC0 medieval house GLB imported; fit and entrance require engine verification",
+      "status": "imported_glb_added_to_auto_download_manifest"
+    },
+    {
+      "building_id": "the_chain_yard",
+      "district": "lantern_row",
+      "center_xz": [
+        -58,
+        -143
+      ],
+      "footprint_m": [
+        9,
+        9
+      ],
+      "floors": 1,
+      "identity": "abandoned customs ruin concealing an illegal adult trafficking compound",
+      "asset_gate": "realistic CC0 ruined stone GLB imported as exterior only; auction interior still requires separate asset",
+      "status": "imported_glb_added_to_auto_download_manifest"
     }
   ]
 }

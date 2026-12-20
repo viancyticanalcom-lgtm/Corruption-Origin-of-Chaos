@@ -345,6 +345,40 @@
       "floors": 1,
       "style": "open-top realistic thermal precinct with travertine halls, hot and cold pools, porticoes and service yard",
       "yard_clearance_m": 2
+    },
+    {
+      "id": "the_broken_cup",
+      "district": "lantern_row",
+      "center": [
+        -68,
+        -126
+      ],
+      "footprint_m": [
+        8,
+        7
+      ],
+      "rotation_deg": 0,
+      "entrance_facing": "south",
+      "floors": 2,
+      "style": "weathered stone-and-timber cheap tavern with patched roof, warped balcony and smoke-stained windows",
+      "yard_clearance_m": 1
+    },
+    {
+      "id": "the_chain_yard",
+      "district": "lantern_row",
+      "center": [
+        -58,
+        -143
+      ],
+      "footprint_m": [
+        9,
+        9
+      ],
+      "rotation_deg": 90,
+      "entrance_facing": "west",
+      "floors": 1,
+      "style": "abandoned customs enclosure in moss-stained broken stone, false cooperage entrance and concealed holding rooms",
+      "yard_clearance_m": 2
     }
   ],
   "landmark_composition": [

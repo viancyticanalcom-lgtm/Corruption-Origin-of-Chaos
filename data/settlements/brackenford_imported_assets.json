@@ -182,6 +182,70 @@
       ],
       "status": "source_checked_cc0_remote_glb_auto_cache_on_first_map_load",
       "fit_note": "Uniform scale 0.4 gives approximate bounds 16.7 x 3.2 x 8.04 m. Plot widened to 17 x 10 m; this is an open-top bath complex, not a sealed roofed building."
+    },
+    {
+      "id": "rosewater_broken_cup_lower_quarter_house",
+      "file": "res://assets/3d/rosewater/broken_cup_lower_quarter_house.glb",
+      "source": "https://mint.gg/free-3d-models/medieval-house",
+      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/51fae614-9f1a-4929-b027-efe47336e929.glb",
+      "license": "CC0 1.0 Universal",
+      "format": "GLB",
+      "reported_size_mb": 3,
+      "reported_triangles": 19014,
+      "materials": 1,
+      "embedded_textures": 3,
+      "measured_source_bounds_m": [
+        1.7,
+        1.92,
+        1.42
+      ],
+      "design_role": "The Broken Cup cheap tavern / lower-quarter boarding house; realistic stone ground floor and timber upper floor. Intended to contrast the wealthy manor and palace salon.",
+      "placements": [
+        {
+          "id": "BrokenCup_LowerQuarterImported",
+          "position": [
+            -68,
+            1.5,
+            -126
+          ],
+          "rotation_deg": 0,
+          "uniform_scale": 4.5
+        }
+      ],
+      "status": "source_checked_cc0_uploaded_to_creative_claw_cdn_auto_cache_on_first_map_load",
+      "fit_note": "At uniform scale 4.5 the source bounds become approximately 7.65 x 8.64 x 6.39 m. Plot and door alignment still require final in-engine verification."
+    },
+    {
+      "id": "rosewater_chain_yard_abandoned_customs_ruin",
+      "file": "res://assets/3d/rosewater/chain_yard_abandoned_customs_ruin.glb",
+      "source": "https://mint.gg/free-3d-models/castle-ruins",
+      "download_url": "https://cdn.creativeclaw.co/u/ff1b64bf/3d-models/41a04324-e3be-44bf-84b9-6e454aa62d0e.glb",
+      "license": "CC0 1.0 Universal",
+      "format": "GLB",
+      "reported_size_mb": 3.5,
+      "reported_triangles": 19016,
+      "materials": 1,
+      "embedded_textures": 3,
+      "measured_source_bounds_m": [
+        1.84,
+        1.46,
+        1.92
+      ],
+      "design_role": "Abandoned customs compound exterior around the illegal Chain Yard; moss-stained broken stone walls create a concealed, hostile location. This is an exterior shell only, not the auction interior.",
+      "placements": [
+        {
+          "id": "ChainYard_CustomsRuinImported",
+          "position": [
+            -58,
+            1.5,
+            -143
+          ],
+          "rotation_deg": 90,
+          "uniform_scale": 4.2
+        }
+      ],
+      "status": "source_checked_cc0_uploaded_to_creative_claw_cdn_auto_cache_on_first_map_load",
+      "fit_note": "At uniform scale 4.2 the source bounds become approximately 7.73 x 6.13 x 8.06 m. Verify the base, terrain intersection and usable space before finalizing."
     }
   ],
   "import_requirements": [
