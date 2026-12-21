@@ -1,6 +1,7 @@
 name: Import Broken Seals Android baseline
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - ".github/workflows/import-broken-seals.yml"
