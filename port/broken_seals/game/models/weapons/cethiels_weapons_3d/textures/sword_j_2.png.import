@@ -1,0 +1,15 @@
+[remap]
+
+importer="packer_image_resource"
+type="PackerImageResource"
+path="res://.import/sword_j_2.png-844d185ee67d1452637e73d05a8a52af.restex"
+
+[deps]
+
+source_file="res://models/weapons/cethiels_weapons_3d/textures/sword_j_2.png"
+dest_files=[ "res://.import/sword_j_2.png-844d185ee67d1452637e73d05a8a52af.restex" ]
+
+[params]
+
+hdr_as_srgb=false
+scale=1.0

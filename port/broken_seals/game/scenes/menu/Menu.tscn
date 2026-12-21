@@ -1,0 +1,854 @@
+[gd_scene load_steps=36 format=2]
+
+[ext_resource path="res://ui/theme/ui_theme.tres" type="Theme" id=1]
+[ext_resource path="res://ui/player/menu/CharacterEntry.tscn" type="PackedScene" id=2]
+[ext_resource path="res://scenes/menu/Menu.gd" type="Script" id=3]
+[ext_resource path="res://ui/player/menu/menu_character_button_group.tres" type="ButtonGroup" id=4]
+[ext_resource path="res://scenes/CharacterSelectorMenu.gd" type="Script" id=5]
+[ext_resource path="res://scenes/CharacterCreationMenu.gd" type="Script" id=6]
+[ext_resource path="res://ui/player/menu/character_creation_button_group.tres" type="ButtonGroup" id=7]
+[ext_resource path="res://ui/windows/options/Options.tscn" type="PackedScene" id=8]
+[ext_resource path="res://ui/menu/register/Register.tscn" type="PackedScene" id=9]
+[ext_resource path="res://ui/menu/login/Login.tscn" type="PackedScene" id=10]
+[ext_resource path="res://scenes/ConnectButton.gd" type="Script" id=11]
+[ext_resource path="res://scenes/HostButton.gd" type="Script" id=12]
+[ext_resource path="res://scenes/DisconnectButton.gd" type="Script" id=13]
+[ext_resource path="res://scenes/ConnectServerButton.gd" type="Script" id=14]
+[ext_resource path="res://scenes/HostGameButton.gd" type="Script" id=15]
+[ext_resource path="res://scenes/menu/MenuWorld.gd" type="Script" id=16]
+[ext_resource path="res://scenes/world/new_terramanlibrarymerger.tres" type="TerrainLibraryMerger" id=17]
+[ext_resource path="res://scenes/world/new_terramanlevelgenerator.tres" type="TerrainLevelGenerator" id=18]
+[ext_resource path="res://scripts/settings/DirectionalLightSettings.gd" type="Script" id=19]
+[ext_resource path="res://ui/windows/about/About.tscn" type="PackedScene" id=20]
+[ext_resource path="res://scenes/menu/ExitButton.gd" type="Script" id=21]
+[ext_resource path="res://ui/scripts/Window.gd" type="Script" id=22]
+
+[sub_resource type="TerrainChunkBlocky" id=1]
+resource_name = "Chunk[-2,0]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -51.2, 0, 0 )
+position_x = -2
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 4, 1, 0, 255, 44, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 112, 73, 74, 74, 75, 75, 75, 76, 1, 0, 17, 77, 1, 0, 32, 78, 74, 15, 0, 48, 77, 77, 78, 1, 0, 161, 79, 79, 79, 79, 80, 80, 75, 75, 76, 77, 12, 0, 144, 80, 80, 80, 80, 81, 81, 81, 82, 83, 17, 0, 0, 15, 0, 0, 13, 0, 98, 82, 82, 83, 83, 84, 85, 17, 0, 1, 16, 0, 112, 83, 83, 84, 84, 85, 86, 87, 18, 0, 21, 80, 32, 0, 97, 85, 86, 87, 88, 77, 78, 51, 0, 5, 34, 0, 32, 88, 90, 18, 0, 0, 17, 0, 1, 67, 0, 121, 86, 87, 88, 89, 91, 78, 79, 18, 0, 50, 89, 90, 92, 53, 0, 1, 72, 0, 0, 36, 0, 51, 89, 91, 93, 18, 0, 2, 73, 0, 1, 18, 0, 3, 140, 0, 0, 20, 0, 2, 18, 0, 17, 94, 172, 0, 1, 175, 0, 0, 55, 0, 53, 87, 89, 92, 18, 0, 0, 148, 0, 2, 18, 0, 1, 33, 0, 1, 2, 0, 129, 81, 82, 83, 85, 87, 90, 92, 95, 13, 0, 16, 80, 245, 0, 9, 18, 0, 2, 7, 1, 22, 81, 36, 0, 0, 17, 0, 160, 79, 79, 80, 81, 83, 85, 87, 90, 92, 95 )
+
+[sub_resource type="TerrainChunkBlocky" id=2]
+resource_name = "Chunk[-1,-1]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.6, 0, -25.6 )
+position_x = -1
+position_z = -1
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 1, 1, 0, 202, 19, 4, 1, 0, 1, 229, 0, 3, 12, 0, 5, 2, 0, 21, 1, 10, 0, 15, 2, 0, 39, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 242, 3, 51, 51, 51, 52, 52, 53, 53, 54, 55, 56, 56, 57, 58, 58, 59, 59, 59, 59, 18, 0, 52, 54, 54, 55, 17, 0, 21, 59, 35, 0, 33, 57, 57, 34, 0, 39, 59, 59, 52, 0, 0, 15, 0, 50, 59, 59, 59, 69, 0, 0, 52, 0, 145, 59, 59, 60, 60, 60, 60, 59, 59, 53, 68, 0, 5, 17, 0, 66, 60, 60, 59, 54, 33, 0, 80, 58, 59, 60, 60, 61, 1, 0, 65, 60, 60, 56, 56, 84, 0, 64, 60, 60, 61, 62, 1, 0, 48, 61, 61, 60, 31, 0, 97, 59, 60, 61, 61, 62, 63, 1, 0, 49, 62, 62, 61, 46, 0, 160, 62, 63, 63, 64, 64, 65, 65, 65, 64, 64, 20, 0, 16, 62, 15, 0, 177, 65, 65, 66, 66, 67, 67, 66, 66, 66, 65, 64, 28, 0, 240, 1, 66, 66, 67, 68, 68, 69, 69, 69, 68, 68, 67, 67, 66, 65, 67, 67, 14, 0, 48, 70, 70, 71, 1, 0, 81, 70, 69, 69, 68, 67, 13, 0, 209, 72, 72, 73, 73, 74, 74, 74, 73, 73, 72, 71, 70, 69, 13, 0, 49, 75, 75, 76, 1, 0, 80, 75, 74, 73, 72, 71, 13, 0, 65, 77, 77, 78, 79, 1, 0, 209, 78, 77, 76, 75, 74, 77, 78, 78, 79, 80, 80, 81, 82, 1, 0, 81, 81, 80, 79, 78, 77, 14, 0, 208, 83, 84, 85, 85, 85, 85, 85, 85, 84, 83, 82, 81, 80 )
+
+[sub_resource type="TerrainChunkBlocky" id=3]
+resource_name = "Chunk[-1,0]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.6, 0, 0 )
+position_x = -1
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 4, 1, 0, 255, 44, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 129, 77, 78, 78, 79, 80, 80, 81, 82, 1, 0, 81, 81, 80, 79, 78, 77, 14, 0, 49, 83, 84, 85, 1, 0, 240, 8, 84, 83, 82, 81, 80, 82, 83, 83, 84, 85, 86, 87, 87, 88, 88, 88, 88, 87, 87, 86, 85, 84, 82, 15, 0, 209, 88, 89, 89, 90, 91, 91, 91, 91, 90, 90, 89, 88, 87, 16, 0, 240, 1, 90, 91, 92, 93, 93, 94, 94, 94, 93, 93, 92, 91, 90, 88, 87, 88, 16, 0, 242, 53, 94, 95, 96, 96, 97, 97, 96, 95, 95, 94, 93, 91, 88, 90, 91, 93, 94, 95, 97, 98, 98, 99, 99, 99, 99, 98, 97, 96, 95, 94, 89, 91, 93, 94, 96, 97, 99, 100, 101, 101, 102, 102, 101, 101, 100, 99, 98, 97, 90, 92, 94, 95, 97, 99, 100, 102, 103, 104, 104, 104, 104, 103, 103, 102, 101, 100, 91, 93, 17, 0, 241, 42, 105, 105, 106, 106, 106, 106, 105, 105, 104, 103, 91, 93, 95, 98, 100, 102, 103, 105, 106, 107, 108, 108, 108, 108, 107, 107, 106, 106, 91, 94, 96, 98, 101, 103, 105, 106, 108, 109, 109, 110, 110, 110, 109, 109, 109, 108, 92, 94, 97, 99, 101, 104, 106, 107, 109, 110, 111, 1, 0, 240, 14, 110, 110, 92, 94, 97, 100, 102, 104, 106, 108, 110, 111, 112, 112, 113, 113, 112, 112, 112, 112, 92, 95, 97, 100, 103, 105, 107, 109, 110, 17, 0, 1, 2, 0, 49, 92, 95, 98, 18, 0, 66, 111, 112, 113, 114, 1, 0, 127, 92, 95, 98, 101, 103, 106, 108, 18, 0, 3, 112, 113, 114, 114, 114, 114, 114, 114 )
+
+[sub_resource type="TerrainChunkBlocky" id=4]
+resource_name = "Chunk[-1,1]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.6, 0, 25.6 )
+position_x = -1
+position_z = 1
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 4, 1, 0, 255, 44, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 194, 92, 95, 98, 101, 103, 106, 108, 109, 111, 112, 113, 114, 1, 0, 7, 18, 0, 3, 19, 0, 1, 18, 0, 114, 105, 107, 109, 111, 112, 112, 113, 20, 0, 146, 92, 95, 98, 100, 103, 105, 107, 109, 110, 19, 0, 48, 113, 113, 113, 18, 0, 112, 102, 105, 106, 108, 109, 110, 111, 1, 0, 242, 0, 112, 112, 112, 92, 95, 97, 100, 102, 104, 106, 107, 108, 109, 109, 110, 1, 0, 179, 92, 95, 97, 99, 101, 103, 104, 106, 107, 107, 108, 1, 0, 179, 92, 94, 96, 98, 100, 102, 103, 104, 105, 105, 106, 1, 0, 179, 92, 94, 96, 97, 99, 100, 101, 102, 103, 103, 104, 1, 0, 148, 92, 94, 95, 97, 98, 99, 100, 100, 101, 1, 0, 150, 102, 92, 93, 95, 96, 97, 98, 98, 99, 1, 0, 113, 92, 93, 94, 95, 96, 96, 97, 1, 0, 32, 96, 96, 10, 0, 82, 92, 93, 93, 94, 95, 1, 0, 17, 94, 1, 0, 32, 95, 92, 19, 0, 116, 94, 94, 94, 93, 93, 93, 92, 1, 0, 16, 93, 1, 0, 97, 92, 92, 91, 91, 91, 90, 1, 0, 18, 92, 29, 0, 112, 91, 91, 90, 89, 89, 89, 88, 1, 0, 3, 33, 0, 177, 90, 90, 89, 88, 88, 87, 87, 87, 86, 87, 87, 18, 0, 1, 17, 0, 128, 87, 87, 86, 86, 85, 85, 85, 85 )
+
+[sub_resource type="TerrainChunkBlocky" id=5]
+resource_name = "Chunk[0,-2]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -51.2 )
+position_z = -2
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 27, 1, 1, 0, 43, 4, 4, 17, 0, 15, 18, 0, 0, 29, 1, 36, 0, 15, 2, 0, 230, 80, 1, 1, 1, 1, 1 )
+isolevel_channel = PoolByteArray( 240, 3, 51, 52, 52, 53, 53, 54, 55, 56, 57, 59, 60, 62, 64, 66, 67, 69, 71, 72, 16, 0, 0, 17, 0, 16, 58, 18, 0, 80, 65, 67, 68, 70, 71, 16, 0, 34, 55, 56, 18, 0, 16, 63, 37, 0, 49, 70, 54, 55, 17, 0, 176, 57, 58, 59, 60, 61, 62, 63, 65, 66, 67, 69, 16, 0, 0, 17, 0, 33, 58, 59, 19, 0, 96, 64, 66, 67, 56, 56, 57, 1, 0, 21, 58, 19, 0, 16, 65, 15, 0, 1, 2, 0, 5, 20, 0, 1, 11, 0, 1, 19, 0, 0, 10, 0, 80, 59, 59, 60, 62, 58, 1, 0, 0, 15, 0, 18, 56, 80, 0, 32, 59, 60, 17, 0, 17, 58, 16, 0, 2, 117, 0, 37, 58, 59, 18, 0, 17, 55, 1, 0, 16, 56, 118, 0, 2, 36, 0, 65, 55, 55, 54, 54, 173, 0, 145, 57, 59, 59, 59, 58, 58, 57, 56, 56, 17, 0, 1, 208, 0, 10, 18, 0, 0, 55, 0, 11, 18, 0, 0, 91, 0, 4, 54, 0, 17, 55, 34, 0, 9, 18, 0, 4, 126, 0, 2, 54, 0, 192, 57, 56, 56, 56, 56, 56, 56, 57, 58, 58, 59, 60 )
+
+[sub_resource type="TerrainChunkBlocky" id=6]
+resource_name = "Chunk[0,-1]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -25.6 )
+position_z = -1
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 1, 1, 0, 159, 28, 4, 179, 0, 28, 4, 18, 0, 28, 4, 18, 0, 16, 4, 1, 0, 8, 55, 0, 0, 16, 0, 0, 2, 0, 5, 20, 0, 0, 13, 0, 15, 2, 0, 32, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 144, 59, 59, 59, 58, 58, 57, 56, 56, 55, 1, 0, 82, 56, 56, 57, 58, 59, 18, 0, 33, 57, 56, 1, 0, 87, 57, 58, 58, 59, 60, 18, 0, 115, 57, 57, 58, 59, 60, 61, 62, 18, 0, 0, 2, 0, 0, 33, 0, 53, 61, 62, 63, 18, 0, 3, 16, 0, 48, 64, 65, 60, 90, 0, 1, 2, 0, 1, 33, 0, 68, 64, 65, 66, 60, 19, 0, 4, 17, 0, 32, 67, 61, 19, 0, 0, 2, 0, 3, 34, 0, 51, 67, 68, 62, 19, 0, 5, 17, 0, 134, 69, 63, 62, 61, 61, 60, 60, 60, 17, 0, 132, 70, 64, 63, 62, 62, 61, 61, 61, 51, 0, 178, 69, 70, 70, 66, 65, 64, 63, 63, 63, 62, 63, 68, 0, 144, 69, 70, 70, 71, 68, 67, 66, 65, 64, 1, 0, 4, 17, 0, 96, 71, 70, 69, 68, 67, 66, 1, 0, 18, 67, 34, 0, 128, 72, 72, 72, 71, 70, 69, 69, 68, 1, 0, 225, 69, 69, 70, 71, 71, 72, 72, 73, 75, 74, 73, 72, 71, 70, 1, 0, 224, 71, 71, 72, 73, 73, 73, 73, 78, 77, 75, 74, 73, 73, 72, 1, 0, 240, 10, 73, 73, 74, 74, 75, 75, 75, 81, 80, 78, 77, 76, 75, 75, 74, 74, 74, 74, 75, 75, 76, 76, 76, 76, 76 )
+
+[sub_resource type="TerrainChunkBlocky" id=7]
+resource_name = "Chunk[0,0]"
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 4, 1, 0, 255, 44, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 112, 78, 77, 75, 74, 73, 73, 72, 1, 0, 240, 1, 73, 73, 74, 74, 75, 75, 75, 81, 80, 78, 77, 76, 75, 75, 74, 74, 14, 0, 16, 76, 1, 0, 114, 84, 82, 81, 80, 79, 78, 77, 1, 0, 16, 78, 1, 0, 242, 15, 87, 85, 84, 83, 82, 81, 80, 80, 80, 79, 79, 80, 80, 80, 80, 81, 81, 80, 90, 88, 87, 86, 85, 84, 83, 83, 83, 82, 82, 83, 1, 0, 134, 93, 91, 90, 89, 88, 87, 87, 86, 1, 0, 134, 95, 94, 93, 92, 91, 91, 90, 89, 1, 0, 117, 98, 97, 96, 95, 95, 94, 93, 1, 0, 165, 92, 92, 101, 100, 99, 99, 98, 97, 97, 96, 1, 0, 132, 95, 104, 103, 102, 102, 101, 101, 100, 1, 0, 165, 99, 99, 99, 106, 106, 105, 104, 104, 104, 103, 1, 0, 149, 102, 102, 109, 108, 108, 107, 107, 107, 106, 1, 0, 104, 105, 105, 110, 110, 110, 109, 1, 0, 148, 108, 108, 112, 112, 112, 111, 111, 111, 112, 1, 0, 66, 111, 111, 110, 113, 1, 0, 19, 114, 1, 0, 50, 113, 113, 112, 10, 0, 65, 115, 115, 115, 116, 1, 0, 32, 115, 115, 17, 0, 2, 15, 0, 17, 117, 1, 0, 49, 116, 116, 116, 18, 0, 2, 17, 0, 112, 118, 118, 118, 118, 117, 117, 117 )
+
+[sub_resource type="TerrainChunkBlocky" id=8]
+resource_name = "Chunk[0,1]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 25.6 )
+position_z = 1
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 4, 1, 0, 255, 44, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 161, 114, 114, 114, 115, 115, 115, 116, 116, 116, 117, 1, 0, 49, 116, 116, 116, 18, 0, 2, 17, 0, 131, 118, 118, 118, 118, 117, 117, 117, 114, 19, 0, 2, 17, 0, 0, 2, 0, 48, 113, 113, 113, 56, 0, 0, 19, 0, 16, 117, 16, 0, 106, 118, 118, 112, 112, 112, 112, 20, 0, 71, 110, 110, 111, 111, 20, 0, 177, 118, 118, 118, 108, 108, 109, 109, 110, 110, 111, 112, 61, 0, 192, 116, 116, 117, 118, 118, 106, 106, 107, 107, 108, 108, 109, 42, 0, 242, 0, 113, 114, 115, 115, 116, 117, 118, 104, 104, 104, 105, 106, 106, 107, 108, 41, 0, 176, 114, 115, 116, 117, 101, 102, 102, 103, 103, 104, 105, 42, 0, 0, 60, 0, 129, 114, 116, 117, 99, 99, 100, 100, 101, 21, 0, 0, 40, 0, 160, 112, 113, 115, 116, 97, 97, 97, 98, 99, 99, 21, 0, 240, 5, 105, 106, 107, 109, 111, 112, 114, 115, 94, 95, 95, 96, 96, 97, 98, 99, 100, 101, 103, 104, 19, 0, 177, 113, 114, 92, 92, 93, 94, 94, 95, 96, 97, 98, 19, 0, 240, 3, 108, 110, 112, 113, 90, 90, 91, 91, 92, 93, 94, 95, 97, 98, 99, 101, 103, 105, 56, 0, 208, 88, 88, 89, 90, 90, 91, 92, 94, 95, 96, 98, 100, 101, 37, 0, 160, 111, 87, 87, 87, 88, 89, 90, 91, 92, 93, 19, 0, 144, 102, 104, 107, 109, 110, 85, 85, 86, 86, 20, 0, 160, 92, 93, 95, 97, 99, 101, 103, 106, 108, 109 )
+
+[sub_resource type="TerrainChunkBlocky" id=9]
+resource_name = "Chunk[1,-1]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 25.6, 0, -25.6 )
+position_x = 1
+position_z = -1
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 21, 1, 1, 0, 19, 4, 1, 0, 5, 17, 0, 19, 1, 17, 0, 15, 18, 0, 9, 4, 35, 0, 5, 36, 0, 5, 17, 0, 4, 18, 0, 6, 17, 0, 2, 18, 0, 7, 16, 0, 2, 108, 0, 0, 8, 0, 6, 2, 0, 12, 16, 0, 37, 4, 4, 135, 0, 15, 2, 0, 129, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 242, 6, 58, 59, 60, 61, 63, 64, 65, 66, 67, 68, 70, 71, 72, 73, 73, 74, 74, 74, 59, 60, 62, 17, 0, 17, 69, 18, 0, 68, 73, 74, 74, 61, 17, 0, 3, 18, 0, 35, 73, 73, 17, 0, 16, 68, 17, 0, 16, 72, 17, 0, 48, 73, 64, 65, 68, 0, 68, 69, 69, 70, 71, 18, 0, 58, 65, 66, 67, 17, 0, 18, 72, 50, 0, 1, 34, 0, 2, 53, 0, 17, 72, 33, 0, 7, 18, 0, 48, 72, 72, 68, 16, 0, 48, 70, 71, 71, 71, 0, 2, 2, 0, 0, 17, 0, 0, 16, 0, 5, 19, 0, 21, 71, 16, 0, 5, 2, 0, 1, 49, 0, 48, 71, 71, 70, 1, 0, 0, 9, 0, 4, 2, 0, 0, 16, 0, 1, 2, 0, 3, 61, 0, 8, 19, 0, 48, 70, 70, 72, 113, 0, 8, 18, 0, 17, 71, 203, 0, 7, 19, 0, 113, 71, 71, 75, 75, 75, 74, 74, 39, 0, 4, 119, 0, 66, 76, 76, 76, 76, 20, 0, 128, 72, 71, 71, 71, 71, 72, 72, 72 )
+
+[sub_resource type="TerrainChunkBlocky" id=10]
+resource_name = "Chunk[1,0]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 25.6, 0, 0 )
+position_x = 1
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 4, 1, 0, 255, 44, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 224, 75, 75, 75, 74, 74, 73, 72, 72, 71, 71, 71, 70, 70, 71, 1, 0, 66, 76, 76, 76, 76, 20, 0, 0, 21, 0, 145, 71, 72, 72, 72, 78, 78, 78, 77, 77, 20, 0, 1, 1, 0, 192, 72, 72, 72, 81, 80, 80, 80, 79, 78, 77, 76, 76, 62, 0, 176, 74, 74, 74, 73, 73, 83, 83, 83, 82, 81, 81, 21, 0, 16, 77, 64, 0, 130, 75, 75, 74, 86, 86, 85, 85, 84, 21, 0, 33, 79, 78, 44, 0, 128, 89, 89, 88, 88, 87, 86, 85, 84, 43, 0, 0, 64, 0, 129, 78, 77, 92, 92, 92, 91, 90, 89, 21, 0, 0, 43, 0, 133, 80, 79, 79, 96, 95, 95, 94, 93, 21, 0, 149, 83, 82, 81, 80, 99, 99, 98, 97, 96, 21, 0, 0, 20, 0, 68, 102, 102, 101, 100, 21, 0, 163, 90, 89, 88, 86, 85, 84, 105, 105, 104, 103, 21, 0, 1, 20, 0, 98, 87, 86, 108, 108, 107, 106, 21, 0, 180, 98, 97, 95, 94, 92, 91, 90, 88, 111, 110, 109, 20, 0, 163, 99, 98, 96, 95, 93, 92, 90, 113, 112, 111, 21, 0, 210, 103, 102, 100, 99, 97, 95, 94, 93, 115, 114, 113, 113, 112, 20, 0, 33, 104, 103, 39, 0, 82, 116, 116, 115, 114, 114, 20, 0, 48, 106, 105, 103, 78, 0, 97, 117, 117, 116, 116, 115, 115, 20, 0, 112, 108, 107, 105, 103, 102, 100, 99 )
+
+[sub_resource type="TerrainChunkBlocky" id=11]
+resource_name = "Chunk[1,1]"
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 25.6, 0, 25.6 )
+position_x = 1
+position_z = 1
+size_x = 16
+size_z = 16
+data_size_x = 18
+data_size_z = 18
+world_height = 50.0
+margin_start = 1
+margin_end = 1
+library = ExtResource( 17 )
+voxel_scale = 1.6
+channel_count = 10
+data_channel = PoolByteArray( 31, 4, 1, 0, 255, 44, 80, 4, 4, 4, 4, 4 )
+isolevel_channel = PoolByteArray( 241, 9, 116, 116, 115, 114, 114, 113, 112, 111, 110, 109, 108, 106, 105, 103, 101, 100, 98, 97, 117, 117, 116, 116, 115, 115, 20, 0, 216, 108, 107, 105, 103, 102, 100, 99, 118, 118, 117, 117, 117, 116, 19, 0, 16, 118, 1, 0, 0, 40, 0, 64, 114, 113, 111, 110, 57, 0, 80, 102, 118, 118, 119, 119, 40, 0, 81, 116, 115, 114, 112, 111, 76, 0, 0, 18, 0, 1, 20, 0, 146, 116, 115, 113, 112, 110, 109, 107, 106, 104, 18, 0, 16, 119, 18, 0, 134, 114, 113, 111, 109, 108, 107, 105, 117, 19, 0, 18, 114, 37, 0, 33, 116, 117, 55, 0, 1, 37, 0, 0, 18, 0, 51, 108, 106, 116, 37, 0, 1, 55, 0, 0, 92, 0, 35, 107, 115, 37, 0, 5, 18, 0, 32, 106, 114, 19, 0, 16, 118, 129, 0, 2, 54, 0, 113, 107, 106, 113, 114, 116, 117, 117, 165, 0, 2, 164, 0, 112, 107, 106, 112, 113, 115, 116, 117, 1, 0, 5, 163, 0, 101, 111, 112, 114, 115, 116, 116, 199, 0, 96, 107, 105, 104, 110, 111, 113, 19, 0, 1, 255, 0, 0, 70, 0, 129, 104, 103, 109, 110, 112, 113, 114, 115, 36, 1, 0, 17, 0, 240, 6, 105, 103, 102, 108, 109, 111, 112, 113, 113, 114, 113, 112, 112, 110, 109, 108, 106, 105, 103, 102, 100 )
+
+[sub_resource type="ProceduralSky" id=12]
+sky_top_color = Color( 0.447059, 0.780392, 0.854902, 1 )
+sky_horizon_color = Color( 0.27451, 0.278431, 0.207843, 1 )
+sky_curve = 0.263535
+sky_energy = 0.3
+ground_bottom_color = Color( 0.196078, 0.152941, 0.152941, 1 )
+ground_horizon_color = Color( 0.223529, 0.192157, 0.164706, 1 )
+ground_curve = 0.101965
+ground_energy = 0.4
+sun_color = Color( 0.45098, 0.352941, 0.113725, 1 )
+sun_latitude = 39.71
+sun_longitude = -8.09
+sun_angle_min = 0.0
+sun_angle_max = 23.15
+sun_energy = 9.29
+texture_size = 0
+
+[sub_resource type="Environment" id=13]
+background_mode = 2
+background_sky = SubResource( 12 )
+ambient_light_color = Color( 0.870588, 0.870588, 0.870588, 1 )
+ambient_light_energy = 1.24
+ambient_light_sky_contribution = 0.09
+fog_enabled = true
+fog_color = Color( 0.184314, 0.207843, 0.156863, 1 )
+fog_sun_color = Color( 0.239216, 0.337255, 0.396078, 1 )
+fog_sun_amount = 0.53
+fog_depth_begin = 155.9
+fog_depth_end = 379.9
+fog_depth_curve = 1.18921
+tonemap_mode = 2
+tonemap_exposure = 0.83
+auto_exposure_max_luma = 7.33
+ss_reflections_enabled = true
+ssao_enabled = true
+glow_levels/3 = false
+glow_intensity = 1.6
+glow_strength = 1.1
+glow_bloom = 0.1
+glow_hdr_luminance_cap = 1.0
+adjustment_enabled = true
+
+[node name="Menu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource( 1 )
+script = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+character_selector_scene = NodePath("CharacterSelectorMenu")
+charcer_creation_scenes = NodePath("CharacterCreationMenu")
+option_buttons_path = NodePath("OptionsButton")
+
+[node name="GameName" type="PanelContainer" parent="."]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -61.0
+margin_right = 61.0
+margin_bottom = 26.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Label" type="Label" parent="GameName"]
+margin_left = 4.0
+margin_top = 5.0
+margin_right = 118.0
+margin_bottom = 20.0
+text = "Broken Seals"
+align = 1
+valign = 1
+
+[node name="CharacterSelectorMenu" type="Control" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource( 1 )
+script = ExtResource( 5 )
+__meta__ = {
+"_edit_use_anchors_": false,
+"_editor_description_": ""
+}
+menu_path = NodePath("..")
+container_path = NodePath("CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/ScrollContainer/Container")
+player_display_container_path = NodePath("../Char/CharacterDisplay")
+character_button_group = ExtResource( 4 )
+character_entry = ExtResource( 2 )
+character_folder = "characters"
+load_button_path = NodePath("CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Load")
+renounce_button_path = NodePath("CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Delete")
+create_button_path = NodePath("CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/New")
+
+[node name="CharacterSelector" type="MarginContainer" parent="CharacterSelectorMenu"]
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = -305.0
+custom_constants/margin_right = 20
+custom_constants/margin_top = 20
+custom_constants/margin_bottom = 20
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CharacterSelectorMenu/CharacterSelector"]
+margin_top = 20.0
+margin_right = 285.0
+margin_bottom = 580.0
+alignment = 2
+
+[node name="CharacterSelector" type="PanelContainer" parent="CharacterSelectorMenu/CharacterSelector/VBoxContainer"]
+margin_right = 285.0
+margin_bottom = 560.0
+size_flags_vertical = 3
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 281.0
+margin_bottom = 556.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer"]
+margin_right = 277.0
+margin_bottom = 450.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Container" type="VBoxContainer" parent="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/ScrollContainer"]
+margin_right = 277.0
+size_flags_horizontal = 3
+
+[node name="Load" type="Button" parent="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer"]
+margin_top = 458.0
+margin_right = 277.0
+margin_bottom = 484.57
+focus_neighbour_left = NodePath("../../../../../../OptionsButton/Control/VBoxContainer/About")
+focus_neighbour_bottom = NodePath("../New")
+focus_next = NodePath("../New")
+focus_previous = NodePath("../../../../../../OptionsButton/Control/VBoxContainer/ExitButton")
+text = "Load"
+
+[node name="New" type="Button" parent="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer"]
+margin_top = 492.0
+margin_right = 277.0
+margin_bottom = 518.57
+focus_neighbour_left = NodePath("../../../../../../OptionsButton/Control/VBoxContainer/OptionsOpen")
+focus_neighbour_top = NodePath("../Load")
+focus_neighbour_bottom = NodePath("../Delete")
+focus_next = NodePath("../Delete")
+focus_previous = NodePath("../Load")
+text = "New"
+
+[node name="Delete" type="Button" parent="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer"]
+margin_top = 526.0
+margin_right = 277.0
+margin_bottom = 552.57
+focus_neighbour_left = NodePath("../../../../../../OptionsButton/Control/VBoxContainer/ExitButton")
+focus_neighbour_top = NodePath("../New")
+focus_previous = NodePath("../New")
+text = "Delete"
+
+[node name="PlayerDisplays" type="Node" parent="CharacterSelectorMenu"]
+
+[node name="CharacterCreationMenu" type="Control" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 6 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+character_entry = ExtResource( 2 )
+menu_path = NodePath("..")
+name_imput_path = NodePath("CharacterSelector2/CharacterSelector/VBoxContainer/PanelContainer/VBoxContainer/LineEdit")
+container_path = NodePath("CharacterSelector2/CharacterSelector/VBoxContainer/ScrollContainer/Container")
+character_creation_button_group = ExtResource( 7 )
+character_folder = "characters"
+
+[node name="CharacterSelector2" type="MarginContainer" parent="CharacterCreationMenu"]
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = -305.0
+custom_constants/margin_right = 20
+custom_constants/margin_top = 20
+custom_constants/margin_bottom = 20
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="CharacterSelector" type="PanelContainer" parent="CharacterCreationMenu/CharacterSelector2"]
+margin_top = 20.0
+margin_right = 285.0
+margin_bottom = 580.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 281.0
+margin_bottom = 556.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer"]
+margin_right = 277.0
+margin_bottom = 421.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Container" type="VBoxContainer" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer/ScrollContainer"]
+margin_right = 277.0
+size_flags_horizontal = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer"]
+margin_top = 429.0
+margin_right = 277.0
+margin_bottom = 552.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer/PanelContainer"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 273.0
+margin_bottom = 119.0
+
+[node name="Label" type="Label" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer/PanelContainer/VBoxContainer"]
+margin_right = 269.0
+margin_bottom = 15.0
+text = "Character name"
+
+[node name="LineEdit" type="LineEdit" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer/PanelContainer/VBoxContainer"]
+margin_top = 23.0
+margin_right = 269.0
+margin_bottom = 47.3413
+
+[node name="Create" type="Button" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer/PanelContainer/VBoxContainer"]
+margin_top = 55.0
+margin_right = 269.0
+margin_bottom = 81.5702
+size_flags_horizontal = 3
+text = "Create"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Back" type="Button" parent="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer/PanelContainer/VBoxContainer"]
+margin_top = 89.0
+margin_right = 269.0
+margin_bottom = 115.57
+text = "Back"
+
+[node name="ConnectMenu" type="Control" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource( 22 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+focus_button_path = NodePath("PanelContainer/VBoxContainer/ConnectButton")
+
+[node name="PanelContainer" type="PanelContainer" parent="ConnectMenu"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -126.0
+margin_top = -89.0
+margin_right = 126.0
+margin_bottom = 89.0
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ConnectMenu/PanelContainer"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 248.0
+margin_bottom = 254.0
+
+[node name="Label3" type="Label" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_right = 244.0
+margin_bottom = 15.0
+text = "Connect"
+align = 1
+valign = 1
+
+[node name="Label" type="Label" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_top = 23.0
+margin_right = 244.0
+margin_bottom = 38.0
+text = "Hostname / IP"
+
+[node name="LineEdit" type="LineEdit" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_top = 46.0
+margin_right = 244.0
+margin_bottom = 70.3413
+text = "127.0.0.1"
+
+[node name="Label2" type="Label" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_top = 78.0
+margin_right = 244.0
+margin_bottom = 93.0
+text = "Port"
+
+[node name="LineEdit2" type="LineEdit" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_top = 101.0
+margin_right = 244.0
+margin_bottom = 125.341
+text = "23223"
+
+[node name="CheckBox" type="CheckBox" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_top = 133.0
+margin_right = 244.0
+margin_bottom = 159.57
+text = "Use WebSockets"
+
+[node name="Status" type="Label" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_top = 167.0
+margin_right = 244.0
+margin_bottom = 182.0
+align = 1
+valign = 1
+
+[node name="ConnectButton" type="Button" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_top = 190.0
+margin_right = 244.0
+margin_bottom = 216.57
+text = "Connect"
+script = ExtResource( 14 )
+container_path = NodePath("../../..")
+status_label_path = NodePath("../Status")
+use_websockets_checkbox_path = NodePath("../CheckBox")
+ip_line_edit_path = NodePath("../LineEdit")
+port_line_edit_path = NodePath("../LineEdit2")
+
+[node name="Button2" type="Button" parent="ConnectMenu/PanelContainer/VBoxContainer"]
+margin_top = 224.0
+margin_right = 244.0
+margin_bottom = 250.57
+text = "Cancel"
+
+[node name="HostMenu" type="Control" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource( 22 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+focus_button_path = NodePath("PanelContainer/VBoxContainer/HostButton")
+
+[node name="PanelContainer" type="PanelContainer" parent="HostMenu"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -126.0
+margin_top = -101.5
+margin_right = 126.0
+margin_bottom = 101.5
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HostMenu/PanelContainer"]
+margin_left = 4.0
+margin_top = 4.0
+margin_right = 248.0
+margin_bottom = 199.0
+
+[node name="Label3" type="Label" parent="HostMenu/PanelContainer/VBoxContainer"]
+margin_right = 244.0
+margin_bottom = 15.0
+text = "Host"
+align = 1
+valign = 1
+
+[node name="Label2" type="Label" parent="HostMenu/PanelContainer/VBoxContainer"]
+margin_top = 23.0
+margin_right = 244.0
+margin_bottom = 38.0
+text = "Port"
+
+[node name="LineEdit2" type="LineEdit" parent="HostMenu/PanelContainer/VBoxContainer"]
+margin_top = 46.0
+margin_right = 244.0
+margin_bottom = 70.3413
+text = "23223"
+
+[node name="CheckBox" type="CheckBox" parent="HostMenu/PanelContainer/VBoxContainer"]
+margin_top = 78.0
+margin_right = 244.0
+margin_bottom = 104.57
+text = "Use WebSockets"
+
+[node name="Status" type="Label" parent="HostMenu/PanelContainer/VBoxContainer"]
+margin_top = 112.0
+margin_right = 244.0
+margin_bottom = 127.0
+align = 1
+valign = 1
+
+[node name="HostButton" type="Button" parent="HostMenu/PanelContainer/VBoxContainer"]
+margin_top = 135.0
+margin_right = 244.0
+margin_bottom = 161.57
+text = "Host"
+script = ExtResource( 15 )
+container_path = NodePath("../../..")
+status_label_path = NodePath("../Status")
+use_websockets_checkbox_path = NodePath("../CheckBox")
+port_line_edit_path = NodePath("../LineEdit2")
+
+[node name="Button2" type="Button" parent="HostMenu/PanelContainer/VBoxContainer"]
+margin_top = 169.0
+margin_right = 244.0
+margin_bottom = 195.57
+text = "Cancel"
+
+[node name="OptionsButton" type="MarginContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+custom_constants/margin_right = 20
+custom_constants/margin_top = 20
+custom_constants/margin_left = 20
+custom_constants/margin_bottom = 20
+__meta__ = {
+"_edit_lock_": true,
+"_edit_use_anchors_": false
+}
+
+[node name="Control" type="Control" parent="OptionsButton"]
+margin_left = 20.0
+margin_top = 20.0
+margin_right = 1004.0
+margin_bottom = 580.0
+mouse_filter = 2
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="OptionsButton/Control"]
+anchor_top = 1.0
+anchor_bottom = 1.0
+margin_top = -175.0
+margin_right = 111.0
+mouse_filter = 2
+alignment = 2
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Disconnect" type="Button" parent="OptionsButton/Control/VBoxContainer"]
+visible = false
+margin_top = 13.0
+margin_right = 120.0
+margin_bottom = 39.5702
+rect_min_size = Vector2( 120, 0 )
+focus_neighbour_right = NodePath("../../../../CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Load")
+focus_neighbour_bottom = NodePath("../About")
+focus_next = NodePath("../About")
+text = "Disconnect"
+script = ExtResource( 13 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Connect" type="Button" parent="OptionsButton/Control/VBoxContainer"]
+margin_top = 13.0
+margin_right = 120.0
+margin_bottom = 39.5702
+rect_min_size = Vector2( 120, 0 )
+focus_neighbour_right = NodePath("../../../../CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Load")
+focus_neighbour_bottom = NodePath("../Host")
+focus_next = NodePath("../Host")
+text = "Connect"
+script = ExtResource( 11 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Host" type="Button" parent="OptionsButton/Control/VBoxContainer"]
+margin_top = 47.0
+margin_right = 120.0
+margin_bottom = 73.5702
+rect_min_size = Vector2( 120, 0 )
+focus_neighbour_top = NodePath("../Connect")
+focus_neighbour_right = NodePath("../../../../CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Load")
+focus_neighbour_bottom = NodePath("../About")
+focus_next = NodePath("../About")
+focus_previous = NodePath("../Connect")
+text = "Host"
+script = ExtResource( 12 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Button2" type="Button" parent="OptionsButton/Control/VBoxContainer"]
+visible = false
+margin_top = 68.0
+margin_right = 120.0
+margin_bottom = 94.5702
+rect_min_size = Vector2( 120, 0 )
+text = "Login"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Button3" type="Button" parent="OptionsButton/Control/VBoxContainer"]
+visible = false
+margin_top = 68.0
+margin_right = 120.0
+margin_bottom = 94.5702
+rect_min_size = Vector2( 120, 0 )
+text = "Register"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="About" type="Button" parent="OptionsButton/Control/VBoxContainer"]
+margin_top = 81.0
+margin_right = 120.0
+margin_bottom = 107.57
+rect_min_size = Vector2( 120, 0 )
+focus_neighbour_top = NodePath("../Host")
+focus_neighbour_right = NodePath("../../../../CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Load")
+focus_neighbour_bottom = NodePath("../OptionsOpen")
+focus_next = NodePath("../OptionsOpen")
+focus_previous = NodePath("../Host")
+text = "About"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="OptionsOpen" type="Button" parent="OptionsButton/Control/VBoxContainer"]
+margin_top = 115.0
+margin_right = 120.0
+margin_bottom = 141.57
+rect_min_size = Vector2( 120, 0 )
+focus_neighbour_top = NodePath("../About")
+focus_neighbour_right = NodePath("../../../../CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/New")
+focus_neighbour_bottom = NodePath("../ExitButton")
+focus_next = NodePath("../ExitButton")
+focus_previous = NodePath("../About")
+text = "Options"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="ExitButton" type="Button" parent="OptionsButton/Control/VBoxContainer"]
+margin_top = 149.0
+margin_right = 120.0
+margin_bottom = 175.57
+rect_min_size = Vector2( 120, 0 )
+focus_neighbour_top = NodePath("../OptionsOpen")
+focus_neighbour_right = NodePath("../../../../CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Delete")
+focus_next = NodePath("../../../../CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Load")
+focus_previous = NodePath("../OptionsOpen")
+text = "Exit"
+script = ExtResource( 21 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="Options" parent="." instance=ExtResource( 8 )]
+visible = false
+
+[node name="About" parent="." instance=ExtResource( 20 )]
+visible = false
+
+[node name="Login" parent="." instance=ExtResource( 10 )]
+visible = false
+margin_left = -107.5
+margin_top = -127.5
+margin_right = 107.5
+margin_bottom = 127.5
+
+[node name="Register" parent="." instance=ExtResource( 9 )]
+visible = false
+
+[node name="Char" type="Spatial" parent="."]
+transform = Transform( -0.999545, 0, 0.0301548, 0, 1, 0, -0.0301548, 0, -0.999545, 1.59087, 19.245, -12.2844 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="CharacterDisplay" type="Spatial" parent="Char"]
+transform = Transform( 1, 1.49012e-08, 0, 0, 0.990268, -0.139173, -2.98023e-08, 0.139173, 0.990268, -5.96046e-08, 0.578123, 0.08125 )
+
+[node name="Camera" type="Camera" parent="Char"]
+transform = Transform( 0.907555, -0.0761572, 0.41297, 0.0262364, 0.99178, 0.12524, -0.419113, -0.102827, 0.902093, 0.752064, 1.69463, 3.15021 )
+current = true
+
+[node name="World" type="TerrainWorldBlocky" parent="." groups=["save"]]
+world_height = 50.0
+library = ExtResource( 17 )
+level_generator = ExtResource( 18 )
+voxel_scale = 1.6
+chunk_spawn_range = 2
+chunks = [ SubResource( 1 ), SubResource( 2 ), SubResource( 3 ), SubResource( 4 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 8 ), SubResource( 9 ), SubResource( 10 ), SubResource( 11 ) ]
+build_flags = 254
+chunk_lod_falloff = 0
+num_lods = 0
+script = ExtResource( 16 )
+show_loading_screen = false
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="World"]
+environment = SubResource( 13 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="DirectionalLight" type="DirectionalLight" parent="World"]
+transform = Transform( -0.797163, 0.45442, 0.397535, 0.124932, -0.520028, 0.844963, 0.590697, 0.723238, 0.357776, 0, 18.834, 0 )
+layers = 3
+light_color = Color( 1, 0.878431, 0.878431, 1 )
+light_energy = 0.87
+light_specular = 0.65
+shadow_bias = 0.07
+script = ExtResource( 19 )
+
+[connection signal="pressed" from="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Load" to="CharacterSelectorMenu" method="load_character"]
+[connection signal="pressed" from="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/New" to="." method="switch_to_menu" binds= [ 1 ]]
+[connection signal="pressed" from="CharacterSelectorMenu/CharacterSelector/VBoxContainer/CharacterSelector/VBoxContainer/Delete" to="CharacterSelectorMenu" method="renounce_character"]
+[connection signal="pressed" from="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer/PanelContainer/VBoxContainer/Create" to="CharacterCreationMenu" method="create"]
+[connection signal="pressed" from="CharacterCreationMenu/CharacterSelector2/CharacterSelector/VBoxContainer/PanelContainer/VBoxContainer/Back" to="." method="switch_to_menu" binds= [ 0 ]]
+[connection signal="pressed" from="ConnectMenu/PanelContainer/VBoxContainer/Button2" to="ConnectMenu" method="hide"]
+[connection signal="pressed" from="HostMenu/PanelContainer/VBoxContainer/Button2" to="HostMenu" method="hide"]
+[connection signal="pressed" from="OptionsButton/Control/VBoxContainer/Connect" to="ConnectMenu" method="show"]
+[connection signal="pressed" from="OptionsButton/Control/VBoxContainer/Host" to="HostMenu" method="show"]
+[connection signal="pressed" from="OptionsButton/Control/VBoxContainer/Button2" to="Login" method="show"]
+[connection signal="pressed" from="OptionsButton/Control/VBoxContainer/Button3" to="Register" method="show"]
+[connection signal="pressed" from="OptionsButton/Control/VBoxContainer/About" to="About" method="show"]
+[connection signal="pressed" from="OptionsButton/Control/VBoxContainer/OptionsOpen" to="Options" method="show"]

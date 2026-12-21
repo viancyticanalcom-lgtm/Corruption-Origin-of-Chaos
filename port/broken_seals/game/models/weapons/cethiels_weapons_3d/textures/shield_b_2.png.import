@@ -1,0 +1,15 @@
+[remap]
+
+importer="packer_image_resource"
+type="PackerImageResource"
+path="res://.import/shield_b_2.png-35c693c50c32bca4a551188c22257656.restex"
+
+[deps]
+
+source_file="res://models/weapons/cethiels_weapons_3d/textures/shield_b_2.png"
+dest_files=[ "res://.import/shield_b_2.png-35c693c50c32bca4a551188c22257656.restex" ]
+
+[params]
+
+hdr_as_srgb=false
+scale=1.0

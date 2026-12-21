@@ -1,0 +1,83 @@
+[gd_resource type="MMMaterial" load_steps=17 format=2]
+
+[sub_resource type="MMNodeUniversalProperty" id=1]
+default_type = 5
+default_int = 0
+default_float = 0.0
+default_vector2 = Vector2( 0, 0 )
+default_vector3 = Vector3( 0, 0, 0 )
+default_color = Color( 0, 0, 0, 1 )
+
+[sub_resource type="MMFbmNoise" id=2]
+graph_position = Vector2( 0, 0 )
+image = SubResource( 1 )
+type = 0
+scale = Vector2( 2, 2 )
+folds = 0
+iterations = 5
+persistence = 0.5
+
+[sub_resource type="MMNodeUniversalProperty" id=3]
+default_type = 5
+default_int = 0
+default_float = 0.0
+default_vector2 = Vector2( 0, 0 )
+default_vector3 = Vector3( 0, 0, 0 )
+default_color = Color( 0, 0, 0, 1 )
+
+[sub_resource type="MMNodeUniversalProperty" id=4]
+default_type = 1
+default_int = 0
+default_float = 1.0
+default_vector2 = Vector2( 0, 0 )
+default_vector3 = Vector3( 0, 0, 0 )
+default_color = Color( 0, 0, 0, 1 )
+input_property = SubResource( 1 )
+
+[sub_resource type="MMColorize" id=5]
+graph_position = Vector2( 260, 0 )
+interpolation_type = 1
+points = PoolRealArray( 0, 0.0398254, 0.344255, 0.566406, 1, 0.508475, 0.376061, 0.531586, 0.667135, 1, 1, 0.930923, 0.933838, 0.964844, 1 )
+image = SubResource( 3 )
+input = SubResource( 4 )
+
+[sub_resource type="MMNodeUniversalProperty" id=8]
+default_type = 5
+default_int = 0
+default_float = 0.0
+default_vector2 = Vector2( 0, 0 )
+default_vector3 = Vector3( 0, 0, 0 )
+default_color = Color( 0, 0, 0, 1 )
+
+[sub_resource type="MMNodeUniversalProperty" id=9]
+default_type = 5
+default_int = 0
+default_float = 0.0
+default_vector2 = Vector2( 0, 0 )
+default_vector3 = Vector3( 0, 0, 0 )
+default_color = Color( 0, 0, 0, 1 )
+input_property = SubResource( 8 )
+
+[sub_resource type="MMOutputImage" id=7]
+graph_position = Vector2( 740, 20 )
+image = SubResource( 9 )
+postfix = "_albedo"
+
+[sub_resource type="MMNodeUniversalProperty" id=10]
+default_type = 4
+default_int = 0
+default_float = 0.0
+default_vector2 = Vector2( 0, 0 )
+default_vector3 = Vector3( 0, 0, 0 )
+default_color = Color( 0, 0, 0, 1 )
+input_property = SubResource( 3 )
+
+[sub_resource type="MMMakeTileable" id=11]
+graph_position = Vector2( 480, 0 )
+image = SubResource( 8 )
+input = SubResource( 10 )
+width = 0.38
+
+[resource]
+image_size = Vector2( 256, 256 )
+nodes = [ SubResource( 2 ), SubResource( 5 ), SubResource( 7 ), SubResource( 11 ) ]
