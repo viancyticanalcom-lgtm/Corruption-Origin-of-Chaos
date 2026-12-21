@@ -61,5 +61,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add port
+          if git diff --cached --quiet; then
+            echo "Source already imported; nothing to update."
+            exit 0
+          fi
           git commit -m "Import Broken Seals v0.3.13 and matching Pandemonium Engine"
           git push origin HEAD:main
