@@ -1,0 +1,64 @@
+name: Import Broken Seals Android baseline
+
+on:
+  push:
+    paths:
+      - ".github/workflows/import-broken-seals.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Corruption project
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Download the exact Broken Seals release source and matching engine
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/upstream
+          git clone --depth 1 --branch v0.3.13 https://github.com/Relintai/broken_seals.git /tmp/upstream/broken_seals
+          git clone https://github.com/Relintai/pandemonium_engine.git /tmp/upstream/pandemonium_engine
+          git -C /tmp/upstream/pandemonium_engine checkout 8dd5dcb67048289f5d853ef49864185b7760f668
+
+      - name: Place source in an isolated folder without touching the existing prototype
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p port
+          rm -rf port/broken_seals port/pandemonium_engine
+          cp -a /tmp/upstream/broken_seals port/broken_seals
+          cp -a /tmp/upstream/pandemonium_engine port/pandemonium_engine
+          rm -rf port/broken_seals/.git port/pandemonium_engine/.git
+          cat > port/UPSTREAM_SOURCE.md <<'EOF'
+          # Imported Android port baseline
+
+          This folder contains the upstream Broken Seals v0.3.13 source and the exact
+          Pandemonium Engine revision pinned by that release's HEADS file.
+
+          - Game: https://github.com/Relintai/broken_seals/tree/v0.3.13
+          - Game tag: v0.3.13
+          - Engine: https://github.com/Relintai/pandemonium_engine
+          - Engine commit: 8dd5dcb67048289f5d853ef49864185b7760f668
+          - License: MIT (retain the upstream LICENSE files and notices).
+
+          The existing Corruption Godot 4 prototype remains untouched at the repository root.
+          This is a source import only. It does not claim that an Android build has been
+          compiled or tested on a device.
+          EOF
+
+      - name: Commit imported source
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add port
+          git commit -m "Import Broken Seals v0.3.13 and matching Pandemonium Engine"
+          git push origin HEAD:main
