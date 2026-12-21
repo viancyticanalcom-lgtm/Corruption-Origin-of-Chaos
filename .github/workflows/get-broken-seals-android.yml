@@ -1,0 +1,60 @@
+name: Get original Broken Seals Android build
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/get-broken-seals-android.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-android-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download official Android release archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/broken-seals
+          curl -fL --retry 3 \
+            "https://github.com/Relintai/broken_seals/releases/download/v0.3.13/broken_seals_0_3_13_android_release.zip" \
+            -o /tmp/broken-seals/android-release.zip
+          echo "Official archive downloaded:"
+          ls -lh /tmp/broken-seals/android-release.zip
+          echo "Archive contents:"
+          unzip -Z1 /tmp/broken-seals/android-release.zip | head -n 100
+
+      - name: Extract the Android APK
+        id: extract
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk_entry="$(unzip -Z1 /tmp/broken-seals/android-release.zip | grep -Ei '\.apk$' | head -n 1 || true)"
+          if [ -n "$apk_entry" ]; then
+            unzip -p /tmp/broken-seals/android-release.zip "$apk_entry" > /tmp/broken-seals/Broken-Seals-0.3.13-Android.apk
+            test -s /tmp/broken-seals/Broken-Seals-0.3.13-Android.apk
+            echo "asset=/tmp/broken-seals/Broken-Seals-0.3.13-Android.apk" >> "$GITHUB_OUTPUT"
+            echo "kind=APK" >> "$GITHUB_OUTPUT"
+            file /tmp/broken-seals/Broken-Seals-0.3.13-Android.apk
+            sha256sum /tmp/broken-seals/Broken-Seals-0.3.13-Android.apk
+          else
+            cp /tmp/broken-seals/android-release.zip /tmp/broken-seals/Broken-Seals-0.3.13-Android.zip
+            echo "asset=/tmp/broken-seals/Broken-Seals-0.3.13-Android.zip" >> "$GITHUB_OUTPUT"
+            echo "kind=ZIP archive (no APK entry found)" >> "$GITHUB_OUTPUT"
+            echo "No APK was found inside the official archive. Publishing the untouched archive for inspection."
+          fi
+
+      - name: Publish official Android package to this project
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create broken-seals-android-v0.3.13 \
+            "${{ steps.extract.outputs.asset }}" \
+            --repo "$GITHUB_REPOSITORY" \
+            --target main \
+            --title "Broken Seals Android v0.3.13 (official upstream build)" \
+            --notes "Unmodified Android release archive downloaded from the official Relintai/broken_seals v0.3.13 release. This is the original upstream build, not a Corruption modification. Original release: https://github.com/Relintai/broken_seals/releases/tag/v0.3.13. Check device compatibility before installation."
